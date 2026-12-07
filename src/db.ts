@@ -2,9 +2,12 @@
 // profile (the voting agent) and their result. Voters are pseudonymous: a random id, no name.
 import { DatabaseSync } from "node:sqlite";
 import { randomUUID } from "node:crypto";
+import { mkdirSync } from "node:fs";
+import { dirname } from "node:path";
 import { config } from "./config.ts";
 import { emptyProfile, type Profile } from "./profile.ts";
 
+mkdirSync(dirname(config.dbPath), { recursive: true });
 export const db = new DatabaseSync(config.dbPath);
 db.exec(`
   PRAGMA journal_mode = WAL;
