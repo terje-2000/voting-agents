@@ -1,0 +1,431 @@
+{
+  "id": "h",
+  "name": "Høyre",
+  "short": "H",
+  "color": "#0065f1",
+  "source": {
+    "title": "Høyres stortingsvalgprogram 2025-2029 (tekstversjon)",
+    "url": "https://hoyre.no/content/uploads/sites/83/2025/04/Hoyres_stortingsvalgprogram_2025-2029_-_tekstversjon.pdf",
+    "retrieved": "2026-12-07",
+    "pages": 88,
+    "sha256": "50528b951c1d63f1feb28b92574de45226d8ff1ed3db85e3a5405c5c1cf00411"
+  },
+  "extracted_at": "2026-12-07T13:40:54.469Z",
+  "extracted_by": "claude-opus-5-5 via claude-cli",
+  "positions": [
+    {
+      "issue_id": "skatt_niva",
+      "stance": 2,
+      "salience": 3,
+      "summary": "Høyre vil senke skattene betydelig for alle og redusere skatt som andel av fastlandsøkonomien.",
+      "quote": "Høyre vil senke skattene betydelig for alle.",
+      "page": 32,
+      "quote_verified": true
+    },
+    {
+      "issue_id": "formuesskatt",
+      "stance": 2,
+      "salience": 3,
+      "summary": "Høyre vil fjerne formuesskatten på arbeidende kapital, øke bunnfradraget på all formuesskatt og fjerne den særnorske beskatningen av norske eiere.",
+      "quote": "fjerne formuesskatten på arbeidende kapital",
+      "page": 32,
+      "quote_verified": true
+    },
+    {
+      "issue_id": "omfordeling",
+      "stance": -1,
+      "salience": 1,
+      "summary": "Programmet legger vekt på verdiskaping og arbeid framfor omfordeling, men vil senke skatten særlig for lave og moderate lønninger og redusere barnefattigdom.",
+      "quote": "Vi må skape før vi kan dele, og flere må komme i arbeid.",
+      "page": 31,
+      "quote_verified": true
+    },
+    {
+      "issue_id": "oljefond_bruk",
+      "stance": -2,
+      "salience": 2,
+      "summary": "Høyre holder fast ved handlingsregelen og vil utrede om den bør strammes inn.",
+      "quote": "Høyre holder fast ved handlingsregelen for bruk av penger fra Statens pensjonsfond utland",
+      "page": 31,
+      "quote_verified": true
+    },
+    {
+      "issue_id": "privat_velferd",
+      "stance": 2,
+      "salience": 3,
+      "summary": "Høyre vil bruke private og ideelle aktører i helse, eldreomsorg, rusomsorg og barnevern, blant annet gjennom fritt behandlingsvalg.",
+      "quote": "Høyres løsning er å bruke private og ideelle aktører i et sterkt offentlig–privat samarbeid",
+      "page": 47,
+      "quote_verified": true
+    },
+    {
+      "issue_id": "sykehus_lokal",
+      "stance": 1,
+      "salience": 1,
+      "summary": "Høyre vil ha en desentralisert sykehusstruktur og et godt fødetilbud i hele landet, men sier ikke at det skal gjelde uansett kostnad.",
+      "quote": "En desentralisert sykehusstruktur skal sikre beredskap, øyeblikkelig hjelp og nærhet til sykehustjenester",
+      "page": 48,
+      "quote_verified": true
+    },
+    {
+      "issue_id": "helseforetak",
+      "stance": null,
+      "salience": 0,
+      "summary": "Programmet sier ikke noe om helseforetaksmodellen.",
+      "quote": "",
+      "page": null,
+      "quote_verified": false
+    },
+    {
+      "issue_id": "tannhelse",
+      "stance": -1,
+      "salience": 1,
+      "summary": "Høyre vil ha et målrettet offentlig tannhelsetilbud til dem som trenger det mest, ikke at tannhelse skal dekkes på samme måte som annen helse.",
+      "quote": "ha en god tannhelsetjeneste, der de som trenger det mest, får tilbud om nødvendig behandling i den offentlige tannhelsetjenesten",
+      "page": 48,
+      "quote_verified": true
+    },
+    {
+      "issue_id": "eldreomsorg_privat",
+      "stance": 1,
+      "salience": 2,
+      "summary": "Høyre vil gjøre det enklere for kommunene å innføre fritt brukervalg i hjemmetjenestene og bruke private og ideelle aktører, men gjør ikke fritt valg til en plikt for kommunene.",
+      "quote": "innføre et nasjonalt regelverk som gjør det enklere for kommuner å ta i bruk fritt brukervalg i hjemmetjenestene",
+      "page": 50,
+      "quote_verified": true
+    },
+    {
+      "issue_id": "trygd_krav",
+      "stance": 2,
+      "salience": 2,
+      "summary": "Høyre vil utvide aktivitetsplikten for sosialhjelp, stille krav til unge og som hovedregel ikke gi uføretrygd til personer under 30 år.",
+      "quote": "utvide aktivitetsplikten for sosialhjelpsmottakere så den omfatter alle, i første omgang alle opp til fylte 40 år",
+      "page": 57,
+      "quote_verified": true
+    },
+    {
+      "issue_id": "fagforening",
+      "stance": 0,
+      "salience": 1,
+      "summary": "Høyre vil beholde fagforeningsfradraget og vurdere andre tiltak for høyere organisasjonsgrad, men lover ikke å styrke fradraget.",
+      "quote": "beholde et fagforeningsfradrag og vurdere om det er andre tiltak som kan øke organisasjonsgraden",
+      "page": 56,
+      "quote_verified": true
+    },
+    {
+      "issue_id": "arbeidsmiljo_fleks",
+      "stance": 2,
+      "salience": 2,
+      "summary": "Høyre vil åpne for generell adgang til midlertidige ansettelser, mer innleie og mer fleksible arbeidstidsregler, men beholde faste stillinger som hovedregel.",
+      "quote": "åpne for en generell adgang til å ansette i midlertidige stillinger innenfor et strengt regelverk",
+      "page": 56,
+      "quote_verified": true
+    },
+    {
+      "issue_id": "barnetrygd",
+      "stance": 1,
+      "salience": 2,
+      "summary": "Høyre vil øke barnetrygden og beholde den som skattefri og universell, men sier ikke at økningen skal være betydelig.",
+      "quote": "øke barnetrygden og beholde den som en skattefri, universell ytelse",
+      "page": 66,
+      "quote_verified": true
+    },
+    {
+      "issue_id": "privatskoler",
+      "stance": 1,
+      "salience": 2,
+      "summary": "Høyre vil ha forutsigbar finansiering av friskoler og legge til rette for flere profilskoler, blant annet friskoler, og har fritt skolevalg.",
+      "quote": "legge til rette for flere profilskoler på ungdomsskolen, for eksempel yrkesfaglige friskoler og realfagsskoler",
+      "page": 22,
+      "quote_verified": true
+    },
+    {
+      "issue_id": "karakterer_tidlig",
+      "stance": 2,
+      "salience": 2,
+      "summary": "Høyre vil beholde eksamen og karakterer, ha jevnlige karaktervurderinger, gjeninnføre kartleggingsprøver i 1. og 2. klasse og ha åpenhet om resultater.",
+      "quote": "beholde eksamen og karakterer i ungdomsskolen, og sikre at elevene får jevnlige karaktervurderinger",
+      "page": 22,
+      "quote_verified": true
+    },
+    {
+      "issue_id": "mobilforbud",
+      "stance": 2,
+      "salience": 2,
+      "summary": "Høyre vil ha mobilfri grunnskole og en lovfestet aldersgrense på 15 år for sosiale medier med alderskontroll.",
+      "quote": "innføre en myndighetsbestemt aldersgrense på 15 år for sosiale medier",
+      "page": 72,
+      "quote_verified": true
+    },
+    {
+      "issue_id": "oljeleting",
+      "stance": -2,
+      "salience": 2,
+      "summary": "Høyre vil fortsette letingen, lyse ut 26. konsesjonsrunde og konsekvensutrede Nordland VI, VII og Troms II.",
+      "quote": "Høyre vil derfor opprettholde en forutsigbar og ansvarlig leteaktivitet på sokkelen.",
+      "page": 40,
+      "quote_verified": true
+    },
+    {
+      "issue_id": "klimakutt",
+      "stance": 0,
+      "salience": 3,
+      "summary": "Høyre kaller klima vår tids største utfordring og vil trappe opp CO2-avgiftene, men vil at klimapolitikken skal være kostnadseffektiv og ikke svekke arbeidsplasser og industri.",
+      "quote": "Høyres mål er at klimapolitikken skal være så kostnadseffektiv som mulig",
+      "page": 42,
+      "quote_verified": true
+    },
+    {
+      "issue_id": "vindkraft_land",
+      "stance": 1,
+      "salience": 2,
+      "summary": "Høyre regner vindkraft på land som et kortsiktig bidrag til kraftbalansen, men vil at utbyggingen skal skje skånsomt og med lokal aksept.",
+      "quote": "På kort sikt er det oppgradering av vannkraftverk, småkraft, vindkraft på land, solenergi",
+      "page": 40,
+      "quote_verified": true
+    },
+    {
+      "issue_id": "kjernekraft",
+      "stance": 2,
+      "salience": 2,
+      "summary": "Høyre vil legge til rette for kjernekraft i Norge, med forbehold om at private aktører finansierer utbygging, drift og nedleggelse.",
+      "quote": "legge til rette for utbygging av kjernekraft i Norge, dersom private aktører finansierer utbygging, drift og dekommisjonering",
+      "page": 41,
+      "quote_verified": true
+    },
+    {
+      "issue_id": "strompris",
+      "stance": 0,
+      "salience": 2,
+      "summary": "Høyre vil ha bedre fastprisavtaler i markedet, beholde strømstøtten så lenge det trengs og senke elavgiften, men går ikke inn for makspris eller færre utenlandskabler og vil bygge et nordsjønett.",
+      "quote": "legge til rette for et bedre system med fastprisavtaler for både næringsliv og forbrukere",
+      "page": 41,
+      "quote_verified": true
+    },
+    {
+      "issue_id": "rovdyr",
+      "stance": 0,
+      "salience": 1,
+      "summary": "Høyre vil legge rovdyrforliket og målet om både beitedyr og bærekraftige rovdyrbestander til grunn.",
+      "quote": "legge rovdyrforliket, og den todelte målsettingen om beitedyr og bærekraftige rovdyrbestander, til grunn for forvaltningen av rovdyrbestandene",
+      "page": 46,
+      "quote_verified": true
+    },
+    {
+      "issue_id": "bil_avgifter",
+      "stance": 0,
+      "salience": 1,
+      "summary": "Høyre vil redusere bompengebelastningen på noen prosjekter, men vil fortsette å trappe opp CO2-avgiftene og bruke avgiftene til å fremme utslippsfrie biler.",
+      "quote": "åpne for lengre nedbetalingstid på bompengeprosjekter for å redusere bompengebelastningen på enkelte prosjekter",
+      "page": 62,
+      "quote_verified": true
+    },
+    {
+      "issue_id": "sentralisering",
+      "stance": 2,
+      "salience": 1,
+      "summary": "Høyre vil flytte statlige arbeidsplasser ut av hovedstadsområdet og opprette flere stedsuavhengige statlige arbeidsplasser.",
+      "quote": "flytte statlige arbeidsplasser ut av hovedstadsområdet og opprette flere statlige arbeidsplasser som er stedsuavhengige",
+      "page": 86,
+      "quote_verified": true
+    },
+    {
+      "issue_id": "kommunereform",
+      "stance": -2,
+      "salience": 2,
+      "summary": "Høyre vil ha flere kommunesammenslåinger og avvikle fylkeskommunen, ikke reversere sammenslåinger.",
+      "quote": "spare kostnader og forenkle tjenestene ved å ha to forvaltningsnivåer i Norge, og derfor avvikle fylkeskommunen",
+      "page": 84,
+      "quote_verified": true
+    },
+    {
+      "issue_id": "landbruk_stotte",
+      "stance": -1,
+      "salience": 2,
+      "summary": "Høyre vil gjøre landbruket mindre avhengig av overføringer, forenkle tilskuddene og markedstilpasse politikken, men har matsikkerhet som mål og vil styrke planteproduksjonen.",
+      "quote": "gjøre landbruket mindre avhengig av offentlige overføringer",
+      "page": 38,
+      "quote_verified": true
+    },
+    {
+      "issue_id": "innvandring",
+      "stance": 2,
+      "salience": 3,
+      "summary": "Høyre vil holde innvandringen lav og stramme inn for å få færre ankomster, men er positiv til arbeidsinnvandring.",
+      "quote": "Høyre vil stramme inn innvandringspolitikken for å redusere ankomstene",
+      "page": 76,
+      "quote_verified": true
+    },
+    {
+      "issue_id": "kvoteflyktninger",
+      "stance": -2,
+      "salience": 2,
+      "summary": "Høyre vil holde antallet kvoteflyktninger lavt og prioritere hjelp i nærområdene.",
+      "quote": "holde antallet kvoteflyktninger lavt i årene fremover",
+      "page": 76,
+      "quote_verified": true
+    },
+    {
+      "issue_id": "integrering_krav",
+      "stance": 2,
+      "salience": 2,
+      "summary": "Høyre vil kreve fire års selvforsørgelse og ingen gjeld til det offentlige for permanent opphold og vurdere å skjerpe språkkravet for statsborgerskap til B2.",
+      "quote": "innføre krav om å ha forsørget seg selv i minst fire år gjennom arbeidsdeltakelse for å få permanent oppholdstillatelse",
+      "page": 77,
+      "quote_verified": true
+    },
+    {
+      "issue_id": "eu",
+      "stance": 2,
+      "salience": 2,
+      "summary": "Høyre vil arbeide for norsk EU-medlemskap.",
+      "quote": "arbeide for norsk EU-medlemskap",
+      "page": 5,
+      "quote_verified": true
+    },
+    {
+      "issue_id": "eos",
+      "stance": -2,
+      "salience": 2,
+      "summary": "Høyre vil forsvare EØS-avtalen og raskere innføre EØS-rettsakter.",
+      "quote": "forsvare EØS-avtalen",
+      "page": 5,
+      "quote_verified": true
+    },
+    {
+      "issue_id": "forsvar",
+      "stance": 2,
+      "salience": 3,
+      "summary": "Høyre vil ha et massivt løft for Forsvaret og utvide og fremskynde langtidsplanen, men nevner ikke et konkret BNP-mål.",
+      "quote": "Derfor vil Høyre ha et massivt løft for Forsvaret.",
+      "page": 1,
+      "quote_verified": true
+    },
+    {
+      "issue_id": "nato",
+      "stance": 2,
+      "salience": 3,
+      "summary": "Høyre ser NATO som bærebjelken i sikkerhetspolitikken og vil ha mer alliert trening og øving i nord.",
+      "quote": "NATO er bærebjelken i norsk forsvars- og sikkerhetspolitikk.",
+      "page": 5,
+      "quote_verified": true
+    },
+    {
+      "issue_id": "bistand",
+      "stance": 0,
+      "salience": 2,
+      "summary": "Høyre sier ikke noe om 1-prosentmålet; partiet vil øke den humanitære bistanden, men gjennomgå bistanden kritisk og konsentrere den.",
+      "quote": "gjennomføre en kritisk gjennomgang av norske bistandsmidler for å sikre mer kostnadseffektive og målbare resultater",
+      "page": 10,
+      "quote_verified": true
+    },
+    {
+      "issue_id": "israel",
+      "stance": -1,
+      "salience": 1,
+      "summary": "Høyre støtter en tostatsløsning og sier at Oljefondet ikke skal brukes som et politisk verktøy; sanksjoner mot Israel nevnes ikke.",
+      "quote": "Fondet skal ikke brukes som et politisk verktøy",
+      "page": 31,
+      "quote_verified": true
+    },
+    {
+      "issue_id": "politi",
+      "stance": 2,
+      "salience": 3,
+      "summary": "Høyre vil ha flere politifolk og synlig politi i hele landet og skjerpe straffene for vold, våpen og bruk av mindreårige i kriminalitet.",
+      "quote": "at politiet skal ha god bemanning og synlig tilstedeværelse i hele landet, og nå målet om 2 politifolk per 1000 innbyggere",
+      "page": 11,
+      "quote_verified": true
+    },
+    {
+      "issue_id": "narkotika",
+      "stance": -1,
+      "salience": 2,
+      "summary": "Bruk og besittelse skal fortsatt være forbudt; personer som tas for eget bruk skal henvises til obligatorisk hjelp i stedet for straff, og de som ikke møter skal få gebyr.",
+      "quote": "ikke legalisere bruk eller besittelse av narkotika",
+      "page": 52,
+      "quote_verified": true
+    },
+    {
+      "issue_id": "abort",
+      "stance": 0,
+      "salience": 1,
+      "summary": "Høyre regner abortgrensen som et samvittighetsspørsmål og vil ikke ta initiativ til å endre den i perioden.",
+      "quote": "Høyre vil derfor ikke ta initiativ til å endre abortgrensen for selvbestemt abort i stortingsperioden 2025–2029.",
+      "page": 53,
+      "quote_verified": true
+    },
+    {
+      "issue_id": "bioteknologi",
+      "stance": 0,
+      "salience": 1,
+      "summary": "Høyre vil ha en moderne og etisk forsvarlig regulering og sikre rettighetene til barn født ved surrogati, men vil forby endringer i arvestoffet som går i arv.",
+      "quote": "sørge for en moderne regulering av bioteknologi, basert på et etisk forsvarlig rammeverk",
+      "page": 55,
+      "quote_verified": true
+    },
+    {
+      "issue_id": "aktiv_dodshjelp",
+      "stance": null,
+      "salience": 0,
+      "summary": "Programmet sier ikke noe om aktiv dødshjelp.",
+      "quote": "",
+      "page": null,
+      "quote_verified": false
+    },
+    {
+      "issue_id": "kristen_kulturarv",
+      "stance": 1,
+      "salience": 1,
+      "summary": "Høyre vil ta vare på den kristen-humanistiske kulturarven og opprettholde Den norske kirke som folkekirke; skolen nevnes ikke i denne sammenhengen.",
+      "quote": "Høyre vil ta vare på Norges forankring i en kristen-humanistisk kulturarv og verditradisjon.",
+      "page": 73,
+      "quote_verified": true
+    },
+    {
+      "issue_id": "alkohol",
+      "stance": 1,
+      "salience": 1,
+      "summary": "Høyre vil utvide åpningstidene for alkoholsalg, modernisere reklameforbudet og la lokale produsenter selge mer, men nevner ikke vin i butikk eller lavere avgifter.",
+      "quote": "utvide åpningstidene for alkoholsalg i butikk og på Vinmonopolet",
+      "page": 69,
+      "quote_verified": true
+    },
+    {
+      "issue_id": "eierskap_stat",
+      "stance": 2,
+      "salience": 2,
+      "summary": "Høyre mener statens eierrolle er for stor og vil redusere statlig eierskap som ikke har en viktig strategisk begrunnelse.",
+      "quote": "Høyre mener statens rolle som eier i norsk næringsliv er for stor og bør reduseres.",
+      "page": 31,
+      "quote_verified": true
+    },
+    {
+      "issue_id": "gründere",
+      "stance": 2,
+      "salience": 3,
+      "summary": "Høyre vil gjøre Norge til et av verdens beste land å starte bedrift i, med lavere eierskatt, forenkling og bedre ordninger for investering i oppstartsselskaper.",
+      "quote": "gjøre Norge til et av verdens beste land for å starte og drive bedrifter",
+      "page": 33,
+      "quote_verified": true
+    },
+    {
+      "issue_id": "ki_teknologi",
+      "stance": 1,
+      "salience": 2,
+      "summary": "Høyre vil ha mer KI og digitalisering i offentlig sektor og regulatoriske sandkasser, men vil også ha et KI-råd og legge vekt på personvern.",
+      "quote": "stimulere til økt bruk av kunstig intelligens i den offentlige forvaltningen, blant annet gjennom bruk av offentlige anskaffelser",
+      "page": 82,
+      "quote_verified": true
+    },
+    {
+      "issue_id": "bolig_marked",
+      "stance": -1,
+      "salience": 2,
+      "summary": "Høyre vil først og fremst forenkle regelverket, bygge mer og la profesjonelle private aktører bidra, med Husbanken som målrettet virkemiddel for vanskeligstilte og ikke en mye større statlig rolle.",
+      "quote": "Norge trenger flere eiendommer som driftes og eies av profesjonelle aktører",
+      "page": 86,
+      "quote_verified": true
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "name": "voting-agents",
+  "version": "1.0.0",
+  "description": "Agentisk valgomat og voter agents",
+  "scripts": {
+    "start": "node src/server.ts",
+    "dev": "node --watch src/server.ts",
+    "typecheck": "tsc --noEmit",
+    "extract:text": "node scripts/extract-text.ts",
+    "extract:positions": "node scripts/extract-positions.ts"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/terje-2000/voting-agents.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/terje-2000/voting-agents/issues"
+  },
+  "homepage": "https://github.com/terje-2000/voting-agents#readme",
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.17.0",
+    "@hono/node-server": "^2.1.11",
+    "hono": "^4.13.23",
+    "mammoth": "^1.13.1",
+    "unpdf": "^3.0.0",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "typescript": "^7.0.2"
+  },
+  "private": true
+}

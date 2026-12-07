@@ -1,0 +1,431 @@
+{
+  "id": "v",
+  "name": "Venstre",
+  "short": "V",
+  "color": "#00807b",
+  "source": {
+    "title": "Venstres stortingsprogram 2025-2029",
+    "url": "https://www.venstre.no/assets/venstre-stortingsprogram-2025-2029.pdf",
+    "retrieved": "2026-12-07",
+    "pages": 68,
+    "sha256": "f2206c5a6bd7c5322afa91017585c1626823ee34ea75dba39f60c9174bdcf34f"
+  },
+  "extracted_at": "2026-12-07T13:39:02.830Z",
+  "extracted_by": "claude-opus-5-5 via claude-cli",
+  "positions": [
+    {
+      "issue_id": "skatt_niva",
+      "stance": 2,
+      "salience": 2,
+      "summary": "Venstre vil redusere det samlede skatte- og avgiftstrykket, og særlig lette skattene for næringslivet. Samtidig vil de flytte skatt fra arbeid over til forurensning, eiendom og forbruk.",
+      "quote": "Venstre ønsker å redusere det samlede skatte- og avgiftstrykket, og mener det er et særlig behov for å tilgodese næringslivet og de som investerer i arbeidsplasser.",
+      "page": 42,
+      "quote_verified": true
+    },
+    {
+      "issue_id": "formuesskatt",
+      "stance": 1,
+      "salience": 2,
+      "summary": "Venstre vil fjerne formuesskatten på arbeidende kapital, men ikke hele formuesskatten. Bortfallet skal delvis dekkes inn med høyere selskapsskatt og CO2-avgift.",
+      "quote": "Venstre vil fjerne formuesskatten på arbeidende kapital, og delvis kompensere inntektsbortfallet gjennom en moderat økning av selskapsskatten",
+      "page": 42,
+      "quote_verified": true
+    },
+    {
+      "issue_id": "omfordeling",
+      "stance": 0,
+      "salience": 1,
+      "summary": "Bildet er blandet. Venstre vil senke skatten særlig for de laveste inntektene og gjøre barnetrygden mer målrettet mot lavinntektsfamilier, men vil også fjerne formuesskatten på arbeidende kapital.",
+      "quote": "Vri dagens skattegrunnlag ved å senke skattene på inntekt, særlig de laveste inntektene, og øke skattene på fast eiendom, forbruk, grunnrente og miljøskadelig adferd.",
+      "page": 42,
+      "quote_verified": true
+    },
+    {
+      "issue_id": "oljefond_bruk",
+      "stance": -2,
+      "salience": 2,
+      "summary": "Venstre vil holde igjen på oljepengebruken. Uttaket fra fondet skal være moderat og stabilt, og høyst 25 prosent av statens utgifter skal kunne dekkes med penger fra SPU.",
+      "quote": "noe som ytterligere understreker behovet for å holde fondsuttaket i normalår moderat og stabilt.",
+      "page": 43,
+      "quote_verified": true
+    },
+    {
+      "issue_id": "privat_velferd",
+      "stance": 1,
+      "salience": 2,
+      "summary": "Venstre vil ha en sterk offentlig helsetjeneste, med private og ideelle aktører som supplement. De vil innføre fritt behandlingsvalg, men også regulere det kommersielle helsemarkedet strengere.",
+      "quote": "Venstre ønsker å sikre brukernes valgfrihet, og vil derfor innføre fritt behandlingsvalg.",
+      "page": 35,
+      "quote_verified": true
+    },
+    {
+      "issue_id": "sykehus_lokal",
+      "stance": 1,
+      "salience": 1,
+      "summary": "Venstre vil ha et desentralisert akuttilbud, også for fødsler, og stanse sommerstenging av fødeavdelinger. Samtidig vil de ha sykehus som er store nok til å sikre god faglig kvalitet.",
+      "quote": "Vi vil jobbe for et medisinsk forsvarlig, desentralisert akuttilbud i indremedisin, generell kirurgi, ortopedi og fødetjenester.",
+      "page": 34,
+      "quote_verified": true
+    },
+    {
+      "issue_id": "helseforetak",
+      "stance": -1,
+      "salience": 1,
+      "summary": "Venstre vil forbedre helseforetaksmodellen med mer demokratisk styring, ikke avvikle den.",
+      "quote": "Forbedre helseforetaksmodellen for å sikre større demokratisk styring og kortere beslutningslinjer.",
+      "page": 34,
+      "quote_verified": true
+    },
+    {
+      "issue_id": "tannhelse",
+      "stance": -1,
+      "salience": 1,
+      "summary": "Venstre vil beholde gratis tannhelse for barn og prioritere gratis oppfølging for sårbare grupper. De går ikke inn for at tannhelse skal dekkes for alle.",
+      "quote": "De fleste evner å ta vare på tannhelsen sin, men det er noen som faller utenfor.",
+      "page": 33,
+      "quote_verified": true
+    },
+    {
+      "issue_id": "eldreomsorg_privat",
+      "stance": 1,
+      "salience": 1,
+      "summary": "Venstre vil at eldre skal kunne velge mellom ulike tilbydere av omsorgstjenester, men bare der forholdene ligger til rette for det.",
+      "quote": "eldre må kunne velge mellom ulike tilbydere av omsorgstjenester der det ligger til rette for det.",
+      "page": 33,
+      "quote_verified": true
+    },
+    {
+      "issue_id": "trygd_krav",
+      "stance": 0,
+      "salience": 2,
+      "summary": "Bildet er blandet. Venstre vil kutte sykepengene til 80 prosent etter seks måneder, men vil også heve minstesatsene og gjøre det lettere å kombinere trygd med arbeid. Programmet foreslår ingen strengere aktivitetskrav.",
+      "quote": "Ved 100 prosent sykmelding blir satsen satt ned til 80 prosent etter seks måneder.",
+      "page": 24,
+      "quote_verified": true
+    },
+    {
+      "issue_id": "fagforening",
+      "stance": 0,
+      "salience": 1,
+      "summary": "Venstre sier at sterke fagforeninger trengs, men vil også verne de uorganiserte og åpne for flere lokale avtaler. Programmet foreslår ikke å styrke fagforeningsfradraget.",
+      "quote": "For å oppnå dette er det behov for både sterke fagforeninger og et lovverk som sikrer gode lønns- og arbeidsvilkår for alle som jobber i Norge.",
+      "page": 22,
+      "quote_verified": true
+    },
+    {
+      "issue_id": "arbeidsmiljo_fleks",
+      "stance": 2,
+      "salience": 2,
+      "summary": "Venstre vil gjeninnføre en generell adgang til midlertidig ansettelse, åpne for flere lokale avtaler om arbeidstid og gjøre arbeidsmiljøloven mer fleksibel.",
+      "quote": "Innføre en generell adgang til midlertidig ansettelse og gi rett på fast stilling etter to år som midlertidig ansatt.",
+      "page": 23,
+      "quote_verified": true
+    },
+    {
+      "issue_id": "barnetrygd",
+      "stance": 2,
+      "salience": 2,
+      "summary": "Venstre vil øke barnetrygden kraftig og gjøre den skattepliktig, slik at familier med lav inntekt får mer enn i dag.",
+      "quote": "Kraftig øke barnetrygden og skattlegge den.",
+      "page": 56,
+      "quote_verified": true
+    },
+    {
+      "issue_id": "privatskoler",
+      "stance": 1,
+      "salience": 1,
+      "summary": "Venstre vil gi rom for flere friskoler fordi de gir mangfold og valgfrihet. Programmet sier ikke konkret at det skal bli enklere å starte private skoler.",
+      "quote": "Venstre mener at det skal være rom for flere friskoler i Norge.",
+      "page": 16,
+      "quote_verified": true
+    },
+    {
+      "issue_id": "karakterer_tidlig",
+      "stance": 0,
+      "salience": 1,
+      "summary": "Bildet er blandet. Venstre vil ha en kvote der opptak til høyere utdanning ikke bare bygger på karakterer, og de verner om lærernes metodefrihet. Samtidig vil de beholde egen sidemålskarakter og prøve ut nivådeling.",
+      "quote": "Venstre vil modernisere opptakssystemet til høyere utdanning, slik at 20 % av studieplassene tildeles etter en mer sammensatt vurdering enn karaktersnitt alene.",
+      "page": 19,
+      "quote_verified": true
+    },
+    {
+      "issue_id": "mobilforbud",
+      "stance": 1,
+      "salience": 1,
+      "summary": "Venstre mener skolen i utgangspunktet bør være mobilfri, men at læreren skal kunne bestemme unntak. De foreslår verken nasjonalt forbud eller aldersgrense for sosiale medier.",
+      "quote": "Venstre mener skolen i utgangspunktet bør være mobilfri, og at bruk begrenses til situasjoner der læreren mener det er et godt pedagogisk verktøy.",
+      "page": 16,
+      "quote_verified": true
+    },
+    {
+      "issue_id": "oljeleting",
+      "stance": 2,
+      "salience": 3,
+      "summary": "Venstre vil slutte å lete etter olje og gass, ikke dele ut nye lisenser og lage en plan for sluttfasen av petroleumsindustrien.",
+      "quote": "Derfor må vi slutte å lete etter mer olje og gass, ikke tildele nye lisenser på norsk sokkel",
+      "page": 9,
+      "quote_verified": true
+    },
+    {
+      "issue_id": "klimakutt",
+      "stance": 2,
+      "salience": 3,
+      "summary": "Klima er hovedsaken for Venstre. De vil kutte utslippene med 55 prosent innen 2030 og 95 prosent innen 2050 gjennom tiltak i Norge, blant annet ved å trappe opp CO2-avgiften raskere.",
+      "quote": "Legge fram en klimaplan for å kutte Norges klimagassutslipp med 55 % innen 2030 og 95 % innen 2050 (sammenlignet med 1990), der det planlegges for at målene nås gjennom nasjonale tiltak.",
+      "page": 6,
+      "quote_verified": true
+    },
+    {
+      "issue_id": "vindkraft_land",
+      "stance": 0,
+      "salience": 1,
+      "summary": "Venstre ser vindkraft som en viktig energikilde, men vil ha tydelige rammer for vindkraft på land av hensyn til natur og samiske interesser.",
+      "quote": "Venstre vil derfor ha tydelige rammer for bygging av landbasert vindkraft.",
+      "page": 8,
+      "quote_verified": true
+    },
+    {
+      "issue_id": "kjernekraft",
+      "stance": 2,
+      "salience": 2,
+      "summary": "Venstre vil fornye regelverket slik at kjernekraft kan bygges og drives kommersielt i Norge.",
+      "quote": "Starte arbeidet med å fornye det regulatoriske rammeverket for atomsikkerhet og kjernekraft i Norge, med sikte på å åpne for etablering og kommersiell drift av kjernekraft.",
+      "page": 10,
+      "quote_verified": true
+    },
+    {
+      "issue_id": "strompris",
+      "stance": -1,
+      "salience": 1,
+      "summary": "Venstre vil ha et velfungerende europeisk kraftmarked og nok utenlandskabler, men vil forbedre strømstøtten. Programmet foreslår ikke fastpris eller makspris.",
+      "quote": "Sørge for tilstrekkelig mellomlandsforbindelse for kraftutveksling til å sikre forsyningssikkerhet og forutsigbare priser.",
+      "page": 9,
+      "quote_verified": true
+    },
+    {
+      "issue_id": "rovdyr",
+      "stance": -2,
+      "salience": 2,
+      "summary": "Venstre mener rovdyrbestandene er for lave. De vil øke bestandsmålene, utvide rovdyrsonene og legge ned rovviltnemndene i dagens form.",
+      "quote": "Bestandene av ulv, bjørn, gaupe og jerv er i dag for lave.",
+      "page": 7,
+      "quote_verified": true
+    },
+    {
+      "issue_id": "bil_avgifter",
+      "stance": -2,
+      "salience": 2,
+      "summary": "Venstre vil øke CO2-avgiften, ser bompenger som et viktig verktøy for å redusere biltrafikken og vil innføre et nytt system for veiprising.",
+      "quote": "bompenger et viktig virkemiddel for å redusere biltrafikken og finansiere bedre kollektivtilbud i byområdene våre.",
+      "page": 12,
+      "quote_verified": true
+    },
+    {
+      "issue_id": "sentralisering",
+      "stance": 1,
+      "salience": 1,
+      "summary": "Venstre vil som hovedregel legge nye statlige arbeidsplasser utenfor Oslo-området og vurdere å flytte noen eksisterende arbeidsplasser ut av Oslo.",
+      "quote": "Nye statlige arbeidsplasser bør som hovedregel legges utenfor Oslo-området.",
+      "page": 59,
+      "quote_verified": true
+    },
+    {
+      "issue_id": "kommunereform",
+      "stance": -2,
+      "salience": 2,
+      "summary": "Venstre vil ha større kommuner, gjeninnføre og styrke insentivene til sammenslåing og starte en ny kommunereform.",
+      "quote": "Gjeninnføre og forsterke insentiver til kommunesammenslåinger.",
+      "page": 59,
+      "quote_verified": true
+    },
+    {
+      "issue_id": "landbruk_stotte",
+      "stance": -1,
+      "salience": 2,
+      "summary": "Venstre vil legge om landbruksstøtten mot plantebasert og miljøvennlig produksjon, ha mer konkurranse og mindre støtte gjennom pris- og markedsregulering. De går ikke inn for å øke støtten totalt.",
+      "quote": "Dreie landbrukspolitikken til å bli mindre basert på støtte gjennom høye priser og markedsreguleringer, og mer støtte til fellesgoder som miljø og distriktsutvikling.",
+      "page": 41,
+      "quote_verified": true
+    },
+    {
+      "issue_id": "innvandring",
+      "stance": -2,
+      "salience": 2,
+      "summary": "Venstre vil føre en liberal og human asyl- og innvandringspolitikk og gjøre det lettere for arbeidsinnvandrere fra land utenfor EU og EØS å komme til Norge.",
+      "quote": "Venstre vil føre en liberal og human asyl- og innvandringspolitikk som tar vare på dem som har behov for beskyttelse.",
+      "page": 47,
+      "quote_verified": true
+    },
+    {
+      "issue_id": "kvoteflyktninger",
+      "stance": 2,
+      "salience": 1,
+      "summary": "Venstre vil at Norge skal ta imot minst så mange kvoteflyktninger som FN ber om, og ta en større del av ansvaret for mennesker på flukt.",
+      "quote": "At Norge skal ta imot minst så mange kvoteflyktninger som FN ber oss om, i tillegg til å bistå i nærområdene.",
+      "page": 48,
+      "quote_verified": true
+    },
+    {
+      "issue_id": "integrering_krav",
+      "stance": -1,
+      "salience": 1,
+      "summary": "Venstre krever respekt for norsk lov og vil gi flere tilbud om norskopplæring, men vil lempe kravet til botid for statsborgerskap for ektefeller og gi papirløse arbeidstillatelse.",
+      "quote": "Redusere kravene til oppholdstid for å oppnå statsborgerskap for personer som er gift, registrert partner eller samboer med norsk statsborger.",
+      "page": 27,
+      "quote_verified": true
+    },
+    {
+      "issue_id": "eu",
+      "stance": 2,
+      "salience": 2,
+      "summary": "Venstre vil at Norge skal melde seg inn i EU etter en folkeavstemning.",
+      "quote": "At Norge skal melde seg inn i EU, og at vi derfor raskest mulig må starte forberedende arbeid inn mot en folkeavstemning.",
+      "page": 64,
+      "quote_verified": true
+    },
+    {
+      "issue_id": "eos",
+      "stance": -2,
+      "salience": 1,
+      "summary": "Venstre vil ha et så bredt og dypt samarbeid med EU som mulig, også gjennom EØS-avtalen.",
+      "quote": "Uavhengig av spørsmålet om fullt medlemskap, er Norge tjent med å delta i et så bredt og dypt samarbeid med EU som mulig gjennom EØS-avtalen og andre avtaler.",
+      "page": 64,
+      "quote_verified": true
+    },
+    {
+      "issue_id": "forsvar",
+      "stance": 2,
+      "salience": 3,
+      "summary": "For Venstre er opprusting av Forsvaret overordnet prioritet. De vil kraftig styrke den operative evnen og bruke minst 2 prosent av BNP på forsvar, og er åpne for et høyere mål.",
+      "quote": "Venstre vil sørge for at Norge fortsetter å oppfylle NATO-forpliktelsen om å bruke minst to prosent av BNP på forsvar",
+      "page": 66,
+      "quote_verified": true
+    },
+    {
+      "issue_id": "nato",
+      "stance": 2,
+      "salience": 2,
+      "summary": "Venstre ser NATO som Norges viktigste sikkerhetsgaranti og vil endre basepolitikken for å åpne for mer alliert tilstedeværelse.",
+      "quote": "Oppdatere basepolitikken for å åpne for større nærvær av allierte styrker på norsk territorium",
+      "page": 66,
+      "quote_verified": true
+    },
+    {
+      "issue_id": "bistand",
+      "stance": 2,
+      "salience": 2,
+      "summary": "Venstre vil holde fast ved målet om at minst 1 prosent av BNI skal gå til bistand.",
+      "quote": "Fastholde målet om at minst 1% av bruttonasjonalinntekten (BNI) skal brukes på bistand.",
+      "page": 67,
+      "quote_verified": true
+    },
+    {
+      "issue_id": "israel",
+      "stance": 1,
+      "salience": 1,
+      "summary": "Venstre vil at SPU ikke skal investere i selskaper som bidrar til ulovlig okkupasjon, og krever slutt på blokaden og bosetningene. Programmet nevner ikke sanksjoner eller boikott.",
+      "quote": "At Statens pensjonsfond utland (SPU) ikke skal være investert i selskaper som direkte eller indirekte bidrar til alvorlige brudd på folkeretten, menneskerettighetene eller til å opprettholde ulovlig okkupasjon.",
+      "page": 64,
+      "quote_verified": true
+    },
+    {
+      "issue_id": "politi",
+      "stance": -1,
+      "salience": 2,
+      "summary": "Venstre vil gi politiet nok ressurser, men vil redusere bruken av minstestraffer og legge vekt på rehabilitering framfor strengere straffer.",
+      "quote": "Straffenivået i samfunnet bør fastsettes ut fra allmenn- og individualpreventive hensyn, ikke et ønske om hevn eller for å løse sosiale problemer.",
+      "page": 45,
+      "quote_verified": true
+    },
+    {
+      "issue_id": "narkotika",
+      "stance": 2,
+      "salience": 2,
+      "summary": "Venstre vil avkriminalisere besittelse av narkotika til eget bruk og tillate strengt regulert salg av cannabis.",
+      "quote": "Gjennomføre en rusreform med avkriminalisering av besittelse av ulovlige rusmidler til eget bruk.",
+      "page": 32,
+      "quote_verified": true
+    },
+    {
+      "issue_id": "abort",
+      "stance": 2,
+      "salience": 1,
+      "summary": "Venstre vil ha selvbestemt abort fram til uke 18 og anerkjenne abort som en menneskerettighet.",
+      "quote": "Opprettholde selvbestemt abort fram til uke 18.",
+      "page": 30,
+      "quote_verified": true
+    },
+    {
+      "issue_id": "bioteknologi",
+      "stance": 2,
+      "salience": 1,
+      "summary": "Venstre vil tillate regulert, ikke-kommersiell surrogati og embryodonasjon og liberalisere bioteknologiloven.",
+      "quote": "Tillate regulert, ikke-kommersiell surrogati i Norge.",
+      "page": 36,
+      "quote_verified": true
+    },
+    {
+      "issue_id": "aktiv_dodshjelp",
+      "stance": 0,
+      "salience": 1,
+      "summary": "Venstre vil utrede selvbestemt assistert livsavslutning, men tar ikke stilling til om det bør tillates.",
+      "quote": "Utrede selvbestemt assistert livsavslutning i Norge.",
+      "page": 36,
+      "quote_verified": true
+    },
+    {
+      "issue_id": "kristen_kulturarv",
+      "stance": -2,
+      "salience": 1,
+      "summary": "Venstre vil fjerne K-en i KRLE, behandle alle religioner likt, gi lik støtte til tros- og livssynssamfunn og oppheve helligdagsfredloven.",
+      "quote": "Fjerne K-en i KRLE-faget og likebehandle religioner i undervisningen.",
+      "page": 17,
+      "quote_verified": true
+    },
+    {
+      "issue_id": "alkohol",
+      "stance": 1,
+      "salience": 1,
+      "summary": "Venstre vil i hovedsak beholde dagens alkoholpolitikk, men liberalisere noe, for eksempel med sterkøl i butikk og mer salg direkte fra produsent.",
+      "quote": "Venstre vil i hovedsak videreføre dagens alkoholpolitiske virkemidler. Samtidig bør det gjennomføres enkelte liberaliseringer i tilfeller der regelverket fremstår utdatert og forhindrer næringsvirksomhet.",
+      "page": 32,
+      "quote_verified": true
+    },
+    {
+      "issue_id": "eierskap_stat",
+      "stance": 1,
+      "salience": 1,
+      "summary": "Venstre vil redusere statens eierskap i selskaper som eies av rent forretningsmessige grunner, men beholde nasjonalt eierskap i strategisk viktige selskaper.",
+      "quote": "Redusere det statlige eierskapet i selskaper som eies med en rent forretningsmessig motivasjon (kategori 1).",
+      "page": 43,
+      "quote_verified": true
+    },
+    {
+      "issue_id": "gründere",
+      "stance": 2,
+      "salience": 3,
+      "summary": "Venstre vil gjøre Norge til verdens beste land å starte og bygge bedrifter i, med lavere skatt på arbeidende kapital, enklere regler og bedre sosiale rettigheter for selvstendig næringsdrivende.",
+      "quote": "Venstre mener ambisjonen må være at Norge blir verdens beste land å starte og bygge bedrifter i.",
+      "page": 37,
+      "quote_verified": true
+    },
+    {
+      "issue_id": "ki_teknologi",
+      "stance": 1,
+      "salience": 2,
+      "summary": "Venstre vil satse kraftig på kunstig intelligens og digitalisering i det offentlige. Samtidig vil de raskt innføre EUs KI-regelverk, opprette et algoritmetilsyn og styrke personvernet.",
+      "quote": "Prioritere midler til økte investeringer i kvanteteknologi, bioteknologi og kunstig intelligens, både innen FoU, anvendelse og forsvar og bredskap.",
+      "page": 60,
+      "quote_verified": false
+    },
+    {
+      "issue_id": "bolig_marked",
+      "stance": -1,
+      "salience": 1,
+      "summary": "Venstre vil gi Husbanken større rammer og legge til rette for leie-til-eie, men mener det viktigste er at det vanlige boligmarkedet fungerer godt.",
+      "quote": "Det viktigste tiltaket for å sikre en god bosituasjon for alle, inkludert utsatte grupper, er at det ordinære boligmarkedet fungerer best mulig.",
+      "page": 25,
+      "quote_verified": true
+    }
+  ]
+}

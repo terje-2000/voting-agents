@@ -1,0 +1,136 @@
+const $ = (id) => document.getElementById(id);
+const STANCE = { "-2": "Helt uenig", "-1": "Uenig", "0": "Nøytral", "1": "Enig", "2": "Helt enig" };
+let voterId = localStorage.getItem("voter_id");
+let startedMinutes = 0, startedAt = Date.now(), minutesTotal = 20, timerHandle;
+
+function show(view) {
+  for (const v of ["consent", "chat", "result"]) $(`view-${v}`).hidden = v !== view;
+  $("timer").hidden = view !== "chat";
+}
+function esc(s) { return String(s ?? "").replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]); }
+
+async function api(path, opts = {}) {
+  const res = await fetch(path, { headers: { "content-type": "application/json" }, ...opts, body: opts.body ? JSON.stringify(opts.body) : undefined });
+  const data = await res.json().catch(() => ({}));
+  if (!res.ok) throw new Error(data.error ?? `Feil ${res.status}`);
+  return data;
+}
+
+// ---------- consent ----------
+$("consent").addEventListener("change", (e) => ($("start").disabled = !e.target.checked));
+$("start").addEventListener("click", async () => {
+  $("start").disabled = true;
+  try {
+    const r = await api("/api/voters", { method: "POST", body: { consent: true, consent_pool: $("consent-pool").checked } });
+    voterId = r.voter_id; localStorage.setItem("voter_id", voterId);
+    minutesTotal = r.minutes_total; startedMinutes = 0; startedAt = Date.now();
+    show("chat"); addMsg("assistant", r.message); startTimer(); $("input").focus();
+  } catch (e) { alert(e.message); $("start").disabled = false; }
+});
+
+// ---------- chat ----------
+function addMsg(role, text, cls = "") {
+  const el = document.createElement("div");
+  el.className = `msg ${role} ${cls}`; el.textContent = text;
+  $("messages").append(el); el.scrollIntoView({ behavior: "smooth", block: "end" });
+  return el;
+}
+function setQuick(options = []) {
+  $("quick").innerHTML = "";
+  for (const o of options) {
+    const b = document.createElement("button"); b.type = "button"; b.textContent = o;
+    b.onclick = () => send(o); $("quick").append(b);
+  }
+}
+function startTimer() {
+  clearInterval(timerHandle);
+  const tick = () => {
+    const m = startedMinutes + (Date.now() - startedAt) / 60000;
+    const mm = Math.floor(m), ss = Math.floor((m - mm) * 60);
+    $("timer").textContent = `${mm}:${String(ss).padStart(2, "0")} av ca. ${minutesTotal} min`;
+  };
+  tick(); timerHandle = setInterval(tick, 1000);
+}
+
+let sending = false;
+async function send(text) {
+  text = text.trim();
+  if (!text || sending) return;
+  sending = true; $("send").disabled = true; setQuick();
+  addMsg("user", text); $("input").value = "";
+  const typing = addMsg("assistant", "Tenker…", "typing");
+  try {
+    const r = await api(`/api/voters/${voterId}/messages`, { method: "POST", body: { content: text } });
+    typing.remove(); addMsg("assistant", r.reply); setQuick(r.quick_replies);
+    if (r.done) await finish();
+  } catch (e) {
+    typing.remove(); addMsg("assistant", `${e.message} Meldingen din ble ikke sendt.`, "error");
+    $("input").value = text;
+  } finally { sending = false; $("send").disabled = false; $("input").focus(); }
+}
+$("composer").addEventListener("submit", (e) => { e.preventDefault(); send($("input").value); });
+$("input").addEventListener("keydown", (e) => { if (e.key === "Enter" && !e.shiftKey) { e.preventDefault(); send($("input").value); } });
+$("finish").addEventListener("click", () => finish());
+
+async function finish() {
+  $("finish").disabled = true;
+  const wait = addMsg("assistant", "Beregner resultatet ditt…", "typing");
+  try { renderResult(await api(`/api/voters/${voterId}/finish`, { method: "POST" })); }
+  catch (e) { wait.remove(); addMsg("assistant", e.message, "error"); $("finish").disabled = false; }
+}
+
+// ---------- result ----------
+async function renderResult(result) {
+  clearInterval(timerHandle); show("result"); window.scrollTo(0, 0);
+  const { scores, explanation } = result;
+  $("headline").textContent = explanation.headline;
+  $("bars").innerHTML = scores.map((s) => `
+    <div class="bar"><span>${esc(s.name)}</span>
+      <div class="track"><div class="fill" style="width:${s.score}%;background:${s.color}"></div></div>
+      <span class="pct">${s.score}%</span></div>`).join("");
+
+  const byId = Object.fromEntries(scores.map((s) => [s.party_id, s]));
+  $("explanations").innerHTML = explanation.parties.map((p) => {
+    const s = byId[p.party_id]; if (!s) return "";
+    return `<div class="card party-card">
+      <span class="score">${s.score}%</span><h2>${esc(s.name)}</h2>
+      <p>${esc(p.explanation)}</p>
+      <div class="tags">${p.best_match_on.map((t) => `<span class="tag">${esc(t)}</span>`).join("")}${p.biggest_differences.map((t) => `<span class="tag diff">${esc(t)}</span>`).join("")}</div>
+      <details><summary>Se sak for sak, med sitater fra programmet</summary>
+        <table><tr><th>Påstand</th><th>Du</th><th>${esc(s.short)}</th></tr>
+        ${s.comparisons.map((c) => `<tr><td>${esc(c.statement)}<div class="quote">«${esc(c.quote)}» (s. ${c.page ?? "?"})</div></td><td>${STANCE[c.voter_stance]}</td><td>${STANCE[c.party_stance]}</td></tr>`).join("")}
+        </table></details></div>`;
+  }).join("");
+
+  const notes = [...explanation.red_line_notes, ...explanation.caveats];
+  $("caveats").hidden = !notes.length;
+  $("caveats").innerHTML = `<h2>Verdt å vite</h2><ul>${notes.map((n) => `<li>${esc(n)}</li>`).join("")}</ul>`;
+
+  const [profile, voter] = await Promise.all([api(`/api/voters/${voterId}/profile`), api(`/api/voters/${voterId}`)]);
+  $("pool-toggle").checked = voter.consent_pool;
+  const list = (title, items) => items.length ? `<div class="profile-section"><h3>${title}</h3><ul>${items.map((i) => `<li>${i}</li>`).join("")}</ul></div>` : "";
+  $("profile").innerHTML =
+    `<p>${esc(profile.summary)}</p>` +
+    list("Verdier", profile.core_values.map((v) => esc(v.value))) +
+    list("Viktigste saker", profile.top_concerns.map((c) => `${esc(c.topic)}: ${esc(c.why)}`)) +
+    list("Røde linjer", profile.red_lines.map(esc)) +
+    list("Avveininger", profile.tradeoffs.map((t) => `${esc(t.dilemma)}: ${esc(t.choice)}`)) +
+    list("Der agenten utfordret deg", (profile.challenges ?? []).map((c) => `${esc(c.topic)}: ${esc(c.voter_reaction)}${c.changed_view ? " (du endret syn)" : ""}`));
+}
+$("pool-toggle").addEventListener("change", (e) => api(`/api/voters/${voterId}/pool-consent`, { method: "POST", body: { consent_pool: e.target.checked } }));
+$("delete").addEventListener("click", async () => {
+  if (!confirm("Slette samtalen, profilen og resultatet ditt for godt?")) return;
+  await api(`/api/voters/${voterId}`, { method: "DELETE" });
+  localStorage.removeItem("voter_id"); location.reload();
+});
+
+// ---------- resume ----------
+(async () => {
+  if (!voterId) return show("consent");
+  try {
+    const v = await api(`/api/voters/${voterId}`);
+    if (v.has_result) return renderResult(await api(`/api/voters/${voterId}/result`));
+    show("chat"); minutesTotal = v.minutes_total; startedMinutes = v.minutes; startedAt = Date.now(); startTimer();
+    for (const m of v.messages) addMsg(m.role, m.content);
+  } catch { localStorage.removeItem("voter_id"); voterId = null; show("consent"); }
+})();

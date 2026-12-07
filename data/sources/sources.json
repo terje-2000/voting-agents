@@ -1,0 +1,14 @@
+{
+  "note": "Partiprogrammene for stortingsperioden 2025-2029, lastet ned fra partienes egne nettsider. sha256 og nedlastingsdato fylles inn av scripts/extract-positions.ts.",
+  "parties": [
+    { "id": "ap", "name": "Arbeiderpartiet", "short": "Ap", "color": "#e4202c", "file": "ap.pdf", "title": "Arbeiderpartiets partiprogram 2025-2029", "url": "https://res.cloudinary.com/arbeiderpartiet/image/upload/fl_attachment:partiprogram-2025-2029/v1/ievv_filestore/130322a45ccf45889bfc6fa4116c5b480cadc1e93e51491f8199451dd231c7c5", "page": "https://www.arbeiderpartiet.no/om/program/" },
+    { "id": "frp", "name": "Fremskrittspartiet", "short": "FrP", "color": "#004a86", "file": "frp.pdf", "title": "Fremskrittspartiets partiprogram 2025-2029: Mer frihet", "url": "https://www.frp.no/files/Program/2025/Program-2025-2029.pdf" },
+    { "id": "h", "name": "Høyre", "short": "H", "color": "#0065f1", "file": "h.pdf", "title": "Høyres stortingsvalgprogram 2025-2029 (tekstversjon)", "url": "https://hoyre.no/content/uploads/sites/83/2025/04/Hoyres_stortingsvalgprogram_2025-2029_-_tekstversjon.pdf" },
+    { "id": "sv", "name": "Sosialistisk Venstreparti", "short": "SV", "color": "#eb4040", "file": "sv.pdf", "title": "SVs arbeidsprogram 2025-2029 (interaktiv bokmål, versjon 2)", "url": "https://www.sv.no/wp-content/uploads/2025/10/arbeidsprogram-2025-interaktiv-bokmal.pdf" },
+    { "id": "sp", "name": "Senterpartiet", "short": "Sp", "color": "#00843d", "file": "sp.pdf", "title": "Senterpartiets stortingsvalgprogram 2025-2029 (bokmål)", "url": "https://www.senterpartiet.no/politikk/program-uttaler/Nytt%20prinsipp-%20og%20handlingsprogram%202025-2029/_/attachment/inline/ea7e4063-1374-47bf-8b10-839bf68904c0:3c54bc9ec99b5e017f069f2312b3962bd934c78a/Senterpartiets%20stortingsvalgprogram%202025-2029%20bokm%C3%A5l%20i%20PDF.pdf" },
+    { "id": "krf", "name": "Kristelig Folkeparti", "short": "KrF", "color": "#ffbe00", "file": "krf.pdf", "title": "KrFs stortingsprogram 2025-2029: Trygghet for hverdagen", "url": "https://krf.no/content/uploads/2025/05/Partiprogram-2025-2029.pdf" },
+    { "id": "mdg", "name": "Miljøpartiet De Grønne", "short": "MDG", "color": "#6a9325", "file": "mdg.pdf", "title": "MDGs arbeidsprogram 2025-2029", "url": "https://mdg.no/_service/505809/download/id/1506077/name/MDGs+arbeidsprogram+2025-2029.pdf" },
+    { "id": "v", "name": "Venstre", "short": "V", "color": "#00807b", "file": "v.pdf", "title": "Venstres stortingsprogram 2025-2029", "url": "https://www.venstre.no/assets/venstre-stortingsprogram-2025-2029.pdf" },
+    { "id": "r", "name": "Rødt", "short": "R", "color": "#8b0000", "file": "r.pdf", "title": "Rødts arbeidsprogram 2025-2029", "url": "TODO: roedt.no ga 429 (rate limit) ved nedlasting 2026-12-07" }
+  ]
+}

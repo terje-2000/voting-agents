@@ -1,0 +1,431 @@
+{
+  "id": "sv",
+  "name": "Sosialistisk Venstreparti",
+  "short": "SV",
+  "color": "#eb4040",
+  "source": {
+    "title": "SVs arbeidsprogram 2025-2029 (interaktiv bokmål, versjon 2)",
+    "url": "https://www.sv.no/wp-content/uploads/2025/10/arbeidsprogram-2025-interaktiv-bokmal.pdf",
+    "retrieved": "2026-12-07",
+    "pages": 53,
+    "sha256": "473f00217f84ba3cbe99b10d39e36c64c491509d2b141c2ad53b36745eb8c548"
+  },
+  "extracted_at": "2026-12-07T13:42:27.567Z",
+  "extracted_by": "claude-opus-5-5 via claude-cli",
+  "positions": [
+    {
+      "issue_id": "skatt_niva",
+      "stance": -2,
+      "salience": 3,
+      "summary": "SV vil ikke senke skattenivået. Partiet vil øke skatten på formue, arv, utbytte, eiendom og høye inntekter, mens skatten på lave og vanlige inntekter skal ned.",
+      "quote": "Vi må ha et skattenivå som sørger for at felles velferd fortsatt betales av fellesskapet.",
+      "page": 4,
+      "quote_verified": true
+    },
+    {
+      "issue_id": "formuesskatt",
+      "stance": -2,
+      "salience": 3,
+      "summary": "SV vil øke skatten på store formuer, ikke fjerne eller redusere den.",
+      "quote": "SV vil derfor øke skatten på store formuer, arv, eiendom og høye inntekter.",
+      "page": 4,
+      "quote_verified": true
+    },
+    {
+      "issue_id": "omfordeling",
+      "stance": 2,
+      "salience": 3,
+      "summary": "Aktiv omfordeling fra de rikeste til vanlige folk og lavinntektsgrupper er en hovedsak for SV.",
+      "quote": "Skal vi klare dette, må vi føre en aktiv omfordelingspolitikk.",
+      "page": 4,
+      "quote_verified": true
+    },
+    {
+      "issue_id": "oljefond_bruk",
+      "stance": 1,
+      "salience": 2,
+      "summary": "SV vil ha en egen handlingsregel for utlandet: 0,25 prosent av oljefondet skal gå til internasjonal klimafinansiering, i tillegg til dagens innenlandske uttak. Det betyr mer bruk av oljepenger, men bare til dette formålet.",
+      "quote": "SV foreslår derfor å dele dagens handlingsregel i to deler, en handlingsregel innland som i dag, og en handlingsregel utland.",
+      "page": 46,
+      "quote_verified": true
+    },
+    {
+      "issue_id": "privat_velferd",
+      "stance": -2,
+      "salience": 3,
+      "summary": "SV vil fase ut kommersielle aktører og vikarbyråer i velferden og motvirke privatisering av helsetjenestene. Ideelle aktører skal fortsatt ha en plass.",
+      "quote": "Vi vil fase ut kommersielle aktører.",
+      "page": 6,
+      "quote_verified": true
+    },
+    {
+      "issue_id": "sykehus_lokal",
+      "stance": 2,
+      "salience": 2,
+      "summary": "SV vil ha lokalsykehus med full akuttberedskap og en desentralisert fødselsomsorg. Programmet sier ikke direkte noe om kostnadene.",
+      "quote": "Reisetid, geografi og værforhold er tungtveiende faktorer som krever lokalsykehus med full akuttberedskap.",
+      "page": 17,
+      "quote_verified": true
+    },
+    {
+      "issue_id": "helseforetak",
+      "stance": 2,
+      "salience": 2,
+      "summary": "SV vil avvikle helseforetaksmodellen, erstatte den med en demokratisk styringsmodell og innføre rammefinansiering av sykehusene.",
+      "quote": "avvikle helseforetaksmodellen og erstatte den med en demokratisk styringsmodell",
+      "page": 17,
+      "quote_verified": true
+    },
+    {
+      "issue_id": "tannhelse",
+      "stance": 2,
+      "salience": 3,
+      "summary": "SV vil fortsette tannhelsereformen slik at nødvendig tannbehandling likestilles med andre helsetjenester og koster det samme som et legebesøk.",
+      "quote": "Ingen skal måtte betale mer for å gå til tannlegen enn for å gå til legen.",
+      "page": 6,
+      "quote_verified": true
+    },
+    {
+      "issue_id": "eldreomsorg_privat",
+      "stance": -2,
+      "salience": 2,
+      "summary": "SV vil fase ut kommersielle aktører, og eldreomsorgen er blant sektorene der arbeidet skal starte.",
+      "quote": "SV vil begynne dette arbeidet i sektorene barnevern, barnehage og eldreomsorg.",
+      "page": 6,
+      "quote_verified": true
+    },
+    {
+      "issue_id": "trygd_krav",
+      "stance": -2,
+      "salience": 2,
+      "summary": "SV avviser straff for å presse folk ut i jobb. Partiet vil heller stille strengere krav til arbeidsgivere, heve ytelsene og gjøre sosialhjelpen mindre byråkratisk.",
+      "quote": "I stedet for å bruke straff for å presse folk ut i jobb må politikken gjøre det mulig for flere å arbeide.",
+      "page": 14,
+      "quote_verified": true
+    },
+    {
+      "issue_id": "fagforening",
+      "stance": 2,
+      "salience": 2,
+      "summary": "SV vil styrke fagforeningene og tariffavtalene og gi fradrag for hele fagforeningskontingenten.",
+      "quote": "gi fagforeningsfradrag på hele fagforeningskontingenten",
+      "page": 13,
+      "quote_verified": true
+    },
+    {
+      "issue_id": "arbeidsmiljo_fleks",
+      "stance": -2,
+      "salience": 2,
+      "summary": "SV vil stramme inn på midlertidige ansettelser, redusere deltid og styrke reguleringen av arbeidstiden.",
+      "quote": "Vi vil også stramme inn på midlertidighet, kraftig redusere deltid og være pådriver for 6-timers arbeidsdag.",
+      "page": 6,
+      "quote_verified": true
+    },
+    {
+      "issue_id": "barnetrygd",
+      "stance": 2,
+      "salience": 2,
+      "summary": "SV vil trappe opp barnetrygden til 30 000 kroner per barn i året og prisjustere den årlig.",
+      "quote": "trappe opp barnetrygden per barn til 30 000 kroner utbetalt årlig",
+      "page": 20,
+      "quote_verified": true
+    },
+    {
+      "issue_id": "privatskoler",
+      "stance": -2,
+      "salience": 2,
+      "summary": "SV vil ha en profittfri oppvekstsektor der private eiere ikke kan ta ut profitt, og antallet private plasser skal reduseres.",
+      "quote": "Eiere av private barnehager og skoler skal ikke kunne ta ut profitt.",
+      "page": 27,
+      "quote_verified": true
+    },
+    {
+      "issue_id": "karakterer_tidlig",
+      "stance": -2,
+      "salience": 2,
+      "summary": "SV mener målstyringen og de standardiserte prøvene har gått for langt. Partiet vil fjerne eksamen og ha en mer praktisk skole.",
+      "quote": "Målstyringen i skolen har gått for langt.",
+      "page": 26,
+      "quote_verified": true
+    },
+    {
+      "issue_id": "mobilforbud",
+      "stance": 1,
+      "salience": 1,
+      "summary": "SV vil innføre et nasjonalt mobilforbud i grunnskolen og vil regulere sosiale medier langt tøffere. Programmet nevner ikke aldersgrense for sosiale medier.",
+      "quote": "innføre et nasjonalt mobilforbud i grunnskolen, når den ikke brukes til pedagogiske formål",
+      "page": 27,
+      "quote_verified": true
+    },
+    {
+      "issue_id": "oljeleting",
+      "stance": 2,
+      "salience": 3,
+      "summary": "SV vil stanse letingen etter olje og gass, si nei til nye letelisenser og fase ut petroleumsvirksomheten.",
+      "quote": "si nei til nye letelisenser, nye tillatelser til å sette i gang ny produksjon av olje og gass",
+      "page": 32,
+      "quote_verified": true
+    },
+    {
+      "issue_id": "klimakutt",
+      "stance": 2,
+      "salience": 3,
+      "summary": "SV vil ha offensive klimakutt i tråd med faglige anbefalinger og 80 prosent kutt innen 2035. Partiet mener omstillingen også trygger arbeidsplasser.",
+      "quote": "ha offensive klimakutt. Kutte utslipp av klimagasser i tråd med faglige anbefalinger",
+      "page": 5,
+      "quote_verified": true
+    },
+    {
+      "issue_id": "vindkraft_land",
+      "stance": -2,
+      "salience": 2,
+      "summary": "SV sier nei til mer storskala vindkraft på land og vil heller satse på flytende havvind, solkraft og oppgradering av vannkraft.",
+      "quote": "si nei til videre utbygging av storskala vindkraft på land",
+      "page": 34,
+      "quote_verified": true
+    },
+    {
+      "issue_id": "kjernekraft",
+      "stance": null,
+      "salience": 0,
+      "summary": "Programmet nevner ikke kjernekraft.",
+      "quote": "",
+      "page": null,
+      "quote_verified": false
+    },
+    {
+      "issue_id": "strompris",
+      "stance": 2,
+      "salience": 3,
+      "summary": "SV vil ta kraften av børs, innføre et toprissystem og et statlig strømforetak, ikke bygge nye utenlandskabler og reforhandle de eksisterende kabelavtalene.",
+      "quote": "ikke bygge nye utenlandskabler til kontinentet og reforhandle avtalene om utenlandskablene med Tyskland og Storbritannia med mål om å redusere prissmitten.",
+      "page": 34,
+      "quote_verified": true
+    },
+    {
+      "issue_id": "rovdyr",
+      "stance": -1,
+      "salience": 1,
+      "summary": "SV vil sikre levedyktige bestander av de fire store rovdyrene og går ikke inn for å redusere dem.",
+      "quote": "sikre levedyktige bestander av de fire store rovdyrene i Norge",
+      "page": 33,
+      "quote_verified": true
+    },
+    {
+      "issue_id": "bil_avgifter",
+      "stance": -2,
+      "salience": 2,
+      "summary": "SV vil øke avgiftene på fossile biler og miljøavgiftene generelt, ikke redusere dem.",
+      "quote": "øke avgiften på fossile biler nok til å nå målet om et utslippsfritt nybilsalg før avgiften på elbiler økes.",
+      "page": 12,
+      "quote_verified": true
+    },
+    {
+      "issue_id": "sentralisering",
+      "stance": 1,
+      "salience": 2,
+      "summary": "SV vil motarbeide sentralisering og vil utrede å flytte flere statlige arbeidsplasser til regionsentre i distriktene, men lover ikke flytting direkte.",
+      "quote": "ta initiativ til å utrede utflytting/lokalisering av flere statlige arbeidsplasser til regionsentre i distriktene",
+      "page": 30,
+      "quote_verified": true
+    },
+    {
+      "issue_id": "kommunereform",
+      "stance": null,
+      "salience": 0,
+      "summary": "Programmet tar ikke stilling til om kommune- eller fylkessammenslåinger bør kunne reverseres.",
+      "quote": "",
+      "page": null,
+      "quote_verified": false
+    },
+    {
+      "issue_id": "landbruk_stotte",
+      "stance": 2,
+      "salience": 3,
+      "summary": "SV vil øke selvforsyningen til minst 50 prosent, stanse nedleggelsen av gårdsbruk og tette inntektsgapet mellom bønder og resten av befolkningen.",
+      "quote": "sikre at inntektsgapet mellom bonden og gjennomsnittet i befolkningen er tettet i løpet av neste stortingsperiode",
+      "page": 38,
+      "quote_verified": true
+    },
+    {
+      "issue_id": "innvandring",
+      "stance": -2,
+      "salience": 3,
+      "summary": "SV vil føre en raus flyktning- og asylpolitikk, gjøre familiegjenforening enklere og ta imot flere, ikke færre.",
+      "quote": "Norge skal føre en solidarisk, rettferdig og raus flyktning- og asylpolitikk som følger FNs anbefalinger og flyktningkonvensjonen.",
+      "page": 24,
+      "quote_verified": true
+    },
+    {
+      "issue_id": "kvoteflyktninger",
+      "stance": 2,
+      "salience": 2,
+      "summary": "SV vil ta imot 5000 overføringsflyktninger i året, slik FN anbefaler.",
+      "quote": "ta imot 5000 overføringsflyktninger årlig, slik FN anbefaler",
+      "page": 24,
+      "quote_verified": true
+    },
+    {
+      "issue_id": "integrering_krav",
+      "stance": -1,
+      "salience": 1,
+      "summary": "SV vil korte ned botidskravet fra fem til tre år og gjøre varig opphold til hovedregelen. Programmet sier ikke direkte noe om språkkrav.",
+      "quote": "reversere botidskravet for flyktninger og deres familie fra fem til tre år",
+      "page": 25,
+      "quote_verified": true
+    },
+    {
+      "issue_id": "eu",
+      "stance": -2,
+      "salience": 2,
+      "summary": "SV sier nei til norsk EU-medlemskap.",
+      "quote": "si nei til norsk EU medlemskap",
+      "page": 43,
+      "quote_verified": true
+    },
+    {
+      "issue_id": "eos",
+      "stance": 1,
+      "salience": 2,
+      "summary": "SV vil på sikt ha en samarbeidsform med EU som ikke avgir suverenitet slik EØS gjør, men mener det er uhensiktsmessig å starte forhandlinger de neste fire årene.",
+      "quote": "arbeide for en samarbeidsform med EU som ikke avgir suverenitet slik EØS gjør",
+      "page": 43,
+      "quote_verified": true
+    },
+    {
+      "issue_id": "forsvar",
+      "stance": 0,
+      "salience": 2,
+      "summary": "SV vil styrke den nasjonale forsvarsevnen, særlig med flere folk. Økte budsjetter skal ikke gå på bekostning av den sivile beredskapen, og programmet nevner ikke noe mål om 2 prosent av BNP.",
+      "quote": "Etter flere tiår med nedbygging av det norske forsvaret er det et stort behov for å styrke den nasjonale forsvarsevnen.",
+      "page": 49,
+      "quote_verified": true
+    },
+    {
+      "issue_id": "nato",
+      "stance": -1,
+      "salience": 2,
+      "summary": "SV ser for seg forsvarssamarbeid i og utenfor NATO, men vil avvikle utenlandske baser, holde seg unna operasjoner i regi av NATO og USA, og få NATO til å avvikle out of area-strategien.",
+      "quote": "ha full nasjonal råderett på norsk jord og avvikle utenlandske baser",
+      "page": 47,
+      "quote_verified": true
+    },
+    {
+      "issue_id": "bistand",
+      "stance": 2,
+      "salience": 2,
+      "summary": "SV vil at minst 1 prosent av BNI skal gå til bistand, uten at flyktningutgifter i Norge regnes med.",
+      "quote": "at minst 1 prosent av brutto nasjonalinntekt (BNI) går til bistand.",
+      "page": 10,
+      "quote_verified": true
+    },
+    {
+      "issue_id": "israel",
+      "stance": 2,
+      "salience": 2,
+      "summary": "SV vil trekke oljefondet ut av selskaper som bidrar til okkupasjonen og forby økonomisk virksomhet og investeringer i okkuperte områder.",
+      "quote": "trekke oljefondet ut av selskaper FN har svartelistet for bidrag til den ulovlige israelske okkupasjonen av palestinske områder",
+      "page": 45,
+      "quote_verified": true
+    },
+    {
+      "issue_id": "politi",
+      "stance": 0,
+      "salience": 2,
+      "summary": "SV vil gi politiet og hele straffesakskjeden mer penger, men vil gjennomgå straffenivået med mål om å senke det. Partiet støtter altså bare første del av påstanden.",
+      "quote": "ha en gjennomgang av det totale straffenivået, med mål om å senke det",
+      "page": 51,
+      "quote_verified": true
+    },
+    {
+      "issue_id": "narkotika",
+      "stance": 2,
+      "salience": 2,
+      "summary": "SV vil gjennomføre en rusreform der bruk og besittelse av ulovlige rusmidler avkriminaliseres.",
+      "quote": "gjennomføre en rusreform der bruk og besittelse av ulovlige rusmidler avkriminaliseres og rusmiddelavhengige møtes med hjelp",
+      "page": 17,
+      "quote_verified": true
+    },
+    {
+      "issue_id": "abort",
+      "stance": 2,
+      "salience": 2,
+      "summary": "SV vil avskaffe abortnemndene og sikre kvinners selvbestemmelse i tråd med retningslinjene til Verdens helseorganisasjon.",
+      "quote": "avskaffe abortnemndene og sikre kvinners rett til å bestemme over egen kropp i tråd med retningslinjene til Verdens helseorganisasjon",
+      "page": 19,
+      "quote_verified": true
+    },
+    {
+      "issue_id": "bioteknologi",
+      "stance": 1,
+      "salience": 1,
+      "summary": "SV vil gi gratis NIPT også til gravide under 35 år og utrede om barn kan ha flere juridiske foreldre. Programmet nevner ikke eggdonasjon eller surrogati.",
+      "quote": "at gravide under 35 år også får tilbud om gratis NIPT (non-invasiv prenatal test)",
+      "page": 19,
+      "quote_verified": true
+    },
+    {
+      "issue_id": "aktiv_dodshjelp",
+      "stance": null,
+      "salience": 0,
+      "summary": "Programmet nevner ikke aktiv dødshjelp.",
+      "quote": "",
+      "page": null,
+      "quote_verified": false
+    },
+    {
+      "issue_id": "kristen_kulturarv",
+      "stance": null,
+      "salience": 0,
+      "summary": "Programmet tar ikke stilling til kristendommens plass i skole og samfunn.",
+      "quote": "",
+      "page": null,
+      "quote_verified": false
+    },
+    {
+      "issue_id": "alkohol",
+      "stance": -2,
+      "salience": 1,
+      "summary": "SV vil føre en ansvarlig alkoholpolitikk med mål om å redusere alkoholforbruket.",
+      "quote": "føre en ansvarlig alkoholpolitikk med mål om å redusere alkoholforbruket",
+      "page": 18,
+      "quote_verified": true
+    },
+    {
+      "issue_id": "eierskap_stat",
+      "stance": -2,
+      "salience": 2,
+      "summary": "SV vil øke det statlige eierskapet, blant annet med et grønt statlig holdingselskap og et statlig mineralselskap. Staten skal som hovedregel ikke selge seg ned.",
+      "quote": "som hovedregel ikke selger eierandeler i allerede statlig eide/deleide selskaper",
+      "page": 40,
+      "quote_verified": true
+    },
+    {
+      "issue_id": "gründere",
+      "stance": -1,
+      "salience": 1,
+      "summary": "SV vil øke skatten på formue og utbytte, men vil gjøre det enklere for unge å drive næring.",
+      "quote": "øke skatten på de høyeste inntektene, utbytte, formue, eiendom og bankenes overskudd",
+      "page": 11,
+      "quote_verified": true
+    },
+    {
+      "issue_id": "ki_teknologi",
+      "stance": -1,
+      "salience": 2,
+      "summary": "SV vil ha demokratisk digitalisering og egne offentlige løsninger, men strenge krav til KI før bruk i offentlig sektor og tøffere regulering av teknologiselskapene.",
+      "quote": "stille krav til kunstig intelligens som må innfris før det tas i bruk i offentlig sektor.",
+      "page": 44,
+      "quote_verified": true
+    },
+    {
+      "issue_id": "bolig_marked",
+      "stance": 2,
+      "salience": 3,
+      "summary": "SV vil bygge en tredje, ikke-kommersiell boligsektor, styrke Husbanken, regulere leiemarkedet og begrense boligspekulasjon.",
+      "quote": "bygge opp en tredje boligsektor. Vi vil bygge flere ikke-kommersielle utleieboliger og prisregulerte selveier- og studentboliger.",
+      "page": 7,
+      "quote_verified": true
+    }
+  ]
+}

@@ -1,0 +1,431 @@
+{
+  "id": "krf",
+  "name": "Kristelig Folkeparti",
+  "short": "KrF",
+  "color": "#ffbe00",
+  "source": {
+    "title": "KrFs stortingsprogram 2025-2029: Trygghet for hverdagen",
+    "url": "https://krf.no/content/uploads/2025/05/Partiprogram-2025-2029.pdf",
+    "retrieved": "2026-12-07",
+    "pages": 86,
+    "sha256": "d9b652789b7fceb4d8213fc8101fb6234aa5982ea1b317d0bfa724ffb7601a46"
+  },
+  "extracted_at": "2026-12-07T13:42:56.451Z",
+  "extracted_by": "claude-opus-5-5 via claude-cli",
+  "positions": [
+    {
+      "issue_id": "skatt_niva",
+      "stance": -1,
+      "salience": 2,
+      "summary": "KrF vil holde skatte- og avgiftsnivået omtrent der det er i dag, men øke beskatningen av de høyeste inntektene.",
+      "quote": "Holde skatte- og avgiftsnivået om lag på dagens nivå, men øke bruttobeskatningen av de høyeste inntektene.",
+      "page": 50,
+      "quote_verified": true
+    },
+    {
+      "issue_id": "formuesskatt",
+      "stance": 1,
+      "salience": 2,
+      "summary": "KrF vil fjerne formuesskatten på arbeidende kapital, men vil samtidig øke formuesskatten på de dyreste primærboligene. Støtten er derfor bare delvis.",
+      "quote": "Fjerne formueskatten på arbeidende kapital.",
+      "page": 50,
+      "quote_verified": true
+    },
+    {
+      "issue_id": "omfordeling",
+      "stance": 1,
+      "salience": 2,
+      "summary": "KrF vil omfordele mest gjennom et progressivt skattesystem og øke skatten på de høyeste inntektene.",
+      "quote": "Omfordeling og utjevning bør i hovedsak skje gjennom et progressivt skattesystem",
+      "page": 50,
+      "quote_verified": true
+    },
+    {
+      "issue_id": "oljefond_bruk",
+      "stance": -2,
+      "salience": 1,
+      "summary": "KrF vil følge handlingsregelen og tilpasse pengebruken til situasjonen i økonomien.",
+      "quote": "Følge handlingsregelen og tilpasse pengebruken og nye satsinger til situasjonen i økonomien.",
+      "page": 49,
+      "quote_verified": true
+    },
+    {
+      "issue_id": "privat_velferd",
+      "stance": 1,
+      "salience": 2,
+      "summary": "KrF vil særlig gi ideelle aktører en større rolle. Partiet vil også bruke private aktører for å få ned helsekøene og gjeninnføre fritt behandlingsvalg.",
+      "quote": "Jobbe for å få ned helsekøene ved å ta i bruk de private og ideelle aktørene.",
+      "page": 32,
+      "quote_verified": true
+    },
+    {
+      "issue_id": "sykehus_lokal",
+      "stance": 1,
+      "salience": 1,
+      "summary": "KrF vil ha et trygt sykehustilbud i hele landet og politisk behandling av endringer i sykehusstrukturen. Programmet sier ikke at dette skal gjelde selv om det koster mer.",
+      "quote": "Sikre et trygt sykehustilbud av høy kvalitet over hele landet, innenfor trygge og forsvarlige rammer.",
+      "page": 31,
+      "quote_verified": true
+    },
+    {
+      "issue_id": "helseforetak",
+      "stance": 1,
+      "salience": 1,
+      "summary": "KrF vil utrede alternativer til helseforetaksmodellen, men lover ikke å avvikle den.",
+      "quote": "Utrede alternativer til dagens styringsform, helseforetaksmodellen, for spesialisthelsetjenesten.",
+      "page": 32,
+      "quote_verified": true
+    },
+    {
+      "issue_id": "tannhelse",
+      "stance": 1,
+      "salience": 1,
+      "summary": "KrF vil innføre en egen årlig frikortgrense for tannhelse. Det er ikke det samme som full dekning på linje med annen helsehjelp.",
+      "quote": "Innføre årlig frikortgrense for tannhelsetjenester.",
+      "page": 32,
+      "quote_verified": true
+    },
+    {
+      "issue_id": "eldreomsorg_privat",
+      "stance": 1,
+      "salience": 1,
+      "summary": "KrF vil styrke kommunal, ideell og privat utbygging av sykehjem og boliger for eldre, men nevner ikke uttrykkelig fritt brukervalg.",
+      "quote": "Styrke kommunal, ideell og privat utbygging av trygghetsboliger, sykehjemsplasser, demenslandsbyer, hospice og private bofellesskap.",
+      "page": 26,
+      "quote_verified": true
+    },
+    {
+      "issue_id": "trygd_krav",
+      "stance": 0,
+      "salience": 1,
+      "summary": "KrF vil slå sammen ytelsene for unge til én ytelse rettet mot arbeid og utdanning, og ellers mer tilrettelegging. Partiet foreslår ikke strengere aktivitetskrav.",
+      "quote": "Slå sammen all oppfølging/ytelser for unge under 30 år til en felles ytelse med mål om arbeid, kvalifisering og utdanning",
+      "page": 35,
+      "quote_verified": true
+    },
+    {
+      "issue_id": "fagforening",
+      "stance": 0,
+      "salience": 1,
+      "summary": "KrF støtter trepartssamarbeidet, men sier ingenting om å styrke fagforeningene eller fradraget for fagforeningskontingent.",
+      "quote": "Fortsette samarbeidet mellom arbeidstakersiden, arbeidsgiversiden og det offentlige som et viktig virkemiddel",
+      "page": 34,
+      "quote_verified": true
+    },
+    {
+      "issue_id": "arbeidsmiljo_fleks",
+      "stance": -1,
+      "salience": 1,
+      "summary": "KrF vil verne hovedprinsippene i arbeidsmiljøloven og redusere bruken av midlertidige stillinger. Partiet vil likevel gi næringslivet større fleksibilitet til å leie inn arbeidskraft.",
+      "quote": "Arbeide for å redusere bruken av midlertidige stillinger.",
+      "page": 49,
+      "quote_verified": true
+    },
+    {
+      "issue_id": "barnetrygd",
+      "stance": 2,
+      "salience": 3,
+      "summary": "KrF vil øke barnetrygden til 2500 kroner i måneden.",
+      "quote": "Øke barnetrygden til 2500 kr i måneden.",
+      "page": 6,
+      "quote_verified": true
+    },
+    {
+      "issue_id": "privatskoler",
+      "stance": 2,
+      "salience": 2,
+      "summary": "KrF vil øke støtten til friskoler og fjerne kommunenes vetorett mot nye friskoler.",
+      "quote": "Endre privatskolelovens § 2-1 som i dag gir kommunene og fylkeskommunene vetorett mot nye friskoler.",
+      "page": 13,
+      "quote_verified": true
+    },
+    {
+      "issue_id": "karakterer_tidlig",
+      "stance": -1,
+      "salience": 2,
+      "summary": "KrF vil legge til rette for mer karakterdempende skole, mer frilek og mindre læringstrykk. Partiet vil likevel beholde enkelte karakterer, som egen karakter i sidemål.",
+      "quote": "Legge til rette for økt bruk av karakterdempende skole.",
+      "page": 11,
+      "quote_verified": true
+    },
+    {
+      "issue_id": "mobilforbud",
+      "stance": 2,
+      "salience": 2,
+      "summary": "KrF vil ha nasjonalt mobilforbud i grunnskolen og en verifiserbar aldersgrense på 15 år for sosiale medier.",
+      "quote": "Ha et nasjonalt mobilforbud på alle grunnskoler.",
+      "page": 9,
+      "quote_verified": true
+    },
+    {
+      "issue_id": "oljeleting",
+      "stance": 1,
+      "salience": 2,
+      "summary": "KrF vil begrense nye lisenser til utvidelse eller forlengelse av eksisterende produksjon og verne flere områder mot oljeleting. Partiet går ikke inn for full stans.",
+      "quote": "Fremtidige lisenstildelinger må begrenses til utvidelser eller forlengelse av allerede eksisterende produksjon i modne områder.",
+      "page": 48,
+      "quote_verified": true
+    },
+    {
+      "issue_id": "klimakutt",
+      "stance": 1,
+      "salience": 3,
+      "summary": "KrF har ambisiøse klimamål: minst 55 prosent kutt innen 2030 og 80 prosent innen 2035. Programmet sier ikke uttrykkelig at kuttene skal gjennomføres selv om de koster arbeidsplasser.",
+      "quote": "Jobbe for å nå målet om reduksjon i norske klimagassutslipp med minst 55 prosent innen 2030, minst 80 prosent innen 2035",
+      "page": 41,
+      "quote_verified": true
+    },
+    {
+      "issue_id": "vindkraft_land",
+      "stance": 0,
+      "salience": 1,
+      "summary": "KrF vil vurdere vindkraft på land, men bare der vertskommunen ønsker det og naturkonfliktene er begrenset.",
+      "quote": "Opprettholde kommunenes vetorett for nye vindkraftkonsesjoner på land.",
+      "page": 46,
+      "quote_verified": true
+    },
+    {
+      "issue_id": "kjernekraft",
+      "stance": 2,
+      "salience": 2,
+      "summary": "KrF vil ha kjernekraft i energimiksen og små modulære reaktorer i drift innen 2040.",
+      "quote": "Sikre at små modulære reaktorer er i drift i Norge innen 2040.",
+      "page": 47,
+      "quote_verified": true
+    },
+    {
+      "issue_id": "strompris",
+      "stance": 1,
+      "salience": 1,
+      "summary": "KrF vil videreføre strømstøtten som beskytter mot de verste pristoppene. Partiet foreslår ikke fastpris eller begrensning av utenlandskabler.",
+      "quote": "Videreføre en strømstøtteordning som skjermer forbruker fra de verste pristoppene",
+      "page": 47,
+      "quote_verified": true
+    },
+    {
+      "issue_id": "rovdyr",
+      "stance": 0,
+      "salience": 1,
+      "summary": "KrF vil ha levedyktige bestander av de store rovdyrene, men også raske uttak av skadedyr, mer effektiv lisensjakt på jerv og at rovdyr holdes innenfor kjerneområdene.",
+      "quote": "Raske uttak av skadedyr, samt å forhindre at bjørn, ulv, jerv og gaupe etablerer bestand utenfor kjerneområdene",
+      "page": 45,
+      "quote_verified": true
+    },
+    {
+      "issue_id": "bil_avgifter",
+      "stance": -1,
+      "salience": 1,
+      "summary": "KrF vil gradvis øke CO2-avgiften og trappe ned avgiftsfordelene for elbiler. Unntaket er lavere engangsavgift for 7–9-setere.",
+      "quote": "Fortsette nedtrappingen av avgiftsfordelene for elbiler.",
+      "page": 50,
+      "quote_verified": true
+    },
+    {
+      "issue_id": "sentralisering",
+      "stance": 2,
+      "salience": 2,
+      "summary": "KrF vil fortsette å flytte statlige arbeidsplasser ut av Oslo og føre en aktiv distriktspolitikk.",
+      "quote": "Fortsette arbeidet for at flere statlige arbeidsplasser skal flytte ut av Oslo.",
+      "page": 54,
+      "quote_verified": true
+    },
+    {
+      "issue_id": "kommunereform",
+      "stance": null,
+      "salience": 1,
+      "summary": "KrF støtter frivillige kommunesammenslåinger og vil beholde fylkeskommunen. Programmet tar ikke stilling til å reversere tidligere sammenslåinger.",
+      "quote": "Legge aktivt til rette for at kommuner kan slå seg sammen dersom det er et lokalt ønske om dette",
+      "page": 54,
+      "quote_verified": true
+    },
+    {
+      "issue_id": "landbruk_stotte",
+      "stance": 2,
+      "salience": 2,
+      "summary": "KrF vil tette inntektsgapet for bønder innen 2027 og øke selvforsyningsgraden til 50 prosent.",
+      "quote": "Tette inntektsgapet mellom bønder og andre grupper innen 2027.",
+      "page": 71,
+      "quote_verified": true
+    },
+    {
+      "issue_id": "innvandring",
+      "stance": -1,
+      "salience": 2,
+      "summary": "KrF vil verne asylinstituttet og føre en human asylpolitikk, samtidig som personer uten lovlig opphold skal returneres raskt. Partiet tar ikke til orde for å ta imot færre.",
+      "quote": "Verne om asylinstituttet. Norsk asylpraksis må være forankret i Flyktningkonvensjonen",
+      "page": 35,
+      "quote_verified": true
+    },
+    {
+      "issue_id": "kvoteflyktninger",
+      "stance": 1,
+      "salience": 1,
+      "summary": "KrF vil ta imot det antallet kvoteflyktninger FNs høykommissær for flyktninger anbefaler.",
+      "quote": "At Norge skal ta imot antall kvoteflyktninger i samsvar med anbefalingene fra FNs høykommissær for flyktninger",
+      "page": 37,
+      "quote_verified": true
+    },
+    {
+      "issue_id": "integrering_krav",
+      "stance": -1,
+      "salience": 2,
+      "summary": "KrF vil senke botidskravet for permanent opphold og satser på gratis norskopplæring i stedet for strengere krav.",
+      "quote": "Senke botidskravet til 3 år for å få permanent opphold for borgere utenfor EØS.",
+      "page": 36,
+      "quote_verified": true
+    },
+    {
+      "issue_id": "eu",
+      "stance": -2,
+      "salience": 2,
+      "summary": "KrF vil beholde dagens tilknytning til EU gjennom EØS og ikke gå inn for medlemskap.",
+      "quote": "Beholde dagens tilknytningsform til EU, og gjennom EØS-avtalen sikre et tett samarbeid med Europa",
+      "page": 76,
+      "quote_verified": true
+    },
+    {
+      "issue_id": "eos",
+      "stance": -2,
+      "salience": 2,
+      "summary": "KrF mener EØS-avtalen og dagens tilknytningsformer er den beste løsningen for Norge.",
+      "quote": "KrF mener at våre nåværende tilknytningsformer er den beste løsningen på Norges forhold til EU.",
+      "page": 76,
+      "quote_verified": true
+    },
+    {
+      "issue_id": "forsvar",
+      "stance": 2,
+      "salience": 2,
+      "summary": "KrF vil øke forsvarsutgiftene til 3 prosent av BNP innen 2027.",
+      "quote": "Øke forsvarsutgiftene til 3 prosent av BNP i 2027.",
+      "page": 75,
+      "quote_verified": true
+    },
+    {
+      "issue_id": "nato",
+      "stance": 2,
+      "salience": 2,
+      "summary": "KrF vil at Norge fortsatt skal være med i NATO, og partiet vil åpne for allierte baser på norsk jord.",
+      "quote": "Åpne for allierte baser på norsk jord.",
+      "page": 75,
+      "quote_verified": true
+    },
+    {
+      "issue_id": "bistand",
+      "stance": 2,
+      "salience": 2,
+      "summary": "KrF vil at minst 1 prosent av BNI skal gå til bistand som reduserer fattigdom.",
+      "quote": "At minst 1 prosent av norsk BNI skal gå til fattigdomsreduserende bistand.",
+      "page": 80,
+      "quote_verified": true
+    },
+    {
+      "issue_id": "israel",
+      "stance": -2,
+      "salience": 2,
+      "summary": "KrF sier nei til boikott av Israel og vil ha tettere diplomatisk samarbeid med landet.",
+      "quote": "Si nei til boikott av Israel.",
+      "page": 78,
+      "quote_verified": true
+    },
+    {
+      "issue_id": "politi",
+      "stance": 1,
+      "salience": 3,
+      "summary": "KrF vil ha mer politi, to politifolk per 1000 innbyggere og strengere straff for blant annet gjengrelatert narkotikasalg og æresmotivert kriminalitet. Det generelle straffenivået skal likevel ligge fast.",
+      "quote": "Sikre god responstid og synlig politi i hele landet, og en bemanning på to polititjenestepersoner pr. 1000 innbyggere.",
+      "page": 20,
+      "quote_verified": true
+    },
+    {
+      "issue_id": "narkotika",
+      "stance": -2,
+      "salience": 2,
+      "summary": "KrF ønsker en restriktiv ruspolitikk der all bruk og besittelse av narkotika fortsatt er forbudt.",
+      "quote": "At all bruk og besittelse av narkotika skal være forbudt.",
+      "page": 24,
+      "quote_verified": true
+    },
+    {
+      "issue_id": "abort",
+      "stance": -2,
+      "salience": 3,
+      "summary": "KrF vil reversere utvidelsen av grensen for selvbestemt abort og erstatte abortloven.",
+      "quote": "KrF vil reversere den radikale utvidelsen av grensen for fri abort vedtatt i desember 2024.",
+      "page": 15,
+      "quote_verified": true
+    },
+    {
+      "issue_id": "bioteknologi",
+      "stance": -2,
+      "salience": 2,
+      "summary": "KrF vil avvikle tidlig ultralyd og NIPT for alle, beholde forbudet mot surrogati og begrense assistert befruktning til parets egne kjønnsceller.",
+      "quote": "Avvikle tilgangen til NIPT for alle gravide.",
+      "page": 16,
+      "quote_verified": true
+    },
+    {
+      "issue_id": "aktiv_dodshjelp",
+      "stance": -2,
+      "salience": 2,
+      "summary": "KrF sier nei til både aktiv dødshjelp og legeassistert selvmord, og vil heller satse på lindrende behandling.",
+      "quote": "Si nei til både dødshjelp (eutanasi) og lege-assistert selvmord",
+      "page": 16,
+      "quote_verified": true
+    },
+    {
+      "issue_id": "kristen_kulturarv",
+      "stance": 2,
+      "salience": 3,
+      "summary": "KrF vil hegne om den kristne kulturarven i samfunnet og skolen, blant annet gjennom KRLE-faget og skolegudstjenester.",
+      "quote": "Hegne om den kristne og humanistiske arven som samfunnets verdigrunnlag, slik det er formulert i Grunnloven § 2.",
+      "page": 56,
+      "quote_verified": true
+    },
+    {
+      "issue_id": "alkohol",
+      "stance": -2,
+      "salience": 2,
+      "summary": "KrF vil ha en restriktiv alkoholpolitikk med høyere avgifter og kortere skjenketid.",
+      "quote": "Øke avgiftene på alkohol til anbefalingene fra særavgiftsutvalget",
+      "page": 49,
+      "quote_verified": true
+    },
+    {
+      "issue_id": "eierskap_stat",
+      "stance": -1,
+      "salience": 1,
+      "summary": "KrF vil ha statlig eierskap der det trengs for sentrale samfunnsoppgaver og foreslår ikke nedsalg. Partiet vil likevel styrke privat eierskap.",
+      "quote": "Sikre statlig eierskap der dette er nødvendig for å sikre sentrale samfunnsoppgaver, kompetansemiljøer og hovedkontorfunksjoner.",
+      "page": 49,
+      "quote_verified": true
+    },
+    {
+      "issue_id": "gründere",
+      "stance": 2,
+      "salience": 2,
+      "summary": "KrF vil gjøre det enklere å starte bedrift med gründerstipend, enklere rapportering og fjerning av formuesskatt på arbeidende kapital.",
+      "quote": "Gjøre det lettere å starte sin egen virksomhet og skape nye arbeidsplasser ved å gi gode rammer for gründere og oppstartsselskaper og styrke tilgangen til risikokapital.",
+      "page": 66,
+      "quote_verified": true
+    },
+    {
+      "issue_id": "ki_teknologi",
+      "stance": -1,
+      "salience": 2,
+      "summary": "KrF støtter digitalisering av offentlig sektor, men vil være føre var med kunstig intelligens og ha sterkere regulering av teknologiselskapene.",
+      "quote": "Innta en føre-var-tilnærming til utvikling og bruk av kunstig intelligens, både i privat og offentlig sektor.",
+      "page": 39,
+      "quote_verified": true
+    },
+    {
+      "issue_id": "bolig_marked",
+      "stance": 0,
+      "salience": 2,
+      "summary": "KrF foreslår noen offentlige virkemidler, som kommunal forkjøpsrett, sterkere Husbank og lokal regulering av korttidsutleie. Samtidig vektlegger partiet selveierlinjen og vil vurdere å avvikle utlånsforskriften.",
+      "quote": "Gi kommunene forkjøpsrett på en større andel av hus og leiligheter i alle utbyggingsprosjekter slik at disse kan sikres til vanskeligstilte på boligmarkedet.",
+      "page": 55,
+      "quote_verified": true
+    }
+  ]
+}

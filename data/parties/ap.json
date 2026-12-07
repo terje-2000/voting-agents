@@ -1,0 +1,431 @@
+{
+  "id": "ap",
+  "name": "Arbeiderpartiet",
+  "short": "Ap",
+  "color": "#e4202c",
+  "source": {
+    "title": "Arbeiderpartiets partiprogram 2025-2029",
+    "url": "https://res.cloudinary.com/arbeiderpartiet/image/upload/fl_attachment:partiprogram-2025-2029/v1/ievv_filestore/130322a45ccf45889bfc6fa4116c5b480cadc1e93e51491f8199451dd231c7c5",
+    "retrieved": "2026-12-07",
+    "pages": 180,
+    "sha256": "92c80583d5eb8d2ceccb8a19b1898b77eef0b51977d94122962fbcadfadc7175"
+  },
+  "extracted_at": "2026-12-07T13:41:06.777Z",
+  "extracted_by": "claude-opus-5-5 via claude-cli",
+  "positions": [
+    {
+      "issue_id": "skatt_niva",
+      "stance": -1,
+      "salience": 2,
+      "summary": "Ap vil holde det samlede skatte- og avgiftsnivået på dagens nivå, ikke senke det.",
+      "quote": "Vi vil holde de samlede skattene og avgiftene på norske privatpersoner og bedrifter på samme nivå som i dag.",
+      "page": 12,
+      "quote_verified": true
+    },
+    {
+      "issue_id": "formuesskatt",
+      "stance": -1,
+      "salience": 1,
+      "summary": "Formuesskatten nevnes ikke direkte, men Ap prioriterer velferd fremfor store skattekutt til de som har mest, og vil at formuende betaler sin rettmessige andel.",
+      "quote": "Vi vil prioritere å styrke velferden og øke støtten til ordninger som er viktige for at folk får bedre råd, fremfor store skattekutt til de som har mest fra før.",
+      "page": 7,
+      "quote_verified": true
+    },
+    {
+      "issue_id": "omfordeling",
+      "stance": 1,
+      "salience": 2,
+      "summary": "Ap vil ha et progressivt skattesystem og bruke finanspolitikken til å redusere forskjeller, men innenfor uendret samlet skattenivå.",
+      "quote": "Et progressivt skattesystem er viktig for økonomisk vekst og fordeling",
+      "page": 12,
+      "quote_verified": true
+    },
+    {
+      "issue_id": "oljefond_bruk",
+      "stance": -2,
+      "salience": 1,
+      "summary": "Ap vil følge handlingsregelen for en forsvarlig innfasing av oljepenger.",
+      "quote": "følge handlingsregelen for en forsvarlig innfasing av oljepenger i norsk økonomi over tid",
+      "page": 13,
+      "quote_verified": true
+    },
+    {
+      "issue_id": "privat_velferd",
+      "stance": -1,
+      "salience": 3,
+      "summary": "Ap vil ha en offentlig styrt og finansiert helsetjeneste, redusere markedsstyringen og regulere private tilbud. Ideelle og private aktører kan supplere, og fritt sykehusvalg videreføres.",
+      "quote": "Vi må derfor regulere private helsetilbud for å sikre at hele befolkningen får likeverdige helsetjenester over hele landet også i fremtiden.",
+      "page": 70,
+      "quote_verified": true
+    },
+    {
+      "issue_id": "sykehus_lokal",
+      "stance": 1,
+      "salience": 2,
+      "summary": "Ap vil ha sterke lokalsykehus og et differensiert fødetilbud i hele landet, men sier ikke uttrykkelig at de skal bevares uansett kostnad.",
+      "quote": "Vi trenger sterke regionsykehus, lokalsykehus og distriktsmedisinske sentre som jobber tett med kommunehelsetjenestene.",
+      "page": 76,
+      "quote_verified": true
+    },
+    {
+      "issue_id": "helseforetak",
+      "stance": 1,
+      "salience": 2,
+      "summary": "Ap vil ha en ny helsereform 25 år etter helseforetaksmodellen, men sier ikke uttrykkelig at modellen skal avvikles.",
+      "quote": "25 år etter innføringen av helseforetaksmodellen er det behov for en ny helsereform for å sikre at ansvaret, oppgavene og den demokratiske styringen av helsetjenesten blir mer sammenhengende",
+      "page": 76,
+      "quote_verified": true
+    },
+    {
+      "issue_id": "tannhelse",
+      "stance": 1,
+      "salience": 2,
+      "summary": "Ap har som mål universell tannhelsehjelp, men vil innføre det trinnvis og begynne med akutt tannhelsehjelp.",
+      "quote": "ha som mål å sikre universell tannhelsehjelp for alle og trinnvis utvide det offentlige ansvaret for tannhelsetjenester",
+      "page": 86,
+      "quote_verified": true
+    },
+    {
+      "issue_id": "eldreomsorg_privat",
+      "stance": null,
+      "salience": 1,
+      "summary": "Programmet tar ikke stilling til fritt valg mellom offentlige og private sykehjem. Det legger vekt på et offentlig kvalitetsløft og at ingen skal måtte kjøpe private tjenester.",
+      "quote": "I Norge skal du ikke behøve å kjøpe private helse- og omsorgstjenester for å få det beste tilbudet når du trenger det.",
+      "page": 8,
+      "quote_verified": true
+    },
+    {
+      "issue_id": "trygd_krav",
+      "stance": 1,
+      "salience": 2,
+      "summary": "Ap vil «stille krav og stille opp», blant annet med arbeidsrettet oppfølging av uføretrygdede og en aktivitetsreform for unge. Samtidig garanterer partiet at sykelønnen ikke kuttes.",
+      "quote": "innføre arbeidsrettet oppfølging for uføretrygd, slik at de som kan jobbe noe, får en reell mulighet til det",
+      "page": 15,
+      "quote_verified": true
+    },
+    {
+      "issue_id": "fagforening",
+      "stance": 2,
+      "salience": 3,
+      "summary": "Ap vil styrke fagforeningene og øke fagforeningsfradraget, særlig for dem under 30 år.",
+      "quote": "stimulere til økt organisasjonsgrad blant både arbeidstakerne og arbeidsgiverne, blant annet ved å øke fagforeningsfradraget generelt, og for dem under 30 år spesielt",
+      "page": 20,
+      "quote_verified": true
+    },
+    {
+      "issue_id": "arbeidsmiljo_fleks",
+      "stance": -2,
+      "salience": 2,
+      "summary": "Ap vil at faste, hele stillinger skal være hovedregelen, og vil styrke regelverket for innleie og arbeidstakervernet.",
+      "quote": "Faste, hele stillinger skal være hovedregelen i norsk arbeidsliv.",
+      "page": 20,
+      "quote_verified": true
+    },
+    {
+      "issue_id": "barnetrygd",
+      "stance": 0,
+      "salience": 1,
+      "summary": "Ap vil beholde barnetrygden som en universell ordning, men lover ingen ny betydelig økning.",
+      "quote": "Arbeiderpartiet har styrket barnetrygden betydelig i regjering, og ønsker å beholde barnetrygden som en universell ordning.",
+      "page": 142,
+      "quote_verified": true
+    },
+    {
+      "issue_id": "privatskoler",
+      "stance": -2,
+      "salience": 2,
+      "summary": "Ap sier nei til nye kommersielle privatskoler og vil ikke øke innslaget av private skoler.",
+      "quote": "fortsatt si nei til etablering av nye kommersielle privatskoler",
+      "page": 53,
+      "quote_verified": true
+    },
+    {
+      "issue_id": "karakterer_tidlig",
+      "stance": 0,
+      "salience": 1,
+      "summary": "Ap vil fortsatt ha kunnskap om elevenes faglige utvikling, men legger hovedvekten på motivasjon og praktisk læring, og ikke på flere prøver eller karakterer.",
+      "quote": "sikre fortsatt kunnskap om elevenes faglige utvikling over tid",
+      "page": 53,
+      "quote_verified": true
+    },
+    {
+      "issue_id": "mobilforbud",
+      "stance": 1,
+      "salience": 2,
+      "summary": "Ap vil innføre 15 års aldersgrense på sosiale medier og begrense skjermbruken i skolen, men nevner ikke et nasjonalt mobilforbud.",
+      "quote": "innføre strengere regelverk for sosiale medier blant barn og unge, inkludert innføre 15 års aldersgrense på sosiale medier",
+      "page": 146,
+      "quote_verified": true
+    },
+    {
+      "issue_id": "oljeleting",
+      "stance": -2,
+      "salience": 3,
+      "summary": "Ap vil utvikle og ikke avvikle sokkelen, og vil fortsette letingen, hovedsakelig i modne områder. Nordland VI og VII og Troms II skal ikke konsekvensutredes.",
+      "quote": "Olje- og gassindustrien skal fortsatt lete, produsere og levere til Europa.",
+      "page": 118,
+      "quote_verified": true
+    },
+    {
+      "issue_id": "klimakutt",
+      "stance": 1,
+      "salience": 3,
+      "summary": "Ap har ambisiøse klimamål (70–75 prosent kutt innen 2035 og høyere CO2-avgift), men vil kutte utslipp samtidig som arbeidsplasser trygges.",
+      "quote": "foreslå at Norges nye klimamål for 2035 er å redusere utslippene med minst 70-75 prosent sammenlignet med utslippsnivået i 1990.",
+      "page": 121,
+      "quote_verified": true
+    },
+    {
+      "issue_id": "vindkraft_land",
+      "stance": 1,
+      "salience": 1,
+      "summary": "Ap vil legge til rette for mer vindkraft og annen fornybar kraft, men skiller ikke uttrykkelig ut vindkraft på land.",
+      "quote": "legge til rette for utbygging av vannkraft, vindkraft, solkraft, fjernvarme og bioenergi",
+      "page": 117,
+      "quote_verified": true
+    },
+    {
+      "issue_id": "kjernekraft",
+      "stance": 1,
+      "salience": 1,
+      "summary": "Ap vil utrede fremtidig produksjon av kjernekraft i Norge, men går ikke lenger enn det.",
+      "quote": "utrede fremtidig produksjon av kjernekraft i Norge",
+      "page": 117,
+      "quote_verified": true
+    },
+    {
+      "issue_id": "strompris",
+      "stance": 2,
+      "salience": 3,
+      "summary": "Ap vil innføre Norgespris, videreføre strømstøtten og ikke fornye eller bygge nye utenlandskabler.",
+      "quote": "ikke erstatte SK1 og SK2 til Danmark og ikke legge til rette for nye utenlandskabler, for å redusere prissmitten fra Europa.",
+      "page": 117,
+      "quote_verified": true
+    },
+    {
+      "issue_id": "rovdyr",
+      "stance": 0,
+      "salience": 1,
+      "summary": "Ap vil videreføre den todelte målsetningen om levedyktige rovviltstammer og aktiv beitebruk. Bestander som ligger over bestandsmålet, skal forvaltes ned til målet.",
+      "quote": "Når en rovviltbestand ligger over bestandsmålet, skal den forvaltes i tråd med det målet som er vedtatt av Stortinget.",
+      "page": 125,
+      "quote_verified": true
+    },
+    {
+      "issue_id": "bil_avgifter",
+      "stance": -1,
+      "salience": 1,
+      "summary": "Ap vil trappe opp CO2-avgiften og bruke klimaavgifter mer, men med tilbakeføring til folk. Programmet lover ikke lavere bilavgifter.",
+      "quote": "trappe opp CO2-avgiften til minst 2000 2020-kroner innen 2030 og varsle opptrappingsplan etter 2030",
+      "page": 121,
+      "quote_verified": true
+    },
+    {
+      "issue_id": "sentralisering",
+      "stance": 1,
+      "salience": 2,
+      "summary": "Ap vil at nye statlige arbeidsplasser skal legges utenfor Oslo og at veksten fordeles mer rettferdig. Partiet sier ikke at eksisterende arbeidsplasser skal flyttes.",
+      "quote": "at nye statlige arbeidsplasser skal legges utenfor Oslo, med mindre helt åpenbare grunner tilsier noe annet.",
+      "page": 133,
+      "quote_verified": true
+    },
+    {
+      "issue_id": "kommunereform",
+      "stance": null,
+      "salience": 0,
+      "summary": "Programmet tar ikke stilling til å reversere kommune- eller fylkessammenslåinger.",
+      "quote": "",
+      "page": null,
+      "quote_verified": false
+    },
+    {
+      "issue_id": "landbruk_stotte",
+      "stance": 2,
+      "salience": 2,
+      "summary": "Ap vil tette inntektsgapet for landbruket innen 2027 og øke selvforsyningen til 50 prosent innen 2030.",
+      "quote": "følge opp planen for å tette inntektsgapet for landbruket innen 2027",
+      "page": 45,
+      "quote_verified": true
+    },
+    {
+      "issue_id": "innvandring",
+      "stance": 0,
+      "salience": 2,
+      "summary": "Ap vil ha en kontrollert, rettferdig og bærekraftig innvandringspolitikk med visse innstramminger i familiegjenforening, men ser også mangfold som en styrke. Partiet setter ikke mål om færre.",
+      "quote": "Arbeiderpartiet ønsker en kontrollert, rettferdig og bærekraftig innvandringspolitikk.",
+      "page": 110,
+      "quote_verified": true
+    },
+    {
+      "issue_id": "kvoteflyktninger",
+      "stance": 0,
+      "salience": 1,
+      "summary": "Ap vil prioritere kvoteflyktninger, men nivået skal ses i sammenheng med øvrige asylankomster. Partiet lover ikke flere.",
+      "quote": "I perioder med lave asylankomster skal UNHCRs anbefalinger om hvor mange kvoteflyktninger Norge bør ta imot, veie tungt.",
+      "page": 111,
+      "quote_verified": true
+    },
+    {
+      "issue_id": "integrering_krav",
+      "stance": 1,
+      "salience": 2,
+      "summary": "Ap vil innføre integreringskontrakter, vurdere sanksjoner ved manglende norskopplæring og gjennomgå reglene for statsborgerskap.",
+      "quote": "vurdere nye sanksjonsmuligheter dersom personer med familieinnvandringstillatelse ikke gjennomfører opplæringstilbud i norsk og samfunnsfag",
+      "page": 111,
+      "quote_verified": true
+    },
+    {
+      "issue_id": "eu",
+      "stance": 0,
+      "salience": 1,
+      "summary": "Ap har tidligere anbefalt ja til EU og ønsker sterkt europeisk samarbeid, men programmet åpner for ulike syn, og et eventuelt medlemskapsspørsmål skal opp på et nytt landsmøte.",
+      "quote": "Ved to tidligere folkeavstemninger har vi derfor anbefalt å si ja til norsk medlemskap. Samtidig er det rom for ulike syn i EU-spørsmålet.",
+      "page": 169,
+      "quote_verified": true
+    },
+    {
+      "issue_id": "eos",
+      "stance": -2,
+      "salience": 3,
+      "summary": "Ap garanterer for EØS-avtalen.",
+      "quote": "garantere for EØS-avtalen og bruke mulighetene som ligger i den til å ivareta Norges interesser på best mulig måte",
+      "page": 32,
+      "quote_verified": true
+    },
+    {
+      "issue_id": "forsvar",
+      "stance": 2,
+      "salience": 3,
+      "summary": "Ap vil styrke forsvarsevnen fundamentalt, oppfylle NATOs toprosentmål og gjennomføre forsvarsløftet.",
+      "quote": "Med Arbeiderpartiet i regjering oppfyller Norge NATOs toprosentmål.",
+      "page": 176,
+      "quote_verified": true
+    },
+    {
+      "issue_id": "nato",
+      "stance": 2,
+      "salience": 3,
+      "summary": "Ap ser NATO som hjørnesteinen for norsk sikkerhet og vil legge til rette for alliert trening og øving i Norge.",
+      "quote": "NATO er hjørnesteinen for norsk sikkerhet.",
+      "page": 167,
+      "quote_verified": true
+    },
+    {
+      "issue_id": "bistand",
+      "stance": 2,
+      "salience": 2,
+      "summary": "Ap vil bruke én prosent av BNI på bistand.",
+      "quote": "bruke én prosent av brutto nasjonalinntekt på bistand",
+      "page": 173,
+      "quote_verified": true
+    },
+    {
+      "issue_id": "israel",
+      "stance": null,
+      "salience": 1,
+      "summary": "Programmet kritiserer okkupasjonen og krigen i Gaza og sier at handels- og investeringspolitikken skal bidra til at folkeretten følges, men foreslår ikke sanksjoner eller uttrekk fra Oljefondet.",
+      "quote": "Vår eierskaps-, handels- og investeringspolitikk skal bidra til at folkeretten følges.",
+      "page": 168,
+      "quote_verified": true
+    },
+    {
+      "issue_id": "politi",
+      "stance": 2,
+      "salience": 3,
+      "summary": "Ap vil styrke politiet med økt grunnbemanning og lokal forankring, og vil ha strengere straffer for gjengvold og gjengenes våpenbruk.",
+      "quote": "at gjengenes våpenbruk skal få strengere konsekvenser, og at det innføres strengere straffer mot gjengvold",
+      "page": 101,
+      "quote_verified": true
+    },
+    {
+      "issue_id": "narkotika",
+      "stance": -1,
+      "salience": 2,
+      "summary": "Ap vil opprettholde forbudet mot narkotika, men vil at personer med rusproblemer skal møtes med helsehjelp fremfor straff.",
+      "quote": "Arbeiderpartiet vil opprettholde forbud mot narkotiske stoffer for å begrense tilgjengelighet og hindre sosial aksept for bruk og salg.",
+      "page": 104,
+      "quote_verified": true
+    },
+    {
+      "issue_id": "abort",
+      "stance": 1,
+      "salience": 1,
+      "summary": "Ap vil forsvare den gjennomførte utvidelsen av selvbestemt abort, men foreslår ingen ytterligere utvidelse.",
+      "quote": "forsvare utvidelsen av selvbestemmelsen i abortloven og styrke oppfølgingen av kvinner som ønsker oppfølging etter abort",
+      "page": 84,
+      "quote_verified": true
+    },
+    {
+      "issue_id": "bioteknologi",
+      "stance": null,
+      "salience": 0,
+      "summary": "Programmet tar ikke stilling til bioteknologiloven.",
+      "quote": "",
+      "page": null,
+      "quote_verified": false
+    },
+    {
+      "issue_id": "aktiv_dodshjelp",
+      "stance": null,
+      "salience": 0,
+      "summary": "Programmet tar ikke stilling til aktiv dødshjelp.",
+      "quote": "",
+      "page": null,
+      "quote_verified": false
+    },
+    {
+      "issue_id": "kristen_kulturarv",
+      "stance": 0,
+      "salience": 1,
+      "summary": "Ap anerkjenner den kristne og humanistiske arven og vil sikre Den norske kirke, men vektlegger et livssynsåpent samfunn.",
+      "quote": "Norge har en kristen og humanistisk arv, men antallet og mangfoldet i tros- og livssynssamfunn har vokst betydelig.",
+      "page": 138,
+      "quote_verified": true
+    },
+    {
+      "issue_id": "alkohol",
+      "stance": -1,
+      "salience": 1,
+      "summary": "Ap vil føre en restriktiv alkoholpolitikk og beholde Vinmonopolet, men åpner for gårdssalg fra småprodusenter og for drikking i avgrensede parker.",
+      "quote": "føre en restriktiv alkoholpolitikk og opprettholde Vinmonopolets samfunnsrolle",
+      "page": 73,
+      "quote_verified": true
+    },
+    {
+      "issue_id": "eierskap_stat",
+      "stance": -2,
+      "salience": 2,
+      "summary": "Ap vil utvikle og forsterke et aktivt statlig eierskap, særlig i selskaper som forvalter naturressurser.",
+      "quote": "utvikle og forsterke det aktive statlige eierskapet",
+      "page": 32,
+      "quote_verified": true
+    },
+    {
+      "issue_id": "gründere",
+      "stance": 1,
+      "salience": 2,
+      "summary": "Ap vil forenkle regelverket, øke tilgangen på risikokapital og fjerne hindringer for å etablere aksjeselskap, men foreslår ikke lavere skatt på arbeidende kapital.",
+      "quote": "Det skal være enkelt å gå fra idé til bedrift i Norge.",
+      "page": 36,
+      "quote_verified": true
+    },
+    {
+      "issue_id": "ki_teknologi",
+      "stance": 0,
+      "salience": 2,
+      "summary": "Ap vil utnytte mulighetene i KI og digitalisering, men vil samtidig regulere teknologien og begrense teknologigigantenes dominans. Partiet vil altså ikke ha mindre streng regulering.",
+      "quote": "utnytte mulighetene i kunstig intelligens, samtidig som vi beskytter innbyggerne mot de negative sidene ved utviklingen",
+      "page": 145,
+      "quote_verified": true
+    },
+    {
+      "issue_id": "bolig_marked",
+      "stance": 1,
+      "salience": 3,
+      "summary": "Ap vil ha en aktiv statlig boligpolitikk med en sterkere Husbank, flere rimelige leieboliger, tidsubegrensede leiekontrakter og tilsyn med utleiemarkedet. Eierlinja ligger likevel fast.",
+      "quote": "Boligpolitikken kan ikke overlates til å styres av markedet alene, og det kan ikke ses isolert fra andre deler av samfunnsutviklingen.",
+      "page": 26,
+      "quote_verified": true
+    }
+  ]
+}

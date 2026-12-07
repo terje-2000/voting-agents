@@ -1,0 +1,431 @@
+{
+  "id": "mdg",
+  "name": "Miljøpartiet De Grønne",
+  "short": "MDG",
+  "color": "#6a9325",
+  "source": {
+    "title": "MDGs arbeidsprogram 2025-2029",
+    "url": "https://mdg.no/_service/505809/download/id/1506077/name/MDGs+arbeidsprogram+2025-2029.pdf",
+    "retrieved": "2026-12-07",
+    "pages": 112,
+    "sha256": "8016e77b8191c2171029b1414309c2ebdc999beefc925b5380cdf6cf93db1dec"
+  },
+  "extracted_at": "2026-12-07T13:44:07.375Z",
+  "extracted_by": "claude-opus-5-5 via claude-cli",
+  "positions": [
+    {
+      "issue_id": "skatt_niva",
+      "stance": -1,
+      "salience": 2,
+      "summary": "MDG vil ikke senke det samlede skattenivået. Partiet vil ha høyere skatt for de høyeste inntektene og mer miljøavgifter, men lavere skatt for folk med lav inntekt.",
+      "quote": "Ha et progressivt og mer omfordelende skattesystem med større bunnfradrag og høyere sats for de høyeste inntektene.",
+      "page": 49,
+      "quote_verified": true
+    },
+    {
+      "issue_id": "formuesskatt",
+      "stance": -1,
+      "salience": 1,
+      "summary": "MDG vil beholde formuesskatten. Bunnfradraget skal økes kraftig, mens satsen for de aller største formuene skal opp.",
+      "quote": "Øke bunnfradraget i formuesskatten kraftig og øke skattesatsen for de aller største formuene.",
+      "page": 49,
+      "quote_verified": true
+    },
+    {
+      "issue_id": "omfordeling",
+      "stance": 2,
+      "salience": 3,
+      "summary": "MDG vil omfordele mer, blant annet med doblet barnetrygd, høyere skatt for dem som tjener mest og lavere skatt for lavinntektsgrupper.",
+      "quote": "MDG vil doble barnetrygden, øke skattene til dem som tjener mest",
+      "page": 3,
+      "quote_verified": true
+    },
+    {
+      "issue_id": "oljefond_bruk",
+      "stance": 2,
+      "salience": 2,
+      "summary": "MDG vil hvert år overføre et beløp på 1 prosent av BNI fra oljefondet til klima og natur i utviklingsland, uavhengig av handlingsregelen.",
+      "quote": "At et beløp tilsvarende én prosent av nasjonalinntekten (BNI) overføres årlig fra Statens Pensjonsfond Utland til klimatiltak, klimatilpasning og naturbevaring i utviklingsland uavhengig av handlingsregelen.",
+      "page": 108,
+      "quote_verified": true
+    },
+    {
+      "issue_id": "privat_velferd",
+      "stance": 0,
+      "salience": 1,
+      "summary": "MDG vil ha et sterkt offentlig velferdstilbud. Private og særlig ideelle aktører kan utfylle det, men partiet ønsker ikke en tydelig større rolle for kommersielle aktører.",
+      "quote": "De Grønne vil sikre et fortsatt sterkt offentlig velferdstilbud til alle. Private og ideelle aktører kan utfylle de offentlige tjenestene og gi et større mangfold.",
+      "page": 19,
+      "quote_verified": true
+    },
+    {
+      "issue_id": "sykehus_lokal",
+      "stance": 2,
+      "salience": 2,
+      "summary": "MDG vil bevare lokalsykehus i hele landet og fødestuer, og er imot sentralisering til storsykehus.",
+      "quote": "Bevare og utvikle Ullevål sykehus og lokalsykehusene i Innlandet, fremfor å sentralisere i storsykehus på Gaustad og Moelv.",
+      "page": 39,
+      "quote_verified": true
+    },
+    {
+      "issue_id": "helseforetak",
+      "stance": 2,
+      "salience": 2,
+      "summary": "MDG vil erstatte helseforetaksmodellen med en forvaltningsbasert modell, slik Skottland har gjort.",
+      "quote": "Erstatte helseforetaksmodellen med en forvaltningsbasert modell",
+      "page": 39,
+      "quote_verified": true
+    },
+    {
+      "issue_id": "tannhelse",
+      "stance": 1,
+      "salience": 1,
+      "summary": "MDG vil at tannhelse på sikt skal inn i refusjonsordningen, slik som andre helsetjenester.",
+      "quote": "Gå inn for at tannhelse på sikt skal inn i refusjonsordningen slik som andre helsetjenester.",
+      "page": 38,
+      "quote_verified": true
+    },
+    {
+      "issue_id": "eldreomsorg_privat",
+      "stance": 0,
+      "salience": 1,
+      "summary": "Programmet sier ikke noe om fritt valg mellom private og offentlige tjenester. Det åpner bare for ideelle aktører som avlaster de kommunale tjenestene.",
+      "quote": "Slippe til ideelle aktører der disse kan avlaste de kommunale helsetjenestene.",
+      "page": 37,
+      "quote_verified": true
+    },
+    {
+      "issue_id": "trygd_krav",
+      "stance": -2,
+      "salience": 2,
+      "summary": "MDG vil prøve ut å fjerne aktivitetskrav for mottakere av trygd og sosialhjelp, og heller gi en rett til aktivitet.",
+      "quote": "Jobbe for forsøksordning om å fjerne aktivitetskrav og andre begrensninger for de som mottar dagpenger, sosialstønad",
+      "page": 23,
+      "quote_verified": true
+    },
+    {
+      "issue_id": "fagforening",
+      "stance": 1,
+      "salience": 1,
+      "summary": "MDG vil legge til rette for høy organisasjonsgrad og godt partssamarbeid. Fagforeningsfradraget nevnes ikke.",
+      "quote": "Vi vil legge til rette for høy organisasjonsgrad, en sterk arbeidsmiljølov og godt samarbeid mellom partene i arbeidslivet og staten.",
+      "page": 19,
+      "quote_verified": true
+    },
+    {
+      "issue_id": "arbeidsmiljo_fleks",
+      "stance": -1,
+      "salience": 1,
+      "summary": "MDG vil verne om fast ansettelse og en sterk arbeidsmiljølov. Partiet åpner bare for innleie av ekspertise til klart avgrensede prosjekter.",
+      "quote": "De Grønne vil verne om grunnleggende rettigheter i arbeidslivet, som fast ansettelse og innflytelse over egne arbeidsvilkår.",
+      "page": 19,
+      "quote_verified": true
+    },
+    {
+      "issue_id": "barnetrygd",
+      "stance": 2,
+      "salience": 3,
+      "summary": "MDG vil doble barnetrygden og skattlegge den, øke den med 50 prosent ekstra for enslige forsørgere og prisjustere den hvert år.",
+      "quote": "doble og skattlegge barnetrygden, øke barnetrygden for enslige forsørgere med 50 prosent",
+      "page": 20,
+      "quote_verified": true
+    },
+    {
+      "issue_id": "privatskoler",
+      "stance": 0,
+      "salience": 1,
+      "summary": "MDG vil bare beholde dagens adgang til å starte ikke-kommersielle private skoler med en annen pedagogisk eller religiøs profil.",
+      "quote": "Beholde adgangen til å etablere ikke-kommersielle private skoler med annen pedagogisk eller religiøs profil.",
+      "page": 30,
+      "quote_verified": true
+    },
+    {
+      "issue_id": "karakterer_tidlig",
+      "stance": -2,
+      "salience": 2,
+      "summary": "MDG vil ha færre prøver og kartlegginger, mindre målstyring, og avvikle nasjonale prøver i dagens form.",
+      "quote": "Redusere den samlede mengden prøver og kartlegginger i skolen, herunder avvikling av nasjonale prøver i dagens form",
+      "page": 29,
+      "quote_verified": true
+    },
+    {
+      "issue_id": "mobilforbud",
+      "stance": 2,
+      "salience": 2,
+      "summary": "MDG vil ha nasjonale regler som sikrer mobilfri skole, med enkelte unntak, og en aldersgrense på 15 år for sosiale medier.",
+      "quote": "Innføre nasjonale regler som sikrer en mobilfri skole.",
+      "page": 29,
+      "quote_verified": true
+    },
+    {
+      "issue_id": "oljeleting",
+      "stance": 2,
+      "salience": 3,
+      "summary": "MDG vil stanse all leting etter ny olje og gass umiddelbart og avvikle norsk olje- og gassproduksjon innen 2040.",
+      "quote": "Umiddelbart stanse all leting etter nye olje- og gassforekomster.",
+      "page": 45,
+      "quote_verified": true
+    },
+    {
+      "issue_id": "klimakutt",
+      "stance": 2,
+      "salience": 3,
+      "summary": "MDG vil kutte minst 80 prosent av de norske utslippene innen 2035 og nå netto null i 2045, blant annet ved å fase ut oljeindustrien.",
+      "quote": "kutte minst 80 prosent av våre territorielle utslipp innen 2035",
+      "page": 7,
+      "quote_verified": true
+    },
+    {
+      "issue_id": "vindkraft_land",
+      "stance": -1,
+      "salience": 2,
+      "summary": "MDG satser på havvind og på vindkraft bare på allerede nedbygde arealer. Partiet vil ikke bygge ut i urørt natur.",
+      "quote": "Ved å legge til rette for solceller på tak, og vindkraft til havs og på allerede nedbygde arealer",
+      "page": 5,
+      "quote_verified": true
+    },
+    {
+      "issue_id": "kjernekraft",
+      "stance": 1,
+      "salience": 1,
+      "summary": "MDG åpner for å utrede og bygge kjernekraftverk, men på strenge vilkår og uten at det forsinker omstillingen bort fra petroleum.",
+      "quote": "Åpne for utreding og etablering av kjernekraftverk, som ikke bidrar til å forsinke omstillingen bort fra petroleum.",
+      "page": 17,
+      "quote_verified": true
+    },
+    {
+      "issue_id": "strompris",
+      "stance": -1,
+      "salience": 2,
+      "summary": "MDG vil ha flat strømstøtte og bedre prisregulering, men vil beholde og øke antallet utenlandskabler. Partiet støtter altså bare den ene delen av påstanden.",
+      "quote": "Beholde, fornye og øke antallet mellomlandsforbindelser",
+      "page": 17,
+      "quote_verified": true
+    },
+    {
+      "issue_id": "rovdyr",
+      "stance": -2,
+      "salience": 2,
+      "summary": "MDG vil ha betydelig større bestander av ulv og andre rovdyr og vil avvikle rovviltnemndene.",
+      "quote": "betydelig større bestander av ulv, gaupe, jerv, bjørn og kongeørn",
+      "page": 9,
+      "quote_verified": true
+    },
+    {
+      "issue_id": "bil_avgifter",
+      "stance": -2,
+      "salience": 2,
+      "summary": "MDG vil øke avgiftene på fossilt drivstoff, innføre moms på elbil og vurdere veiprising.",
+      "quote": "Trappe opp avgiftene på fossilt drivstoff",
+      "page": 94,
+      "quote_verified": true
+    },
+    {
+      "issue_id": "sentralisering",
+      "stance": 1,
+      "salience": 1,
+      "summary": "MDG vil jobbe aktivt for at flere statlige arbeidsplasser legges utenfor Oslo.",
+      "quote": "Aktivt jobbe for at flere statlige arbeidsplasser legges utenfor Oslo.",
+      "page": 79,
+      "quote_verified": true
+    },
+    {
+      "issue_id": "kommunereform",
+      "stance": 0,
+      "salience": 1,
+      "summary": "MDG er mot tvangssammenslåing og gir insentiver til frivillige sammenslåinger. Programmet sier ingenting om å reversere sammenslåinger.",
+      "quote": "Gi insentiver til frivillige kommunesammenslåinger, men ikke bruke tvang som virkemiddel i en ny kommunereform.",
+      "page": 77,
+      "quote_verified": true
+    },
+    {
+      "issue_id": "landbruk_stotte",
+      "stance": 1,
+      "salience": 2,
+      "summary": "MDG vil øke selvforsyningen, tette inntektsgapet for bønder og styrke tilskudd til små bruk og grøntproduksjon. Samtidig vil partiet vri støtten bort fra husdyrproduksjon.",
+      "quote": "Oppnå mål om 60 prosent selvforsyning innen 2030 ved å prioritere dyrking av grønnsaker, korn, belgvekster, sopp, frukt og bær",
+      "page": 52,
+      "quote_verified": true
+    },
+    {
+      "issue_id": "innvandring",
+      "stance": -2,
+      "salience": 2,
+      "summary": "MDG vil ha en liberal flyktning- og innvandringspolitikk, med flere kvoteflyktninger, amnesti for papirløse og enklere arbeidsinnvandring.",
+      "quote": "Vi har lagt bak oss kappløpet om å stenge grenser.",
+      "page": 98,
+      "quote_verified": true
+    },
+    {
+      "issue_id": "kvoteflyktninger",
+      "stance": 2,
+      "salience": 2,
+      "summary": "MDG vil ta imot flere kvoteflyktninger enn i dag, minst det FN anbefaler.",
+      "quote": "Ta imot flere kvoteflyktninger enn i dag.",
+      "page": 103,
+      "quote_verified": true
+    },
+    {
+      "issue_id": "integrering_krav",
+      "stance": -1,
+      "salience": 1,
+      "summary": "MDG vil heller lempe på kravene, blant annet med lavere inntektskrav for familiegjenforening og en foreldelsesfrist for å tilbakekalle statsborgerskap.",
+      "quote": "Redusere inntektskravet for familiegjenforening",
+      "page": 104,
+      "quote_verified": true
+    },
+    {
+      "issue_id": "eu",
+      "stance": 2,
+      "salience": 2,
+      "summary": "MDG vil starte nye forhandlinger med sikte på norsk EU-medlemskap, med folkeavstemning om avtalen.",
+      "quote": "Gå inn for nye forhandlinger med EU med sikte på norsk EU-medlemskap, der avtalen må godkjennes ved folkeavstemning.",
+      "page": 107,
+      "quote_verified": true
+    },
+    {
+      "issue_id": "eos",
+      "stance": -2,
+      "salience": 2,
+      "summary": "MDG vil bevare EØS-avtalen fram til et eventuelt EU-medlemskap.",
+      "quote": "Frem til dette vil vi bevare EØS-avtalen og ta igjen etterslepet på gjennomføring av EØS-relevante rettsakter.",
+      "page": 107,
+      "quote_verified": true
+    },
+    {
+      "issue_id": "forsvar",
+      "stance": 1,
+      "salience": 2,
+      "summary": "MDG støtter opprusting av forsvaret og langtidsplanen, men nevner ingen konkret kraftig budsjettøkning eller noe prosentmål.",
+      "quote": "støtter De Grønne norsk NATO-medlemskap og opprusting av norsk forsvar som en nødvendighet i den tiden vi lever i.",
+      "page": 100,
+      "quote_verified": false
+    },
+    {
+      "issue_id": "nato",
+      "stance": 2,
+      "salience": 2,
+      "summary": "MDG støtter NATO-medlemskap og tettere samarbeid om utstasjonering av allierte tropper i Norge.",
+      "quote": "Satse på tettere samarbeid med europeiske allierte om omforente områder for utstasjonering av allierte tropper på norsk jord.",
+      "page": 105,
+      "quote_verified": true
+    },
+    {
+      "issue_id": "bistand",
+      "stance": 2,
+      "salience": 2,
+      "summary": "MDG vil bruke minst 1 prosent av BNI på bistand, uten å regne med flyktningutgifter i Norge, og i tillegg ha en egen klima- og naturprosent.",
+      "quote": "At minst én prosent av Norges brutto nasjonalinntekt (BNI) skal gå til humanitær bistand og fattigdomsreduksjon",
+      "page": 110,
+      "quote_verified": true
+    },
+    {
+      "issue_id": "israel",
+      "stance": 1,
+      "salience": 1,
+      "summary": "MDG vil arbeide mot okkupasjonen av Palestina, gjøre handel med okkupasjonsmakten i okkuperte områder ulovlig og styrke etikkrådet, men nevner ikke Israel med navn eller boikott.",
+      "quote": "Norsk handel med parter fra den okkuperende makten i ulovlig okkuperte områder må regnes som lovstridig.",
+      "page": 103,
+      "quote_verified": true
+    },
+    {
+      "issue_id": "politi",
+      "stance": 0,
+      "salience": 1,
+      "summary": "MDG vil ha et politi som er til stede i hele landet, men går imot generell bevæpning og vil heller ha alternativer til fengsel enn strengere straffer.",
+      "quote": "Arbeide for tilstedeværende politi i hele landet, med forsvarlig responstid og tilstrekkelig kapasitet",
+      "page": 79,
+      "quote_verified": true
+    },
+    {
+      "issue_id": "narkotika",
+      "stance": 2,
+      "salience": 2,
+      "summary": "MDG vil fjerne straff for bruk og besittelse av brukerdoser og legalisere regulert salg av cannabis.",
+      "quote": "Fjerne straff for bruk og besittelse av brukerdoser av rusmidler i tråd med Rusreformutvalgets anbefaling.",
+      "page": 40,
+      "quote_verified": true
+    },
+    {
+      "issue_id": "abort",
+      "stance": 1,
+      "salience": 1,
+      "summary": "MDG vil erstatte abortnemnda med et frivillig støtteorgan og utrede å grunnlovsfeste reproduktiv selvbestemmelse. Ukegrensen nevnes ikke.",
+      "quote": "Erstatte dagens abortnemnd med et rådgivende og støttende organ",
+      "page": 62,
+      "quote_verified": true
+    },
+    {
+      "issue_id": "bioteknologi",
+      "stance": null,
+      "salience": 0,
+      "summary": "Programmet tar ikke stilling til liberalisering av bioteknologiloven.",
+      "quote": "",
+      "page": null,
+      "quote_verified": false
+    },
+    {
+      "issue_id": "aktiv_dodshjelp",
+      "stance": -1,
+      "salience": 1,
+      "summary": "MDG vil vente med å utrede aktiv dødshjelp til en livshjelps- og palliasjonsreform er gjennomført.",
+      "quote": "Avvente å utrede aktiv dødshjelp til Norge har fått en livshjelps- og palliasjonsreform",
+      "page": 38,
+      "quote_verified": true
+    },
+    {
+      "issue_id": "kristen_kulturarv",
+      "stance": -1,
+      "salience": 1,
+      "summary": "MDG vil ha et livssynsåpent samfunn som behandler alle tros- og livssynssamfunn likt, uten særstilling for kristendommen.",
+      "quote": "Sikre et livssynsåpent samfunn, anerkjenne troens betydning i mange menneskers liv, og likebehandle alle tros- og livssynssamfunn.",
+      "page": 84,
+      "quote_verified": true
+    },
+    {
+      "issue_id": "alkohol",
+      "stance": -1,
+      "salience": 1,
+      "summary": "MDG vil videreføre en restriktiv alkoholpolitikk med Vinmonopolet og fjerne innreisekvotene, men vil åpne for at kommuner kan tillate drikking i enkelte parker.",
+      "quote": "Videreføre en restriktiv politikk for omsetning av alkohol gjennom å beholde Vinmonopolet og fjerne innreisekvotene.",
+      "page": 41,
+      "quote_verified": true
+    },
+    {
+      "issue_id": "eierskap_stat",
+      "stance": -1,
+      "salience": 1,
+      "summary": "MDG vil at det offentlige som hovedregel skal eie kritisk infrastruktur, og vil bruke statlig eierskap aktivt, blant annet i Equinor.",
+      "quote": "Slik infrastruktur skal som hovedregel eies av det offentlige eller samvirker.",
+      "page": 49,
+      "quote_verified": true
+    },
+    {
+      "issue_id": "gründere",
+      "stance": 1,
+      "salience": 2,
+      "summary": "MDG vil gjøre det enklere for gründere med mer risikokapital, enklere rapportering og bedre formuesverdsettelse for oppstartsselskaper, men vil samtidig øke skatten på de største formuene.",
+      "quote": "Gjøre det enklere å starte og drive små bedrifter ved å forenkle rapporteringspraksis og samspillet med regulerende myndigheter og virkemiddelapparat.",
+      "page": 48,
+      "quote_verified": true
+    },
+    {
+      "issue_id": "ki_teknologi",
+      "stance": -1,
+      "salience": 2,
+      "summary": "MDG vil bygge offentlig infrastruktur for kunstig intelligens, men vil regulere strengt etter føre-var-prinsippet og EUs AI Act.",
+      "quote": "De Grønne vil være i forkant med regulering og bruke føre-var-prinsipper for å sikre en sunn utvikling.",
+      "page": 58,
+      "quote_verified": true
+    },
+    {
+      "issue_id": "bolig_marked",
+      "stance": 2,
+      "salience": 2,
+      "summary": "MDG vil gjenreise den sosiale boligpolitikken med allmennboliger, ikke-kommersielle utleieselskaper og strengere regulering av korttidsutleie.",
+      "quote": "Legge til rette for etablering av allmennboliger og utvikling av ikke-kommersielle utleieselskaper eid av ideelle organisasjoner og det offentlige.",
+      "page": 24,
+      "quote_verified": true
+    }
+  ]
+}

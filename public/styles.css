@@ -1,0 +1,56 @@
+:root {
+  --bg: #f6f5f1; --card: #fff; --ink: #1d1d1b; --muted: #6b6a66; --line: #e4e2dc;
+  --accent: #1f4e79; --accent-ink: #fff; --user: #1f4e79; --agent: #fff; --danger: #a4262c;
+  font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--ink); line-height: 1.5; }
+.top { position: sticky; top: 0; z-index: 2; display: flex; justify-content: space-between; align-items: center; padding: 12px 20px; background: var(--bg); border-bottom: 1px solid var(--line); }
+.brand { font-weight: 700; letter-spacing: .02em; }
+.timer { font-variant-numeric: tabular-nums; color: var(--muted); font-size: 14px; }
+main { max-width: 720px; margin: 0 auto; padding: 20px 16px 40px; }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 22px; margin-bottom: 16px; }
+h1 { font-size: 26px; line-height: 1.2; margin: 0 0 12px; }
+h2 { font-size: 18px; margin: 0 0 8px; }
+h3 { font-size: 16px; margin: 0 0 6px; }
+a { color: var(--accent); }
+.muted { color: var(--muted); } .small { font-size: 13px; }
+.privacy { background: #f3f6f9; border-radius: 10px; padding: 14px 16px; margin: 16px 0; font-size: 14px; }
+.privacy ul { padding-left: 18px; margin: 6px 0 12px; }
+.check { display: flex; gap: 10px; align-items: flex-start; margin: 10px 0; cursor: pointer; }
+.check input { margin-top: 4px; }
+button { font: inherit; cursor: pointer; border-radius: 10px; border: 1px solid var(--line); background: #fff; padding: 10px 16px; }
+button.primary { background: var(--accent); color: var(--accent-ink); border-color: var(--accent); }
+button:disabled { opacity: .5; cursor: default; }
+button.link { background: none; border: none; color: var(--muted); text-decoration: underline; padding: 6px 0; }
+button.danger { color: var(--danger); border-color: var(--danger); margin-top: 12px; }
+
+.messages { display: flex; flex-direction: column; gap: 12px; padding-bottom: 12px; }
+.msg { max-width: 85%; padding: 12px 15px; border-radius: 16px; white-space: pre-wrap; }
+.msg.assistant { align-self: flex-start; background: var(--agent); border: 1px solid var(--line); border-bottom-left-radius: 4px; }
+.msg.user { align-self: flex-end; background: var(--user); color: #fff; border-bottom-right-radius: 4px; }
+.msg.typing { color: var(--muted); font-style: italic; }
+.msg.error { align-self: center; background: #fdecea; color: var(--danger); font-size: 14px; }
+.quick { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 10px; }
+.quick button { font-size: 14px; padding: 7px 12px; border-radius: 999px; }
+.composer { display: flex; gap: 8px; position: sticky; bottom: 0; background: var(--bg); padding: 8px 0; }
+.composer textarea { flex: 1; font: inherit; padding: 10px 12px; border-radius: 12px; border: 1px solid var(--line); resize: vertical; min-height: 48px; }
+.chat-actions { text-align: center; }
+
+.headline { font-size: 17px; }
+.bars { display: flex; flex-direction: column; gap: 8px; margin: 16px 0; }
+.bar { display: grid; grid-template-columns: 150px 1fr 48px; align-items: center; gap: 10px; font-size: 14px; }
+.bar .track { background: #eeece6; border-radius: 6px; height: 14px; overflow: hidden; }
+.bar .fill { height: 100%; border-radius: 6px; }
+.bar .pct { text-align: right; font-variant-numeric: tabular-nums; }
+.party-card .score { float: right; font-weight: 700; }
+.tags { display: flex; flex-wrap: wrap; gap: 6px; margin: 6px 0; }
+.tag { font-size: 12px; padding: 3px 8px; border-radius: 999px; background: #e8f1e8; }
+.tag.diff { background: #f8e8e6; }
+details { margin-top: 10px; font-size: 14px; }
+details table { width: 100%; border-collapse: collapse; margin-top: 8px; }
+details td, details th { text-align: left; padding: 6px 4px; border-top: 1px solid var(--line); vertical-align: top; }
+.quote { color: var(--muted); font-style: italic; }
+.profile-section { margin: 10px 0; font-size: 14px; }
+.profile-section ul { padding-left: 18px; margin: 4px 0; }
+@media (max-width: 520px) { .bar { grid-template-columns: 90px 1fr 40px; } .msg { max-width: 92%; } }

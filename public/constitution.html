@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="nb">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Grunnlov for valgomat-agenten</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <main><article class="card" id="doc">Laster…</article></main>
+  <script type="module">
+    // Tiny markdown renderer for headings, lists, bold and paragraphs: enough for CONSTITUTION.md.
+    const md = await (await fetch("/api/constitution")).text();
+    const esc = (s) => s.replace(/[&<>]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;" })[c]);
+    const inline = (s) => esc(s).replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>").replace(/\*(.+?)\*/g, "<em>$1</em>");
+    let html = "", list = null;
+    for (const line of md.split("\n")) {
+      const li = line.match(/^\s*(?:-|\d+\.)\s+(.*)/);
+      if (li) { if (!list) { list = /^\s*\d/.test(line) ? "ol" : "ul"; html += `<${list}>`; } html += `<li>${inline(li[1])}</li>`; continue; }
+      if (list) { html += `</${list}>`; list = null; }
+      const h = line.match(/^(#{1,3})\s+(.*)/);
+      if (h) html += `<h${h[1].length}>${inline(h[2])}</h${h[1].length}>`;
+      else if (line.trim() === "---") html += "<hr>";
+      else if (line.trim()) html += `<p>${inline(line)}</p>`;
+    }
+    if (list) html += `</${list}>`;
+    document.getElementById("doc").innerHTML = html;
+  </script>
+</body>
+</html>

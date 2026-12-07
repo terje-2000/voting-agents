@@ -1,0 +1,431 @@
+{
+  "id": "frp",
+  "name": "Fremskrittspartiet",
+  "short": "FrP",
+  "color": "#004a86",
+  "source": {
+    "title": "Fremskrittspartiets partiprogram 2025-2029: Mer frihet",
+    "url": "https://www.frp.no/files/Program/2025/Program-2025-2029.pdf",
+    "retrieved": "2026-12-07",
+    "pages": 125,
+    "sha256": "fb99fa892f870442b907139bf3069dddb7041ddc905d007bd8ce92f0c4d29b68"
+  },
+  "extracted_at": "2026-12-07T13:41:00.852Z",
+  "extracted_by": "claude-opus-5-5 via claude-cli",
+  "positions": [
+    {
+      "issue_id": "skatt_niva",
+      "stance": 2,
+      "salience": 3,
+      "summary": "Partiet har sterk nedsettelse av skatter og avgifter som hovedmål.",
+      "quote": "Hovedmålet er sterk nedsettelse av skatter, avgifter og offentlige inngrep",
+      "page": 5,
+      "quote_verified": true
+    },
+    {
+      "issue_id": "formuesskatt",
+      "stance": 2,
+      "salience": 3,
+      "summary": "Partiet vil avvikle formuesskatten.",
+      "quote": "Fremskrittspartiet ønsker å avvikle formuesskatten.",
+      "page": 40,
+      "quote_verified": true
+    },
+    {
+      "issue_id": "omfordeling",
+      "stance": -2,
+      "salience": 2,
+      "summary": "Partiet vil ha et flatere skattesystem og fjerne formuesskatten; skattesystemet skal bare være omfordelende i begrenset grad og ikke utligne forskjeller som følger av frie valg.",
+      "quote": "Skattesystemet skal være omfordelende, men ikke utligne forskjeller i inntekt som følger av menneskers frie valg.",
+      "page": 40,
+      "quote_verified": true
+    },
+    {
+      "issue_id": "oljefond_bruk",
+      "stance": 1,
+      "salience": 2,
+      "summary": "Partiet vil skille drift og investeringer og bruke mer av fondsverdiene på lønnsomme investeringer i Norge; handlingsregelen nevnes ikke eksplisitt, og statens forbruk skal ikke vokse mer enn BNP.",
+      "quote": "Verdiene bør investeres både i utlandet og i norsk samfunnsøkonomisk lønnsom realkapital, og alle investeringer skal spesifiseres i eget budsjett.",
+      "page": 43,
+      "quote_verified": true
+    },
+    {
+      "issue_id": "privat_velferd",
+      "stance": 2,
+      "salience": 3,
+      "summary": "Partiet vil likestille offentlige og private leverandører og ha valgfrihet i alle offentlig finansierte tjenester.",
+      "quote": "likestille offentlige og private leverandører og tjenesteytere",
+      "page": 8,
+      "quote_verified": true
+    },
+    {
+      "issue_id": "sykehus_lokal",
+      "stance": 1,
+      "salience": 1,
+      "summary": "Partiet sier at lokalsykehus er viktige for nærhet til fødsel og akutthjelp, men forplikter seg ikke eksplisitt til å bevare dem uansett kostnad.",
+      "quote": "Lokalsykehusene er viktige for å sikre befolkningens nærhet til basale funksjoner som fødsel og akutthjelp.",
+      "page": 59,
+      "quote_verified": true
+    },
+    {
+      "issue_id": "helseforetak",
+      "stance": 1,
+      "salience": 2,
+      "summary": "Partiet vil legge ned de regionale helseforetakene og erstatte dem med en nasjonal styringsenhet, men beholde selvstendige, lokale helseforetak.",
+      "quote": "Fremskrittspartiet vil avskaffe de regionale helseforetakene og erstatte dem med en nasjonal styringsenhet og selvstendige, lokale helseforetak.",
+      "page": 59,
+      "quote_verified": true
+    },
+    {
+      "issue_id": "tannhelse",
+      "stance": 1,
+      "salience": 2,
+      "summary": "Partiet vil integrere tannhelse i helsesektoren med bedre refusjon og behandle munnhulesykdom som en ordinær diagnose, men går ikke inn for full frikortdekning.",
+      "quote": "Fremskrittspartiet vil styrke tannhelsetjenesten med bedre refusjonsordninger og integrere tannleger som en del av helsesektoren.",
+      "page": 63,
+      "quote_verified": true
+    },
+    {
+      "issue_id": "eldreomsorg_privat",
+      "stance": 2,
+      "salience": 3,
+      "summary": "Partiet vil ha full valgfrihet i omsorgstjenestene, slik at eldre selv kan velge leverandør, sykehjem og hjemmehjelp.",
+      "quote": "sikre full valgfrihet i omsorgstjenestene",
+      "page": 63,
+      "quote_verified": true
+    },
+    {
+      "issue_id": "trygd_krav",
+      "stance": 2,
+      "salience": 2,
+      "summary": "Partiet vil innføre aktivitetsplikt for alle sosialhjelpsmottakere i arbeidsfør alder og stille flere krav for å motta ytelser.",
+      "quote": "innføre aktivitetsplikt for alle sosialhjelpsmottakere i arbeidsfør alder",
+      "page": 110,
+      "quote_verified": true
+    },
+    {
+      "issue_id": "fagforening",
+      "stance": -1,
+      "salience": 1,
+      "summary": "Partiet vil verne retten til å stå uorganisert og vurdere å erstatte fagforeningsfradraget med et jobbskattefradrag til alle.",
+      "quote": "blant annet om fagforeningsfradraget til noen utvalgte bør erstattes med et tilsvarende jobbskattefradrag til alle lønnsmottakere",
+      "page": 40,
+      "quote_verified": true
+    },
+    {
+      "issue_id": "arbeidsmiljo_fleks",
+      "stance": 2,
+      "salience": 2,
+      "summary": "Partiet vil gi generell adgang til midlertidig ansettelse i 12 måneder og ha mer fleksibilitet i arbeidstid og turnus.",
+      "quote": "Fremskrittspartiet mener derfor at det må gis en generell adgang til midlertidig ansettelse i 12 måneder.",
+      "page": 108,
+      "quote_verified": false
+    },
+    {
+      "issue_id": "barnetrygd",
+      "stance": -1,
+      "salience": 1,
+      "summary": "Partiet vil videreføre barnetrygden som universell ordning, men begrense den til fem barn og ikke tillate eksport; en økning foreslås ikke.",
+      "quote": "Vi ønsker å videreføre barnetrygden som en universell ordning, men begrenset til de fem yngste barna.",
+      "page": 115,
+      "quote_verified": true
+    },
+    {
+      "issue_id": "privatskoler",
+      "stance": 2,
+      "salience": 2,
+      "summary": "Partiet vil liberalisere privatskoleloven, gjøre det enklere å starte privatskoler og øke tilskuddene.",
+      "quote": "liberalisere privatskoleloven og gjøre det enklere å starte privatskoler",
+      "page": 72,
+      "quote_verified": true
+    },
+    {
+      "issue_id": "karakterer_tidlig",
+      "stance": 1,
+      "salience": 2,
+      "summary": "Partiet ser nasjonale prøver og internasjonale målinger som viktige verktøy, vil beholde karakterer i orden og oppførsel og er imot å svekke karakterkrav.",
+      "quote": "Nasjonale prøver og internasjonale målinger som PISA og PIRLS er viktige verktøy for å måle elevenes utvikling og sikre riktig bruk av pedagogiske metoder.",
+      "page": 68,
+      "quote_verified": true
+    },
+    {
+      "issue_id": "mobilforbud",
+      "stance": 1,
+      "salience": 1,
+      "summary": "Partiet vil ha mobilfri skole, men sier ingenting om aldersgrense for sosiale medier.",
+      "quote": "at skolen skal være mobilfri, og at bruk av skjerm kun skal kunne brukes der læreren anser det som et nyttig, pedagogisk verktøy",
+      "page": 69,
+      "quote_verified": true
+    },
+    {
+      "issue_id": "oljeleting",
+      "stance": -2,
+      "salience": 3,
+      "summary": "Partiet vil øke letingen og åpne nye områder, også utenfor Lofoten, Vesterålen og Senja.",
+      "quote": "åpne for økt olje- og gassvirksomhet på norsk sokkel",
+      "page": 81,
+      "quote_verified": true
+    },
+    {
+      "issue_id": "klimakutt",
+      "stance": -2,
+      "salience": 3,
+      "summary": "Partiet avviser særnorske klimaavgifter og symbolpolitikk, vil redusere utslippsmålet for sokkelen og kutte utslipp via kvoter der det er billigst.",
+      "quote": "Vi ønsker derfor ikke særnorske klimaavgifter på norske arbeidsplasser og bedrifter.",
+      "page": 92,
+      "quote_verified": true
+    },
+    {
+      "issue_id": "vindkraft_land",
+      "stance": -2,
+      "salience": 2,
+      "summary": "Partiet sier prinsipielt nei til vindkraft på land, med mindre en lokal folkeavstemning sier ja.",
+      "quote": "Vi sier prinsipielt nei til vindkraftutbygging på land.",
+      "page": 84,
+      "quote_verified": true
+    },
+    {
+      "issue_id": "kjernekraft",
+      "stance": 2,
+      "salience": 3,
+      "summary": "Partiet vil sette i gang arbeidet med å gjøre kjernekraft til en del av energimiksen, særlig små modulære reaktorer.",
+      "quote": "igangsette arbeidet med å implementere kjernekraft som en del av fremtidens energimiks",
+      "page": 83,
+      "quote_verified": true
+    },
+    {
+      "issue_id": "strompris",
+      "stance": 2,
+      "salience": 3,
+      "summary": "Partiet vil innføre makspris på strøm, begrense kraftutvekslingen og ikke bygge utenlandskabler som presser prisene opp.",
+      "quote": "Det bør innføres en makspris på strøm, og modellen for prissetting av strøm bør gjennomgås.",
+      "page": 79,
+      "quote_verified": true
+    },
+    {
+      "issue_id": "rovdyr",
+      "stance": 1,
+      "salience": 2,
+      "summary": "Partiet vil ha lokal rovdyrforvaltning, oppheve rovdyrsoner og innføre kvotejakt, men vil samtidig opprettholde bestander av ørn, jerv, bjørn og gaupe.",
+      "quote": "Forvaltningen av denne må skje lokalt der en har forutsetning for å vurdere situasjonen, og derfor må prioriterte rovdyrsoner avvikles.",
+      "page": 51,
+      "quote_verified": true
+    },
+    {
+      "issue_id": "bil_avgifter",
+      "stance": 2,
+      "salience": 3,
+      "summary": "Partiet vil redusere bil- og drivstoffavgifter betydelig og avvikle bompenger.",
+      "quote": "redusere bil- og drivstoffavgiftene",
+      "page": 42,
+      "quote_verified": true
+    },
+    {
+      "issue_id": "sentralisering",
+      "stance": null,
+      "salience": 0,
+      "summary": "Programmet tar ikke stilling til å flytte statlige arbeidsplasser ut av de store byene.",
+      "quote": "",
+      "page": null,
+      "quote_verified": false
+    },
+    {
+      "issue_id": "kommunereform",
+      "stance": null,
+      "salience": 1,
+      "summary": "Partiet vil legge ned fylkeskommunen og mener sammenslåinger er kommunenes eget valg, men sier ikke noe om å reversere sammenslåinger.",
+      "quote": "Det er kommunene selv som må ta initiativ til tettere samarbeid eller sammenslåing med nabokommunene.",
+      "page": 10,
+      "quote_verified": true
+    },
+    {
+      "issue_id": "landbruk_stotte",
+      "stance": -2,
+      "salience": 2,
+      "summary": "Partiet vil gradvis avregulere landbruket og redusere næringsoverføringene, med full næringsfrihet som mål.",
+      "quote": "Vi vil gradvis gjennomføre avreguleringer av jordbrukets rammebetingelser og vil i takt med dette gradvis gjennomføre reduksjoner i næringsoverføringene.",
+      "page": 50,
+      "quote_verified": true
+    },
+    {
+      "issue_id": "innvandring",
+      "stance": 2,
+      "salience": 3,
+      "summary": "Partiet vil ha en streng asylpolitikk, stanse asyl ved grensen og stramme inn familieinnvandring.",
+      "quote": "stoppe muligheten til å få opphold i Norge ved å søke asyl ved grensen",
+      "page": 22,
+      "quote_verified": true
+    },
+    {
+      "issue_id": "kvoteflyktninger",
+      "stance": -2,
+      "salience": 2,
+      "summary": "Partiet vil stanse mottak av kvoteflyktninger til integreringen er under kontroll.",
+      "quote": "stanse mottak av kvoteflyktninger inntil vi har kontroll på integreringen",
+      "page": 23,
+      "quote_verified": true
+    },
+    {
+      "issue_id": "integrering_krav",
+      "stance": 2,
+      "salience": 3,
+      "summary": "Partiet vil kreve B2-norsk, selvforsørgelse og lengre botid for permanent opphold og statsborgerskap.",
+      "quote": "innføre språkkrav på nivå B2 for permanent oppholdstillatelse",
+      "page": 24,
+      "quote_verified": true
+    },
+    {
+      "issue_id": "eu",
+      "stance": -2,
+      "salience": 2,
+      "summary": "Partiet er imot norsk EU-medlemskap.",
+      "quote": "arbeide for et fortsatt nei til norsk medlemskap i EU",
+      "page": 14,
+      "quote_verified": true
+    },
+    {
+      "issue_id": "eos",
+      "stance": -1,
+      "salience": 2,
+      "summary": "Partiet vil beholde EØS som rammen for handelen med EU, men reforhandle deler av avtalen og bruke reservasjonsretten oftere.",
+      "quote": "at Norges handel med EU skal styres gjennom EØS-avtalen",
+      "page": 14,
+      "quote_verified": true
+    },
+    {
+      "issue_id": "forsvar",
+      "stance": 2,
+      "salience": 3,
+      "summary": "Partiet vil øke forsvarsbudsjettet, forsere langtidsplanen og oppfylle alle NATO-forpliktelser.",
+      "quote": "øke Forsvarets årlige budsjett for å forsterke og forsere den vedtatte Langtidsplanen for Forsvaret og oppfylle alle våre forpliktelser i NATO",
+      "page": 20,
+      "quote_verified": true
+    },
+    {
+      "issue_id": "nato",
+      "stance": 2,
+      "salience": 3,
+      "summary": "Partiet ser NATO som hjørnesteinen i sikkerhetspolitikken og vil legge til rette for faste allierte baser i Norge.",
+      "quote": "legge til rette for etablering av faste baser i Norge for våre allierte",
+      "page": 19,
+      "quote_verified": true
+    },
+    {
+      "issue_id": "bistand",
+      "stance": -2,
+      "salience": 2,
+      "summary": "Partiet vil kutte bistanden kraftig og sette et tak på maksimalt 0,7 prosent av BNI.",
+      "quote": "Bistandsbudsjettet skal reduseres kraftig.",
+      "page": 12,
+      "quote_verified": true
+    },
+    {
+      "issue_id": "israel",
+      "stance": -2,
+      "salience": 2,
+      "summary": "Partiet vil ha mer samarbeid og handel med Israel, flytte ambassaden til Jerusalem og stille strengere krav til støtten til palestinerne.",
+      "quote": "Fremskrittspartiet ser med bekymring på økende antisemittisme, og vil jobbe for økt samarbeid og samhandel med Israel.",
+      "page": 12,
+      "quote_verified": true
+    },
+    {
+      "issue_id": "politi",
+      "stance": 2,
+      "salience": 3,
+      "summary": "Partiet vil styrke politiet kraftig og skjerpe straffene for vold og gjengkriminalitet; lokale tjenestesteder nevnes ikke spesielt.",
+      "quote": "styrke politiet og arbeide for en politidekning på linje med gjennomsnittet i EU",
+      "page": 34,
+      "quote_verified": true
+    },
+    {
+      "issue_id": "narkotika",
+      "stance": -2,
+      "salience": 2,
+      "summary": "Partiet vil gjeninnføre straff for besittelse og bruk av ulovlige rusmidler.",
+      "quote": "Vi vil gjeninnføre straff for besittelse, bruk og omsetning av ulovlige rusmidler.",
+      "page": 33,
+      "quote_verified": true
+    },
+    {
+      "issue_id": "abort",
+      "stance": null,
+      "salience": 0,
+      "summary": "Programmet tar ikke stilling til abortgrensen.",
+      "quote": "",
+      "page": null,
+      "quote_verified": false
+    },
+    {
+      "issue_id": "bioteknologi",
+      "stance": 2,
+      "salience": 2,
+      "summary": "Partiet vil ikke ha strengere regulering enn sammenlignbare land og vil tillate surrogati, men vil beholde kravet om kjent donor.",
+      "quote": "tillate surrogati i Norge",
+      "page": 66,
+      "quote_verified": true
+    },
+    {
+      "issue_id": "aktiv_dodshjelp",
+      "stance": 2,
+      "salience": 2,
+      "summary": "Partiet vil i noen situasjoner tillate aktiv dødshjelp regulert av et strengt lovverk.",
+      "quote": "Fremskrittspartiet vil derfor i noen situasjoner tillate aktiv dødshjelp regulert av et strengt lovverk.",
+      "page": 5,
+      "quote_verified": true
+    },
+    {
+      "issue_id": "kristen_kulturarv",
+      "stance": 2,
+      "salience": 2,
+      "summary": "Partiet vil at den kristne kulturarven og høytidene skal ha en sentral plass i skolen og samfunnet.",
+      "quote": "Vår humanistiske og kristne kulturarv skal ha en sentral plass i KRLE-faget og skolen.",
+      "page": 73,
+      "quote_verified": true
+    },
+    {
+      "issue_id": "alkohol",
+      "stance": 2,
+      "salience": 2,
+      "summary": "Partiet vil liberalisere alkoholloven, oppheve Vinmonopolet og harmonisere avgiftene med nabolandene.",
+      "quote": "oppheve monopolet for omsetning av alkoholholdige drikker",
+      "page": 57,
+      "quote_verified": true
+    },
+    {
+      "issue_id": "eierskap_stat",
+      "stance": 2,
+      "salience": 2,
+      "summary": "Partiet vil redusere statlig eierskap i selskaper som konkurrerer med private, for eksempel Vy, Bring og NRK, men vil ha nasjonal kontroll over strategisk infrastruktur og naturressurser.",
+      "quote": "redusere det offentlige eierskapet",
+      "page": 45,
+      "quote_verified": true
+    },
+    {
+      "issue_id": "gründere",
+      "stance": 2,
+      "salience": 2,
+      "summary": "Partiet vil gjøre det enklere å starte bedrift med mindre byråkrati, uten formuesskatt og med bedre opsjons- og Kapitalfunn-ordninger.",
+      "quote": "gjøre det enklere å starte og drive sin egen bedrift",
+      "page": 45,
+      "quote_verified": true
+    },
+    {
+      "issue_id": "ki_teknologi",
+      "stance": 1,
+      "salience": 2,
+      "summary": "Partiet vil satse offensivt på KI og digitalisering i offentlig sektor, men vil også ha tilsyn, risikovurdering og et ansvarlig regelverk.",
+      "quote": "Fremskrittspartiet ønsker å legge til rette for en offensiv satsing på KI som et redskap for bedre offentlige tjenester, helsetjenester og økonomisk utvikling.",
+      "page": 103,
+      "quote_verified": true
+    },
+    {
+      "issue_id": "bolig_marked",
+      "stance": -2,
+      "salience": 2,
+      "summary": "Partiet vil deregulere boligmarkedet, fjerne utlånsforskriften og eiendomsskatten og slippe til private, ikke gi staten en større rolle.",
+      "quote": "fjerne det statlige egenkapitalkravet for boliglån og oppheve utlånsforskriften",
+      "page": 58,
+      "quote_verified": true
+    }
+  ]
+}

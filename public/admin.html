@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="nb">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Admin: spør stemmeagentene</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <header class="top"><span class="brand">Admin</span><span class="timer" id="stats"></span></header>
+  <main>
+    <div class="card">
+      <h1>Spør stemmeagentene</h1>
+      <p class="muted">Spørsmålet sendes til alle ferdige stemmeagenter som har samtykket. Hver agent svarer på vegne av sin velger, og svarene oppsummeres.</p>
+      <label>Admin-token <input id="token" type="password" style="width:100%;padding:8px;margin:6px 0 12px"></label>
+      <textarea id="q" rows="3" style="width:100%;padding:10px;font:inherit" placeholder="F.eks.: Bør Norge innføre en nasjonal makspris på strøm på 50 øre/kWh, finansiert over statsbudsjettet?"></textarea>
+      <button class="primary" id="ask">Spør utvalget</button>
+    </div>
+    <div id="results"></div>
+  </main>
+  <script type="module">
+    const $ = (id) => document.getElementById(id);
+    $("token").value = localStorage.getItem("admin_token") ?? "";
+    const esc = (s) => String(s ?? "").replace(/[&<>]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;" })[c]);
+    async function api(path, body) {
+      localStorage.setItem("admin_token", $("token").value);
+      const res = await fetch(path, { method: body ? "POST" : "GET", headers: { "content-type": "application/json", authorization: `Bearer ${$("token").value}` }, body: body ? JSON.stringify(body) : undefined });
+      const data = await res.json(); if (!res.ok) throw new Error(data.error); return data;
+    }
+    const card = (r) => {
+      const s = r.summary;
+      const dist = Object.entries(r.distribution).map(([k, v]) => `${k}: ${v}`).join(" · ");
+      return `<div class="card"><h2>${esc(r.question)}</h2>
+        <p class="muted small">${r.n} agenter · fordeling ${dist} · vektet støtte ${r.weighted_support.toFixed(2)} (−2 til +2) · snittsikkerhet ${r.mean_confidence.toFixed(2)}</p>
+        ${s ? `<p>${esc(s.summary)}</p>
+        <h3>For</h3><ul>${s.arguments_for.map((a) => `<li>${esc(a.argument)} <span class="muted">(${esc(a.share)})</span></li>`).join("")}</ul>
+        <h3>Imot</h3><ul>${s.arguments_against.map((a) => `<li>${esc(a.argument)} <span class="muted">(${esc(a.share)})</span></li>`).join("")}</ul>
+        <h3>Hva kunne gitt bredere støtte</h3><ul>${s.conditions_for_support.map((c) => `<li>${esc(c)}</li>`).join("")}</ul>
+        <h3>Anbefaling</h3><p>${esc(s.policy_recommendation)}</p>` : "<p>Ingen svar.</p>"}</div>`;
+    };
+    async function load() {
+      try {
+        const st = await api("/api/admin/stats");
+        $("stats").textContent = `${st.voters} velgere · ${st.finished} ferdige · ${st.pool} i utvalget · ${st.backend}`;
+        $("results").innerHTML = (await api("/api/admin/pool")).filter((q) => q.result).map((q) => card(q.result)).join("");
+      } catch (e) { $("stats").textContent = e.message; }
+    }
+    $("ask").onclick = async () => {
+      $("ask").disabled = true; $("ask").textContent = "Spør agentene…";
+      try { const r = await api("/api/admin/pool", { question: $("q").value }); $("results").insertAdjacentHTML("afterbegin", card(r)); }
+      catch (e) { alert(e.message); }
+      finally { $("ask").disabled = false; $("ask").textContent = "Spør utvalget"; load(); }
+    };
+    load();
+  </script>
+</body>
+</html>
