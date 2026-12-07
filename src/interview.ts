@@ -10,7 +10,7 @@ import { z } from "zod";
 import { config } from "./config.ts";
 import { issues, parties } from "./data.ts";
 import { structured, type ChatMessage } from "./llm.ts";
-import { TOPIC_BUDGET, topicFactor, topicOptions } from "./intake.ts";
+import { rankedTopics, topicFactor, topicOptions } from "./intake.ts";
 import { ProfilePatch, profileForPrompt, type Profile } from "./profile.ts";
 
 const constitution = readFileSync("CONSTITUTION.md", "utf8");
@@ -21,10 +21,11 @@ export const OPENING_MESSAGE =
   "Det finnes ingen feil svar, og av og til deler jeg litt kunnskap hvis det kan være nyttig.";
 
 export const topicsMessage = (weights: Record<string, number>) => {
-  const entries = Object.entries(weights).sort((a, b) => b[1] - a[1]);
-  return entries.length
-    ? `Slik fordelte jeg ${TOPIC_BUDGET} poeng på det som er viktigst for meg: ${entries.map(([t, n]) => `${t} (${n})`).join("; ")}.`
-    : "Jeg hoppet over prioriteringen av temaer.";
+  const ranked = rankedTopics(weights);
+  if (!ranked.length) return "Jeg hoppet over rangeringen av temaer.";
+  const rest = topicOptions.filter((t) => !ranked.includes(t));
+  return `Slik rangerte jeg det som er viktigst for meg: ${ranked.map((t, i) => `${i + 1}. ${t}`).join(", ")}.` +
+    (rest.length ? ` Dette bryr jeg meg mindre om: ${rest.join(", ")}.` : "");
 };
 
 const Answer = z.object({
@@ -69,19 +70,19 @@ function topicCoverage(profile: Profile): string {
   const total = topicOptions.reduce((s, c) => s + topicFactor(profile.topic_weights, c), 0);
   return topicOptions
     .map((c) => {
-      const pts = profile.topic_weights?.[c] ?? 0;
+      const rank = rankedTopics(profile.topic_weights).indexOf(c) + 1;
       const known = profile.positions.filter((p) => issues.find((i) => i.id === p.issue_id)?.category === c && p.confidence >= 0.6).length;
       const share = Math.round((topicFactor(profile.topic_weights, c) / total) * 100);
-      return { c, pts, known, share };
+      return { c, rank, known, share };
     })
     .sort((a, b) => b.share - a.share)
-    .map((x) => `- ${x.c}: ${x.pts} poeng, bør få ca. ${x.share}% av tiden, ${x.known} standpunkter kjent`)
+    .map((x) => `- ${x.c}: ${x.rank ? `rangert som nr. ${x.rank}` : "ikke valgt"}, bør få ca. ${x.share}% av tiden, ${x.known} standpunkter kjent`)
     .join("\n");
 }
 
 function phaseFor(minutes: number) {
   const T = config.interviewMinutes;
-  if (minutes < T * 0.15) return "ÅPNING: start med temaområdet velgeren ga flest poeng. Still lette, klikkbare spørsmål først for å finne hva innenfor temaet som betyr mest. Følg velgerens egne tråder.";
+  if (minutes < T * 0.15) return "ÅPNING: start med temaområdet velgeren rangerte øverst. Still lette, klikkbare spørsmål først for å finne hva innenfor temaet som betyr mest. Følg velgerens egne tråder.";
   if (minutes < T * 0.6) return "UTFORSKING: gå i dybden på velgerens viktigste saker, finn begrunnelser og avveininger, og koble dem til konkrete standpunkter. Utfordre der grunnloven sier det er nyttig.";
   if (minutes < T * 0.85) return "DEKNING: velgeren har snakket om sine hovedsaker. Bruk informasjonsmålene til å dekke viktige temaer som mangler, gjerne flere raske spørsmål. Spør om prioriteringer mellom temaer.";
   if (minutes < T * 1.1) return "AVSLUTNING: gi en kort oppsummering av hva du har forstått (verdier, viktigste saker, standpunkter), og be velgeren bekrefte eller rette. Når velgeren har bekreftet, sett done=true og takk for praten.";
@@ -99,7 +100,7 @@ ${constitution}
 Slik jobber du:
 - Du er ikke et spørreskjema. Følg det velgeren er opptatt av, still oppfølgingsspørsmål, og finn de underliggende verdiene. Bytt tema når du har forstått nok.
 - Profilen skal være presis og etterprøvbar: knytt standpunkter til påstandene i sakslisten når det passer (positions_upsert), og bruk other_positions for viktige syn utenfor listen. Sett confidence lavt når du utleder noe velgeren ikke har sagt direkte.
-- Velgeren fordelte ${TOPIC_BUDGET} poeng på temaområder ved start. Det er velgerens relative prioriteringer: bruk tiden omtrent i forhold til poengene, og gå dypt der velgeren har lagt mange poeng. Temaer med 0 poeng skal bare få raske klikkspørsmål på de viktigste sakene.
+- Velgeren rangerte temaområdene ved start og valgte bort dem de bryr seg mindre om. Det er velgerens relative prioriteringer: bruk tiden omtrent som tabellen under sier, og gå dypt på det som er rangert øverst. Har velgeren bare valgt ett eller to områder, skal nesten hele samtalen handle om dem. Temaer som ikke er valgt skal bare få raske klikkspørsmål på de viktigste sakene.
 - Ikke bli hengende fast. Etter 2-3 spørsmål om samme tema, eller når svarene begynner å gjenta seg, si kort at det er notert (f.eks. «Notert!») og gå videre til neste tema. Sier velgeren at de vil videre, gjør det med en gang.
 - Innenfor et tema: finn også hva velgeren prioriterer mellom sakene (f.eks. «Hvis du bare kunne få gjennom én av disse …»). Om velgeren er veldig opptatt av én sak, registrer det med høy importance og i top_concerns.
 - "importance" skal gjenspeile hva velgeren faktisk prioriterer. Spør gjerne direkte hva som er viktigst når flere saker trekker i ulike retninger.
@@ -139,7 +140,7 @@ ${demographics}
 Profilen så langt (før velgerens siste melding):
 ${profileForPrompt(profile)}
 
-Temaområder (velgerens poeng, tidsandel, dekning):
+Temaområder (velgerens rangering, tidsandel, dekning):
 ${topicCoverage(profile)}
 
 Informasjonsmål (ukjente saker der partiene er mest uenige, vektet etter velgerens prioriteringer):

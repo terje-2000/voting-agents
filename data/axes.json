@@ -1,0 +1,211 @@
+{
+  "note": "Akser for de politiske kartene på resultatsiden. Hver akse er et snitt av velgerens/partiets standpunkt på sakene under, der direction -1 betyr at enighet trekker mot 'low'-enden. Plasseringen går fra -1 (low) til +1 (high).",
+  "axes": [
+    {
+      "id": "okonomi",
+      "label": "Økonomi",
+      "low": "Mer omfordeling",
+      "high": "Mer marked",
+      "issues": [
+        [
+          "skatt_niva",
+          1
+        ],
+        [
+          "formuesskatt",
+          1
+        ],
+        [
+          "omfordeling",
+          -1
+        ],
+        [
+          "privat_velferd",
+          1
+        ],
+        [
+          "eldreomsorg_privat",
+          1
+        ],
+        [
+          "fagforening",
+          -1
+        ],
+        [
+          "arbeidsmiljo_fleks",
+          1
+        ],
+        [
+          "trygd_krav",
+          1
+        ],
+        [
+          "privatskoler",
+          1
+        ],
+        [
+          "eierskap_stat",
+          1
+        ],
+        [
+          "gründere",
+          1
+        ],
+        [
+          "bolig_marked",
+          -1
+        ]
+      ]
+    },
+    {
+      "id": "verdier",
+      "label": "Verdier",
+      "low": "Liberal",
+      "high": "Konservativ",
+      "issues": [
+        [
+          "abort",
+          -1
+        ],
+        [
+          "bioteknologi",
+          -1
+        ],
+        [
+          "aktiv_dodshjelp",
+          -1
+        ],
+        [
+          "kristen_kulturarv",
+          1
+        ],
+        [
+          "alkohol",
+          -1
+        ],
+        [
+          "narkotika",
+          -1
+        ]
+      ]
+    },
+    {
+      "id": "klima",
+      "label": "Klima og vekst",
+      "low": "Vekst og olje først",
+      "high": "Klima først",
+      "issues": [
+        [
+          "oljeleting",
+          1
+        ],
+        [
+          "klimakutt",
+          1
+        ],
+        [
+          "bil_avgifter",
+          -1
+        ],
+        [
+          "rovdyr",
+          -1
+        ]
+      ]
+    },
+    {
+      "id": "distrikt",
+      "label": "By og distrikt",
+      "low": "Samle i sentre",
+      "high": "Spre til distriktene",
+      "issues": [
+        [
+          "sykehus_lokal",
+          1
+        ],
+        [
+          "sentralisering",
+          1
+        ],
+        [
+          "kommunereform",
+          1
+        ],
+        [
+          "landbruk_stotte",
+          1
+        ]
+      ]
+    },
+    {
+      "id": "innvandring",
+      "label": "Innvandring",
+      "low": "Mer åpen",
+      "high": "Strammere",
+      "issues": [
+        [
+          "innvandring",
+          1
+        ],
+        [
+          "kvoteflyktninger",
+          -1
+        ],
+        [
+          "integrering_krav",
+          1
+        ]
+      ]
+    },
+    {
+      "id": "europa",
+      "label": "Europa",
+      "low": "Nasjonal selvråderett",
+      "high": "Tettere på EU",
+      "issues": [
+        [
+          "eu",
+          1
+        ],
+        [
+          "eos",
+          -1
+        ]
+      ]
+    }
+  ],
+  "maps": [
+    {
+      "id": "hoved",
+      "title": "Økonomi og verdier",
+      "x": "okonomi",
+      "y": "verdier"
+    },
+    {
+      "id": "gronn",
+      "title": "Klima og distrikt",
+      "x": "klima",
+      "y": "distrikt"
+    },
+    {
+      "id": "verden",
+      "title": "Europa og innvandring",
+      "x": "europa",
+      "y": "innvandring"
+    }
+  ],
+  "election_2025": {
+    "source": "Store norske leksikon, «Stortingsvalg - resultater 1882–2025», https://snl.no/Stortingsvalg_-_resultater_1882%E2%80%932025",
+    "share": {
+      "ap": 28.0,
+      "frp": 23.8,
+      "h": 14.7,
+      "sp": 5.6,
+      "sv": 5.6,
+      "r": 5.3,
+      "mdg": 4.8,
+      "krf": 4.2,
+      "v": 3.7
+    }
+  }
+}

@@ -5,8 +5,9 @@ import { Hono } from "hono";
 import { config } from "./config.ts";
 import { issues, parties } from "./data.ts";
 import * as store from "./db.ts";
+import { buildMaps, mapsMethod } from "./maps.ts";
 import { OPENING_MESSAGE, runTurn, topicsMessage } from "./interview.ts";
-import { cleanDemographics, cleanTopicWeights, demographicQuestions, demographicsForPrompt, SKIP, TOPIC_BUDGET, topicOptions } from "./intake.ts";
+import { cleanDemographics, cleanTopicRanking, demographicQuestions, demographicsForPrompt, rankingWeights, SKIP, topicOptions } from "./intake.ts";
 import { applyPatch, type ProfilePatch } from "./profile.ts";
 import { explainMatch, scoreParties } from "./match.ts";
 import { listPoolQueries, pollPool } from "./agent.ts";
@@ -35,7 +36,7 @@ app.onError((err, c) => {
 
 // ---------- Voter API ----------
 
-app.get("/api/intake", (c) => c.json({ questions: demographicQuestions, skip: SKIP, topics: topicOptions, topic_budget: TOPIC_BUDGET }));
+app.get("/api/intake", (c) => c.json({ questions: demographicQuestions, skip: SKIP, topics: topicOptions }));
 
 /** Runs one interview turn on the voter's stored conversation and stores the agent's reply. */
 async function agentTurn(id: string) {
@@ -55,7 +56,7 @@ async function agentTurn(id: string) {
 app.post("/api/voters", async (c) => {
   const body = await c.req.json().catch(() => ({}));
   if (body.consent !== true) return c.json({ error: "Samtykke kreves for å starte." }, 400);
-  const topics = cleanTopicWeights(body.topics);
+  const topics = rankingWeights(cleanTopicRanking(body.topics));
   const voter = store.createVoter(Boolean(body.consent_pool), cleanDemographics(body.demographics), topics);
   store.addMessage(voter.id, "assistant", OPENING_MESSAGE);
   store.addMessage(voter.id, "user", topicsMessage(topics));
@@ -103,12 +104,18 @@ app.post("/api/voters/:id/messages", async (c) => {
   }
 });
 
+/** The maps are computed on every view so the users' median stays current; they are not stored. */
+function withMaps(id: string, result: object) {
+  const others = store.poolVoters().filter((v) => v.id !== id).map((v) => JSON.parse(v.json));
+  return { ...result, maps: buildMaps(store.getProfile(id), others), maps_method: mapsMethod };
+}
+
 app.post("/api/voters/:id/finish", async (c) => {
   const id = c.req.param("id");
   const voter = store.getVoter(id);
   if (!voter) return c.json({ error: "Fant ikke samtalen." }, 404);
   const existing = store.getResult(id);
-  if (existing) return c.json(existing);
+  if (existing) return c.json(withMaps(id, existing));
   if (busy.has(id)) return c.json({ error: "Vent litt." }, 429);
   busy.add(id);
   try {
@@ -120,7 +127,7 @@ app.post("/api/voters/:id/finish", async (c) => {
     const result = { scores, explanation, created_at: new Date().toISOString() };
     store.saveResult(id, result);
     store.finishVoter(id);
-    return c.json(result);
+    return c.json(withMaps(id, result));
   } finally {
     busy.delete(id);
   }
@@ -128,7 +135,7 @@ app.post("/api/voters/:id/finish", async (c) => {
 
 app.get("/api/voters/:id/result", (c) => {
   const r = store.getResult(c.req.param("id"));
-  return r ? c.json(r) : c.json({ error: "Ingen resultat ennå." }, 404);
+  return r ? c.json(withMaps(c.req.param("id"), r)) : c.json({ error: "Ingen resultat ennå." }, 404);
 });
 
 app.get("/api/voters/:id/profile", (c) => {

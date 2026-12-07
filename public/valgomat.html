@@ -46,9 +46,12 @@
     <!-- 3. Topics -->
     <section id="view-topics" class="card" hidden>
       <h2>Hva er viktigst for deg?</h2>
-      <p class="muted">Du har <strong>10 poeng</strong>. Fordel dem på temaene etter hvor viktige de er for deg. Du kan gjerne legge alle på ett tema. Samtalen bruker mest tid der du har lagt flest poeng, og resultatet vekter temaene etter dette.</p>
-      <p class="points-left"><span id="points-left">10</span> poeng igjen</p>
-      <div id="topic-options" class="topics"></div>
+      <p class="muted">Trykk på temaene i den rekkefølgen de er viktigst for deg. Velg så mange eller så få du vil: velger du bare ett, handler nesten hele samtalen om det. Det du ikke velger, spør vi bare kort om.</p>
+      <h3 class="small-h">Viktigst for meg</h3>
+      <ol id="topic-ranked" class="ranked"></ol>
+      <p id="topic-empty" class="muted small">Ingen valgt ennå.</p>
+      <h3 class="small-h">Mindre viktig</h3>
+      <div id="topic-pool" class="pool"></div>
       <button id="topics-go" class="primary">Start samtalen</button>
     </section>
 
@@ -73,6 +76,12 @@
         <p id="headline" class="headline"></p>
         <div id="bars" class="bars"></div>
         <p class="muted small">Prosenten viser hvor godt partiets program for 2025–2029 stemmer med standpunktene dine, vektet etter hvor viktige sakene er for deg. Den er beregnet åpent i kode, ikke gjettet av KI-en.</p>
+      </div>
+      <div id="maps-card" class="card" hidden>
+        <h2>Hvor står du?</h2>
+        <p class="muted small">Du, partiene og median-velgeren på tre politiske kart. Avstanden viser hvor du er uenig med partiene, og i hvilken retning.</p>
+        <div id="maps" class="maps"></div>
+        <details class="small"><summary>Hvordan kartene er laget</summary><ul id="maps-method"></ul></details>
       </div>
       <div id="explanations"></div>
       <div id="caveats" class="card" hidden></div>

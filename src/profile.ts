@@ -15,7 +15,7 @@ export interface IssuePosition {
   nuance: string;
 }
 export interface Profile {
-  /** Points (out of 10) the voter gave each topic area at the start: their relative priorities. */
+  /** Weight of each topic area from the voter's ranking at the start (sums to 10): their relative priorities. */
   topic_weights: Record<string, number>;
   summary: string;
   life_context: string[];

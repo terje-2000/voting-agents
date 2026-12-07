@@ -21,11 +21,14 @@ export const demographicQuestions = [
   { id: "certainty", label: "Hvor sikker er du på hva du ville stemt i dag?", options: ["Helt sikker", "Ganske sikker", "Usikker", "Aner ikke"] },
 ] as const;
 
-/** Topic areas for the points budget: the categories of the issue list. */
+/** Topic areas the voter ranks: the categories of the issue list. */
 export const topicOptions = [...new Set(issues.map((i) => i.category))];
-/** Points the voter distributes across topic areas. A fixed budget forces a choice, which is what
- * reveals relative priorities (someone can put everything on energy and nothing on education). */
-export const TOPIC_BUDGET = 10;
+
+/** Each step down the ranking keeps this share of the weight above it. Steep enough that the top
+ * one or two areas dominate, so ranking still says something about how much, not only the order. */
+const RANK_DECAY = 0.7;
+/** The weights always add up to this, so topicFactor treats every ranking on the same scale. */
+const WEIGHT_TOTAL = 10;
 
 export type Demographics = Record<string, string>;
 
@@ -41,18 +44,24 @@ export function cleanDemographics(input: unknown): Demographics {
 
 export type TopicWeights = Record<string, number>;
 
-export function cleanTopicWeights(input: unknown): TopicWeights {
-  const out: TopicWeights = {};
-  if (!input || typeof input !== "object") return out;
-  let left = TOPIC_BUDGET;
-  for (const t of topicOptions) {
-    const v = Math.max(0, Math.min(left, Math.floor(Number((input as Record<string, unknown>)[t]) || 0)));
-    if (v > 0) { out[t] = v; left -= v; }
-  }
-  return out;
+/** The voter's ranking: the areas they picked, most important first. Areas they left out count as
+ * "matters little". Someone who picks only one area gets all the weight there. */
+export function cleanTopicRanking(input: unknown): string[] {
+  if (!Array.isArray(input)) return [];
+  return [...new Set(input.filter((t): t is string => typeof t === "string" && topicOptions.includes(t)))];
 }
 
-/** Relative weight of a topic area for scoring: 1 = average. Areas with no points still count a little. */
+export function rankingWeights(ranking: string[]): TopicWeights {
+  const raw = ranking.map((_, i) => RANK_DECAY ** i);
+  const sum = raw.reduce((a, b) => a + b, 0);
+  return Object.fromEntries(ranking.map((t, i) => [t, Math.round((raw[i] / sum) * WEIGHT_TOTAL * 100) / 100]));
+}
+
+/** Topic areas in the order the voter ranked them (highest weight first). */
+export const rankedTopics = (weights: TopicWeights | undefined) =>
+  Object.entries(weights ?? {}).filter(([, w]) => w > 0).sort((a, b) => b[1] - a[1]).map(([t]) => t);
+
+/** Relative weight of a topic area for scoring: 1 = average. Areas the voter left out still count a little. */
 export function topicFactor(weights: TopicWeights | undefined, category: string): number {
   if (!weights || !Object.keys(weights).length) return 1;
   const raw = (c: string) => (weights[c] ?? 0) + 0.5;
