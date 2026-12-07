@@ -4,10 +4,13 @@ let voterId = localStorage.getItem("voter_id");
 let startedMinutes = 0, startedAt = Date.now(), minutesTotal = 20, timerHandle;
 
 function show(view) {
-  for (const v of ["consent", "chat", "result"]) $(`view-${v}`).hidden = v !== view;
+  for (const v of ["consent", "intake", "topics", "chat", "result"]) $(`view-${v}`).hidden = v !== view;
   $("timer").hidden = view !== "chat";
 }
 function esc(s) { return String(s ?? "").replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]); }
+function btn(label, onclick, cls = "") {
+  const b = document.createElement("button"); b.type = "button"; b.textContent = label; b.className = cls; b.onclick = onclick; return b;
+}
 
 async function api(path, opts = {}) {
   const res = await fetch(path, { headers: { "content-type": "application/json" }, ...opts, body: opts.body ? JSON.stringify(opts.body) : undefined });
@@ -17,15 +20,59 @@ async function api(path, opts = {}) {
 }
 
 // ---------- consent ----------
+let intake, demographics = {}, step = 0, points = {};
 $("consent").addEventListener("change", (e) => ($("start").disabled = !e.target.checked));
 $("start").addEventListener("click", async () => {
-  $("start").disabled = true;
+  intake ??= await api("/api/intake");
+  step = 0; show("intake"); renderIntake();
+});
+
+// ---------- warm-up: one click per question ----------
+function renderIntake() {
+  const qs = intake.questions;
+  if (step >= qs.length) return showTopics();
+  const q = qs[step];
+  $("intake-progress").style.width = `${(step / qs.length) * 100}%`;
+  $("intake-step").textContent = `Litt om deg (${step + 1} av ${qs.length}). Brukes til å se hvem som har svart, aldri til å identifisere deg.`;
+  $("intake-label").textContent = q.label;
+  $("intake-options").className = `choices ${q.options.length > 6 ? "compact" : ""}`;
+  $("intake-options").replaceChildren(...q.options.map((o) =>
+    btn(o, () => { demographics[q.id] = o; step++; renderIntake(); }, demographics[q.id] === o ? "selected" : "")));
+  $("intake-back").style.visibility = step ? "visible" : "hidden";
+}
+$("intake-skip").onclick = () => { demographics[intake.questions[step].id] = intake.skip; step++; renderIntake(); };
+$("intake-back").onclick = () => { step = Math.max(0, step - 1); renderIntake(); };
+
+// ---------- topic points ----------
+function showTopics() { show("topics"); renderTopics(); }
+function renderTopics() {
+  const used = Object.values(points).reduce((a, b) => a + b, 0);
+  const left = intake.topic_budget - used;
+  $("points-left").textContent = left;
+  $("topic-options").replaceChildren(...intake.topics.map((t) => {
+    const n = points[t] ?? 0;
+    const row = document.createElement("div"); row.className = `topic ${n ? "has" : ""}`;
+    const name = document.createElement("span"); name.textContent = t;
+    const ctrl = document.createElement("div"); ctrl.className = "ctrl";
+    const minus = btn("−", () => { points[t] = Math.max(0, n - 1); renderTopics(); }); minus.disabled = !n; minus.ariaLabel = `Færre poeng til ${t}`;
+    const plus = btn("+", () => { points[t] = n + 1; renderTopics(); }); plus.disabled = !left; plus.ariaLabel = `Flere poeng til ${t}`;
+    const num = document.createElement("span"); num.className = "n"; num.textContent = n;
+    ctrl.append(minus, num, plus); row.append(name, ctrl); return row;
+  }));
+  $("topics-go").textContent = used ? "Start samtalen" : "Hopp over og start";
+}
+$("topics-go").addEventListener("click", async () => {
+  $("topics-go").disabled = true;
+  show("chat");
+  const typing = addMsg("assistant", "Gjør klar første spørsmål…", "typing");
   try {
-    const r = await api("/api/voters", { method: "POST", body: { consent: true, consent_pool: $("consent-pool").checked } });
+    const r = await api("/api/voters", { method: "POST", body: { consent: true, consent_pool: $("consent-pool").checked, demographics, topics: points } });
     voterId = r.voter_id; localStorage.setItem("voter_id", voterId);
     minutesTotal = r.minutes_total; startedMinutes = 0; startedAt = Date.now();
-    show("chat"); addMsg("assistant", r.message); startTimer(); $("input").focus();
-  } catch (e) { alert(e.message); $("start").disabled = false; }
+    typing.remove();
+    for (const m of r.messages) addMsg(m.role, m.content);
+    setAnswer(r.answer); startTimer();
+  } catch (e) { typing.remove(); addMsg("assistant", e.message, "error"); $("topics-go").disabled = false; show("topics"); }
 });
 
 // ---------- chat ----------
@@ -35,11 +82,32 @@ function addMsg(role, text, cls = "") {
   $("messages").append(el); el.scrollIntoView({ behavior: "smooth", block: "end" });
   return el;
 }
-function setQuick(options = []) {
-  $("quick").innerHTML = "";
-  for (const o of options) {
-    const b = document.createElement("button"); b.type = "button"; b.textContent = o;
-    b.onclick = () => send(o); $("quick").append(b);
+const SCALE = ["Helt uenig", "Litt uenig", "Nøytral", "Litt enig", "Helt enig"];
+/** Renders the click options the agent asked for. Free text is always available below. */
+function setAnswer(answer) {
+  const box = $("answer"); box.replaceChildren();
+  if (!answer || answer.type === "free") { $("input").placeholder = "Skriv svaret ditt…"; $("input").focus(); return; }
+  $("input").placeholder = "Eller skriv med egne ord…";
+  if (answer.type === "scale") {
+    if (answer.statement) { const st = document.createElement("div"); st.className = "statement"; st.textContent = `«${answer.statement}»`; box.append(st); }
+    const scale = document.createElement("div"); scale.className = "scale";
+    scale.append(...SCALE.map((l) => btn(l, () => send(`${l}: «${answer.statement}»`, l))));
+    const row = document.createElement("div"); row.className = "row";
+    row.append(btn("Vet ikke", () => send(`Vet ikke: «${answer.statement}»`, "Vet ikke")));
+    box.append(scale, row);
+  } else if (answer.type === "single") {
+    const opts = document.createElement("div"); opts.className = "opts";
+    opts.append(...answer.options.map((o) => btn(o, () => send(o))));
+    box.append(opts);
+  } else if (answer.type === "multi") {
+    const chosen = new Set();
+    const opts = document.createElement("div"); opts.className = "opts";
+    const go = btn("Send valgte", () => chosen.size && send([...chosen].join(", ")), "primary send-multi"); go.disabled = true;
+    opts.append(...answer.options.map((o) => {
+      const b = btn(o, () => { chosen.has(o) ? chosen.delete(o) : chosen.add(o); b.classList.toggle("selected"); go.disabled = !chosen.size; });
+      return b;
+    }));
+    box.append(opts, go);
   }
 }
 function startTimer() {
@@ -53,24 +121,26 @@ function startTimer() {
 }
 
 let sending = false;
-async function send(text) {
+// `shown` is what the chat bubble displays when it differs from what's sent (scale clicks).
+async function send(text, shown) {
   text = text.trim();
   if (!text || sending) return;
-  sending = true; $("send").disabled = true; setQuick();
-  addMsg("user", text); $("input").value = "";
+  sending = true; $("send").disabled = true; $("answer").replaceChildren();
+  addMsg("user", shown ?? text); $("input").value = "";
   const typing = addMsg("assistant", "Tenker…", "typing");
   try {
     const r = await api(`/api/voters/${voterId}/messages`, { method: "POST", body: { content: text } });
-    typing.remove(); addMsg("assistant", r.reply); setQuick(r.quick_replies);
+    typing.remove(); addMsg("assistant", r.reply); setAnswer(r.answer);
     if (r.done) await finish();
   } catch (e) {
     typing.remove(); addMsg("assistant", `${e.message} Meldingen din ble ikke sendt.`, "error");
     $("input").value = text;
-  } finally { sending = false; $("send").disabled = false; $("input").focus(); }
+  } finally { sending = false; $("send").disabled = false; }
 }
 $("composer").addEventListener("submit", (e) => { e.preventDefault(); send($("input").value); });
 $("input").addEventListener("keydown", (e) => { if (e.key === "Enter" && !e.shiftKey) { e.preventDefault(); send($("input").value); } });
 $("finish").addEventListener("click", () => finish());
+$("next-topic").addEventListener("click", () => send("Notert, la oss gå videre til et annet tema."));
 
 async function finish() {
   $("finish").disabled = true;
@@ -132,5 +202,7 @@ $("delete").addEventListener("click", async () => {
     if (v.has_result) return renderResult(await api(`/api/voters/${voterId}/result`));
     show("chat"); minutesTotal = v.minutes_total; startedMinutes = v.minutes; startedAt = Date.now(); startTimer();
     for (const m of v.messages) addMsg(m.role, m.content);
+    const last = v.messages.at(-1);
+    if (last?.role === "assistant") setAnswer(last.answer);
   } catch { localStorage.removeItem("voter_id"); voterId = null; show("consent"); }
 })();

@@ -28,18 +28,40 @@
         <label class="check"><input type="checkbox" id="consent"> Jeg har lest dette og samtykker til at samtalen og profilen min lagres og behandles for å gi meg et resultat.</label>
         <label class="check"><input type="checkbox" id="consent-pool"> Valgfritt: Profilen min kan brukes anonymt som en "stemmeagent" som svarer på nye politiske spørsmål, slik at politikk kan utformes etter hva velgerne faktisk ønsker.</label>
       </div>
-      <button id="start" class="primary" disabled>Start samtalen</button>
+      <button id="start" class="primary" disabled>Videre</button>
+    </section>
+
+    <!-- 2. Warm-up: demographics, one question at a time -->
+    <section id="view-intake" class="card" hidden>
+      <div class="progress"><div id="intake-progress"></div></div>
+      <p class="muted small" id="intake-step"></p>
+      <h2 id="intake-label"></h2>
+      <div id="intake-options" class="choices"></div>
+      <div class="intake-nav">
+        <button id="intake-back" class="link">Tilbake</button>
+        <button id="intake-skip" class="link">Vil ikke svare</button>
+      </div>
+    </section>
+
+    <!-- 3. Topics -->
+    <section id="view-topics" class="card" hidden>
+      <h2>Hva er viktigst for deg?</h2>
+      <p class="muted">Du har <strong>10 poeng</strong>. Fordel dem på temaene etter hvor viktige de er for deg. Du kan gjerne legge alle på ett tema. Samtalen bruker mest tid der du har lagt flest poeng, og resultatet vekter temaene etter dette.</p>
+      <p class="points-left"><span id="points-left">10</span> poeng igjen</p>
+      <div id="topic-options" class="topics"></div>
+      <button id="topics-go" class="primary">Start samtalen</button>
     </section>
 
     <!-- 2. Chat -->
     <section id="view-chat" hidden>
       <div id="messages" class="messages" aria-live="polite"></div>
-      <div id="quick" class="quick"></div>
+      <div id="answer" class="answer"></div>
       <form id="composer" class="composer">
-        <textarea id="input" rows="2" placeholder="Skriv svaret ditt…" autocomplete="off"></textarea>
+        <textarea id="input" rows="1" placeholder="Eller skriv med egne ord…" autocomplete="off"></textarea>
         <button type="submit" class="primary" id="send">Send</button>
       </form>
       <div class="chat-actions">
+        <button id="next-topic" class="link">Neste tema</button>
         <button id="finish" class="link">Jeg er ferdig, vis resultatet</button>
       </div>
     </section>

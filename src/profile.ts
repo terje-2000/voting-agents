@@ -15,6 +15,8 @@ export interface IssuePosition {
   nuance: string;
 }
 export interface Profile {
+  /** Points (out of 10) the voter gave each topic area at the start: their relative priorities. */
+  topic_weights: Record<string, number>;
   summary: string;
   life_context: string[];
   core_values: { value: string; weight: number; evidence: string }[];
@@ -29,6 +31,7 @@ export interface Profile {
 }
 
 export const emptyProfile = (): Profile => ({
+  topic_weights: {},
   summary: "",
   life_context: [],
   core_values: [],
@@ -82,6 +85,7 @@ function upsert<T>(list: T[], items: T[], k: (t: T) => string): T[] {
 
 export function applyPatch(p: Profile, patch: ProfilePatch): Profile {
   return {
+    topic_weights: p.topic_weights ?? {},
     summary: patch.summary ?? p.summary,
     life_context: [...new Set([...p.life_context, ...patch.life_context_add])],
     core_values: upsert(p.core_values, patch.core_values_upsert.map((v) => ({ ...v, weight: clamp(v.weight, 1, 5) })), (v) => key(v.value)),

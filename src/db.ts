@@ -49,19 +49,28 @@ db.exec(`
   );
 `);
 db.exec("PRAGMA foreign_keys = ON;");
+// Columns added after the first version.
+for (const sql of [
+  "ALTER TABLE voters ADD COLUMN demographics TEXT NOT NULL DEFAULT '{}'",
+  "ALTER TABLE voters ADD COLUMN topics TEXT NOT NULL DEFAULT '{}'",
+  "ALTER TABLE messages ADD COLUMN meta TEXT",
+]) {
+  try { db.exec(sql); } catch { /* already there */ }
+}
 
 const now = () => new Date().toISOString();
 
 export interface Voter {
   id: string; created_at: string; consent_at: string | null; consent_pool: number;
   started_at: string | null; finished_at: string | null; status: string;
+  demographics: string; topics: string;
 }
 
-export function createVoter(consentPool: boolean): Voter {
+export function createVoter(consentPool: boolean, demographics: object = {}, topics: Record<string, number> = {}): Voter {
   const id = randomUUID();
-  db.prepare("INSERT INTO voters (id, created_at, consent_at, consent_pool, started_at, status) VALUES (?, ?, ?, ?, ?, 'interviewing')")
-    .run(id, now(), now(), consentPool ? 1 : 0, now());
-  db.prepare("INSERT INTO profiles (voter_id, json, updated_at) VALUES (?, ?, ?)").run(id, JSON.stringify(emptyProfile()), now());
+  db.prepare("INSERT INTO voters (id, created_at, consent_at, consent_pool, started_at, status, demographics, topics) VALUES (?, ?, ?, ?, ?, 'interviewing', ?, ?)")
+    .run(id, now(), now(), consentPool ? 1 : 0, now(), JSON.stringify(demographics), JSON.stringify(topics));
+  db.prepare("INSERT INTO profiles (voter_id, json, updated_at) VALUES (?, ?, ?)").run(id, JSON.stringify({ ...emptyProfile(), topic_weights: topics }), now());
   return getVoter(id)!;
 }
 export const getVoter = (id: string) => db.prepare("SELECT * FROM voters WHERE id = ?").get(id) as Voter | undefined;
@@ -69,13 +78,13 @@ export const deleteVoter = (id: string) => db.prepare("DELETE FROM voters WHERE 
 export const finishVoter = (id: string) => db.prepare("UPDATE voters SET status = 'finished', finished_at = ? WHERE id = ?").run(now(), id);
 export const setPoolConsent = (id: string, ok: boolean) => db.prepare("UPDATE voters SET consent_pool = ? WHERE id = ?").run(ok ? 1 : 0, id);
 
-export function addMessage(voterId: string, role: "user" | "assistant", content: string) {
-  db.prepare("INSERT INTO messages (voter_id, role, content, created_at) VALUES (?, ?, ?, ?)").run(voterId, role, content, now());
+export function addMessage(voterId: string, role: "user" | "assistant", content: string, meta?: unknown) {
+  db.prepare("INSERT INTO messages (voter_id, role, content, created_at, meta) VALUES (?, ?, ?, ?, ?)").run(voterId, role, content, now(), meta ? JSON.stringify(meta) : null);
 }
 export function getMessages(voterId: string) {
-  return db.prepare("SELECT role, content, created_at FROM messages WHERE voter_id = ? ORDER BY id").all(voterId) as {
-    role: "user" | "assistant"; content: string; created_at: string;
-  }[];
+  return (db.prepare("SELECT role, content, created_at, meta FROM messages WHERE voter_id = ? ORDER BY id").all(voterId) as {
+    role: "user" | "assistant"; content: string; created_at: string; meta: string | null;
+  }[]).map((m) => ({ ...m, meta: m.meta ? JSON.parse(m.meta) : null }));
 }
 
 export function getProfile(voterId: string): Profile {
@@ -98,7 +107,7 @@ export function getResult(voterId: string) {
 
 /** Voters whose finished agents may be polled. */
 export function poolVoters() {
-  return db.prepare("SELECT v.id, p.json FROM voters v JOIN profiles p ON p.voter_id = v.id WHERE v.status = 'finished' AND v.consent_pool = 1").all() as { id: string; json: string }[];
+  return db.prepare("SELECT v.id, v.demographics, p.json FROM voters v JOIN profiles p ON p.voter_id = v.id WHERE v.status = 'finished' AND v.consent_pool = 1").all() as { id: string; demographics: string; json: string }[];
 }
 export function stats() {
   return db.prepare(`SELECT

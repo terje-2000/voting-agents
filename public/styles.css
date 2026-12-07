@@ -54,3 +54,33 @@ details td, details th { text-align: left; padding: 6px 4px; border-top: 1px sol
 .profile-section { margin: 10px 0; font-size: 14px; }
 .profile-section ul { padding-left: 18px; margin: 4px 0; }
 @media (max-width: 520px) { .bar { grid-template-columns: 90px 1fr 40px; } .msg { max-width: 92%; } }
+
+.progress { height: 6px; background: #eeece6; border-radius: 3px; overflow: hidden; margin-bottom: 14px; }
+.progress div { height: 100%; background: var(--accent); width: 0; transition: width .2s; }
+.choices { display: flex; flex-direction: column; gap: 8px; margin: 14px 0; }
+.choices.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); }
+.choices button { text-align: left; padding: 12px 14px; }
+.choices button.selected, .answer button.selected { background: var(--accent); color: #fff; border-color: var(--accent); }
+.choices.compact { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); }
+.intake-nav { display: flex; justify-content: space-between; }
+.answer { display: flex; flex-direction: column; gap: 8px; margin-bottom: 8px; }
+.answer .statement { font-weight: 600; }
+.answer .scale { display: grid; grid-template-columns: repeat(5, 1fr); gap: 6px; }
+.answer .scale button { padding: 10px 4px; font-size: 13px; }
+.answer .row { display: flex; flex-wrap: wrap; gap: 8px; }
+.answer .row button { border-radius: 999px; }
+.answer .opts { display: flex; flex-direction: column; gap: 6px; }
+.answer .opts button { text-align: left; }
+@media (max-width: 520px) { .answer .scale { grid-template-columns: repeat(5, 1fr); } .answer .scale button { font-size: 11px; } }
+
+.points-left { font-weight: 600; }
+.topics { display: flex; flex-direction: column; gap: 6px; margin: 12px 0 18px; }
+.topic { display: grid; grid-template-columns: 1fr auto; align-items: center; gap: 10px; padding: 8px 10px; border: 1px solid var(--line); border-radius: 10px; }
+.topic.has { border-color: var(--accent); background: #f3f6f9; }
+.topic .ctrl { display: flex; align-items: center; gap: 8px; }
+.topic .ctrl button { width: 36px; height: 36px; padding: 0; border-radius: 50%; font-size: 18px; }
+.topic .dots { display: flex; gap: 3px; min-width: 50px; justify-content: flex-end; }
+.topic .dot { width: 8px; height: 8px; border-radius: 50%; background: var(--accent); }
+.topic .n { font-variant-numeric: tabular-nums; width: 18px; text-align: center; font-weight: 600; }
+.chat-actions { display: flex; justify-content: center; gap: 24px; }
+.answer .send-multi { align-self: flex-start; }

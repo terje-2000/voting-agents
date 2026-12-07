@@ -2,6 +2,7 @@
 // parties' programme positions; the model only writes the explanation on top of those numbers.
 import { z } from "zod";
 import { issueById, parties, type Party } from "./data.ts";
+import { topicFactor } from "./intake.ts";
 import { structured } from "./llm.ts";
 import { profileForPrompt, type Profile } from "./profile.ts";
 
@@ -39,7 +40,9 @@ function scoreParty(profile: Profile, party: Party): PartyScore {
   let num = 0, den = 0, totalWeight = 0;
   const comparisons: IssueComparison[] = [];
   for (const v of profile.positions) {
-    const w = IMPORTANCE_WEIGHT[v.importance] * v.confidence;
+    // Importance from the conversation × the voter's own points for the topic area.
+    const category = issueById.get(v.issue_id)?.category ?? "";
+    const w = IMPORTANCE_WEIGHT[v.importance] * v.confidence * topicFactor(profile.topic_weights, category);
     totalWeight += w;
     const p = party.positions.find((x) => x.issue_id === v.issue_id);
     if (!p || p.stance == null) continue;

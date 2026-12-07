@@ -5,7 +5,8 @@ import { Hono } from "hono";
 import { config } from "./config.ts";
 import { issues, parties } from "./data.ts";
 import * as store from "./db.ts";
-import { OPENING_MESSAGE, runTurn } from "./interview.ts";
+import { OPENING_MESSAGE, runTurn, topicsMessage } from "./interview.ts";
+import { cleanDemographics, cleanTopicWeights, demographicQuestions, demographicsForPrompt, SKIP, TOPIC_BUDGET, topicOptions } from "./intake.ts";
 import { applyPatch, type ProfilePatch } from "./profile.ts";
 import { explainMatch, scoreParties } from "./match.ts";
 import { listPoolQueries, pollPool } from "./agent.ts";
@@ -34,13 +35,38 @@ app.onError((err, c) => {
 
 // ---------- Voter API ----------
 
+app.get("/api/intake", (c) => c.json({ questions: demographicQuestions, skip: SKIP, topics: topicOptions, topic_budget: TOPIC_BUDGET }));
+
+/** Runs one interview turn on the voter's stored conversation and stores the agent's reply. */
+async function agentTurn(id: string) {
+  const voter = store.getVoter(id)!;
+  const history = store.getMessages(id).map(({ role, content }) => ({ role, content }));
+  const minutes = minutesSince(voter.started_at);
+  const turn = runTurn({
+    profile: store.getProfile(id), history, minutesElapsed: minutes,
+    demographics: demographicsForPrompt(JSON.parse(voter.demographics || "{}")),
+  });
+  queueProfileUpdate(id, turn.patch);
+  const output = await turn.reply;
+  store.addMessage(id, "assistant", output.reply, { answer: output.answer });
+  return { reply: output.reply, answer: output.answer, done: output.done, minutes };
+}
+
 app.post("/api/voters", async (c) => {
   const body = await c.req.json().catch(() => ({}));
   if (body.consent !== true) return c.json({ error: "Samtykke kreves for å starte." }, 400);
-  const voter = store.createVoter(Boolean(body.consent_pool));
+  const topics = cleanTopicWeights(body.topics);
+  const voter = store.createVoter(Boolean(body.consent_pool), cleanDemographics(body.demographics), topics);
   store.addMessage(voter.id, "assistant", OPENING_MESSAGE);
-  return c.json({ voter_id: voter.id, message: OPENING_MESSAGE, minutes_total: config.interviewMinutes });
+  store.addMessage(voter.id, "user", topicsMessage(topics));
+  busy.add(voter.id);
+  try {
+    const turn = await agentTurn(voter.id);
+    return c.json({ voter_id: voter.id, minutes_total: config.interviewMinutes, messages: publicMessages(voter.id), ...turn });
+  } finally { busy.delete(voter.id); }
 });
+
+const publicMessages = (id: string) => store.getMessages(id).map(({ role, content, meta }) => ({ role, content, answer: meta?.answer ?? null }));
 
 app.get("/api/voters/:id", (c) => {
   const voter = store.getVoter(c.req.param("id"));
@@ -50,7 +76,7 @@ app.get("/api/voters/:id", (c) => {
     consent_pool: Boolean(voter.consent_pool),
     minutes: minutesSince(voter.started_at),
     minutes_total: config.interviewMinutes,
-    messages: store.getMessages(voter.id).map(({ role, content }) => ({ role, content })),
+    messages: publicMessages(voter.id),
     has_result: Boolean(store.getResult(voter.id)),
   });
 });
@@ -67,13 +93,7 @@ app.post("/api/voters/:id/messages", async (c) => {
   busy.add(id);
   try {
     store.addMessage(id, "user", content.trim());
-    const history = store.getMessages(id).map(({ role, content }) => ({ role, content }));
-    const minutes = minutesSince(voter.started_at);
-    const turn = runTurn({ profile: store.getProfile(id), history, minutesElapsed: minutes });
-    queueProfileUpdate(id, turn.patch);
-    const output = await turn.reply;
-    store.addMessage(id, "assistant", output.reply);
-    return c.json({ reply: output.reply, quick_replies: output.quick_replies, done: output.done, minutes });
+    return c.json(await agentTurn(id));
   } catch (e) {
     // Remove the unanswered user message so the voter can resend it.
     store.db.prepare("DELETE FROM messages WHERE id = (SELECT MAX(id) FROM messages WHERE voter_id = ? AND role = 'user')").run(id);
