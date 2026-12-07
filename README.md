@@ -34,3 +34,10 @@ node scripts/simulate.ts [persona...] --turns=12
 ```
 
 Simulated voters with a known "home" party go through the full interview; the script reports whether the match lands where expected. Transcripts are written to `data/simulations/`.
+
+## Deploy
+
+- **Landing page** (`public/index.html`): `.github/workflows/pages.yml` publishes it to GitHub Pages on every push to main. Enable once under Settings → Pages → Source: GitHub Actions. Set the repository variable `VALGOMAT_URL` to the backend's address to point the big button at the live valgomat; until then it shows a "snart" page.
+- **Valgomat backend** (Node + SQLite): `Dockerfile` and `fly.toml` deploy it to Fly.io in Stockholm with a volume for the database. Needs `ANTHROPIC_API_KEY` and `ADMIN_TOKEN` as secrets.
+
+Locally the landing page is at `/` and the valgomat at `/valgomat.html`.

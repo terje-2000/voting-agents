@@ -4,13 +4,13 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Grunnlov for valgomat-agenten</title>
-  <link rel="stylesheet" href="/styles.css">
+  <link rel="stylesheet" href="styles.css">
 </head>
 <body>
   <main><article class="card" id="doc">Laster…</article></main>
   <script type="module">
     // Tiny markdown renderer for headings, lists, bold and paragraphs: enough for CONSTITUTION.md.
-    const md = await (await fetch("/api/constitution")).text();
+    const md = await (await fetch("constitution.md")).text();
     const esc = (s) => s.replace(/[&<>]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;" })[c]);
     const inline = (s) => esc(s).replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>").replace(/\*(.+?)\*/g, "<em>$1</em>");
     let html = "", list = null;

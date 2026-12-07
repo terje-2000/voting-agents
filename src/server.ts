@@ -156,6 +156,7 @@ app.get("/api/parties", (c) =>
   }),
 );
 app.get("/api/constitution", (c) => c.text(readFileSync("CONSTITUTION.md", "utf8")));
+app.get("/constitution.md", (c) => c.text(readFileSync("CONSTITUTION.md", "utf8")));
 
 // ---------- Admin ----------
 

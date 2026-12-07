@@ -1,0 +1,22 @@
+# Backend for the valgomat on Fly.io, in Stockholm (EU), with a volume for the SQLite database.
+# Needs secrets: fly secrets set ANTHROPIC_API_KEY=... ADMIN_TOKEN=...
+app = "p49-valgomat"
+primary_region = "arn"
+
+[build]
+
+[env]
+  PORT = "8080"
+  DB_PATH = "/data/valgomat.db"
+  LLM_BACKEND = "anthropic"
+
+[mounts]
+  source = "valgomat_data"
+  destination = "/data"
+
+[http_service]
+  internal_port = 8080
+  force_https = true
+  auto_stop_machines = "suspend"
+  auto_start_machines = true
+  min_machines_running = 0

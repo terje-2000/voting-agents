@@ -1,0 +1,6 @@
+node_modules
+.env
+data/*.db*
+data/simulations
+data/sources/pdf
+.git

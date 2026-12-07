@@ -1,0 +1,37 @@
+# Publishes the static landing page to GitHub Pages on every push to main.
+# The valgomat itself needs the Node backend; set the repository variable VALGOMAT_URL to where
+# it runs, and the "Skap Din Stemme-Agent" button goes there. Until then it shows a "snart" page.
+name: Landingsside
+on:
+  push:
+    branches: [main]
+    paths: ["public/**", "CONSTITUTION.md", ".github/workflows/pages.yml"]
+  workflow_dispatch:
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency: { group: pages, cancel-in-progress: true }
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment: { name: github-pages, url: "${{ steps.deploy.outputs.page_url }}" }
+    steps:
+      - uses: actions/checkout@v4
+      - name: Bygg siden
+        env:
+          VALGOMAT_URL: ${{ vars.VALGOMAT_URL }}
+        run: |
+          mkdir _site
+          cp public/index.html public/landing.css public/constitution.html public/styles.css _site/
+          cp CONSTITUTION.md _site/constitution.md
+          if [ -n "$VALGOMAT_URL" ]; then
+            printf '<!DOCTYPE html><meta charset="utf-8"><meta http-equiv="refresh" content="0; url=%s"><a href="%s">Gå til stemme-agenten</a>\n' "$VALGOMAT_URL" "$VALGOMAT_URL" > _site/valgomat.html
+          else
+            cp public/snart.html _site/valgomat.html
+          fi
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with: { path: _site }
+      - id: deploy
+        uses: actions/deploy-pages@v4

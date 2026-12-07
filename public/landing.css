@@ -1,0 +1,50 @@
+/* Deliberately plain: paper, ink, one red button. A hand-drawn coastline and a rubber stamp. */
+:root { --papir: #f3eee1; --blekk: #23211c; --rod: #b8321f; --falmet: #6f6a5d; }
+* { box-sizing: border-box; }
+html { background: var(--papir); }
+body {
+  margin: 0 auto; max-width: 640px; padding: 24px 22px 40px;
+  color: var(--blekk); font: 19px/1.55 "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
+}
+header { position: relative; padding-top: 8px; }
+.landskap { width: 100%; height: auto; color: var(--blekk); display: block; }
+.stempel {
+  position: absolute; top: 4px; right: 4px; margin: 0;
+  font: 700 22px/1 "Courier New", Courier, monospace; color: var(--rod);
+  border: 3px solid var(--rod); border-radius: 6px; padding: 6px 10px;
+  transform: rotate(-8deg); opacity: .85; letter-spacing: .05em;
+}
+h1 { font-size: 46px; line-height: 1.05; margin: 22px 0 8px; letter-spacing: -.01em; }
+h1 span { font-size: 26px; font-style: italic; font-weight: 400; color: var(--falmet); }
+h2 { font-size: 24px; margin: 0 0 10px; display: flex; align-items: baseline; gap: 12px; }
+.nr {
+  font: 700 15px/1 "Courier New", Courier, monospace; border: 2px solid var(--blekk);
+  border-radius: 50%; width: 30px; height: 30px; display: inline-grid; place-items: center; flex: none;
+  transform: translateY(-3px);
+}
+section { padding: 26px 0 18px; border-top: 2px dashed #c9c1ab; }
+section:first-child { border-top: none; }
+p { margin: 0 0 12px; }
+blockquote { margin: 6px 0 16px; padding: 0 0 0 16px; border-left: 4px solid var(--rod); font-size: 23px; font-style: italic; }
+cite { display: block; font: 14px "Courier New", Courier, monospace; font-style: normal; color: var(--falmet); margin-top: 4px; }
+ol { padding-left: 22px; margin: 0; }
+li { margin-bottom: 12px; }
+.avtale { font-size: 16px; color: var(--falmet); border: 1px solid #c9c1ab; padding: 10px 12px; background: #ece5d3; }
+.cta { text-align: center; padding: 30px 0 10px; }
+.knapp {
+  display: inline-block; text-decoration: none; color: #fff8ec; background: var(--rod);
+  font: 700 26px/1.1 "Iowan Old Style", Georgia, serif; padding: 22px 30px;
+  border: 3px solid var(--blekk); border-radius: 4px; box-shadow: 6px 6px 0 var(--blekk);
+  transform: rotate(-1deg); transition: transform .08s, box-shadow .08s;
+}
+.knapp:hover { transform: rotate(0deg) translate(2px, 2px); box-shadow: 4px 4px 0 var(--blekk); }
+.knapp:active { transform: translate(6px, 6px); box-shadow: 0 0 0 var(--blekk); }
+.cta p { margin-top: 18px; font-style: italic; color: var(--falmet); }
+footer { margin-top: 30px; font: 13px/1.5 "Courier New", Courier, monospace; color: var(--falmet); text-align: center; }
+footer a { color: inherit; }
+@media (max-width: 520px) {
+  body { font-size: 17px; }
+  h1 { font-size: 34px; } h1 span { font-size: 20px; }
+  .knapp { font-size: 22px; padding: 18px 20px; }
+  .stempel { font-size: 16px; }
+}
